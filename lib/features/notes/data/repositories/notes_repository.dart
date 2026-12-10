@@ -207,6 +207,16 @@ class NotesRepository with NoteHelperMixin implements INotesRepository {
   }
 
   @override
+  Future<Either<NotesFailure, bool>> purgeDeletedNote(String id) async {
+    try {
+      return Right(await notesLocalDataSource.purgeDeletedNote(id));
+    } catch (e) {
+      log.e(e);
+      return Left(NotesFailure.unknownError());
+    }
+  }
+
+  @override
   Future<Either<NotesFailure, List<String>>> getAllNoteIds() async {
     try {
       var noteIdList = await notesLocalDataSource

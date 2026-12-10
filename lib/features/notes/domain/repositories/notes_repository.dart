@@ -30,6 +30,10 @@ abstract class INotesRepository {
   Future<Either<NotesFailure, void>> deleteNotes(List<String> noteList,
       {bool hardDeletion = false});
 
+  /// Removes the empty row a soft deleted note leaves behind, so the note can be saved again
+  /// Returns false if the note was not soft deleted
+  Future<Either<NotesFailure, bool>> purgeDeletedNote(String id);
+
   Future<Either<NotesFailure, List<String>>> getAllNoteIds();
 
   Future<Either<NotesFailure, List<Map<String, dynamic>>>> generateNotesIndex();
