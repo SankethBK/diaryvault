@@ -110,6 +110,7 @@ dev_dependencies:
     sdk: flutter
   intl_utils: ^2.8.14
   mockito: ^5.1.0
+  sqflite_common_ffi: ^2.3.6
 
 # not using this as of now
 # flutter_icons:
