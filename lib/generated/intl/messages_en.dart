@@ -20,6 +20,8 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
+  static String m5(percent) => "Downloading model… ${percent}%";
+
   static String m0(imported, skipped, failed) =>
       "Imported ${imported} notes, skipped ${skipped} existing, ${failed} failed";
 
@@ -50,6 +52,82 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("App version"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Are you sure about logging out?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("Ask DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Download model (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "You’ll need an internet connection and 533 MB of free space. Once the download finishes, you can start asking questions.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Could not download the model. Check your connection and free space, then try again.",
+    ),
+    "askDiaryDownloadProgress": m5,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Download the local model",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Try asking about a person, place, or event you’ve written about.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "What would you like to find?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Enable Ask DiaryVault",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Something went wrong. Please try again.",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Finding matching notes…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Writing a reply…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Ask about a person, place, or event you’ve written about. DiaryVault finds matching entries and uses them to write a short answer.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Find answers in your notes",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Loading the model on this device…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "No matching entries. Try a name or keyword from your notes.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "After a one-time model download, you can ask questions without an internet connection.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Works offline",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Your questions and notes stay on this device. The assistant uses matching unencrypted notes.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Your notes stay on this device",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Ask a question about your notes",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("Remove model"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "You’ll need to download the model again to ask questions.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Ask"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Show the local diary assistant on your home screen.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("Notes used"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Stop"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage("Reply stopped."),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "The model took too long to respond. Try a shorter question.",
+    ),
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Checking the downloaded model…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("Auto sync"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(

@@ -350,5 +350,41 @@
   "syncSourceNone": "None",
   "visitWebsite": "Visit our website",
   "useOldHomePageUI": "Use classic home page",
-  "useOldHomePageUIDescription": "Revert to the simpler note list without rich previews"
+  "useOldHomePageUIDescription": "Revert to the simpler note list without rich previews",
+
+  "askDiary": "Ask DiaryVault",
+  "askDiarySettingsDescription": "Show the local diary assistant on your home screen.",
+  "askDiaryIntroTitle": "Find answers in your notes",
+  "askDiaryIntroDescription": "Ask about a person, place, or event you’ve written about. DiaryVault finds matching entries and uses them to write a short answer.",
+  "askDiaryPrivateTitle": "Your notes stay on this device",
+  "askDiaryPrivacy": "Your questions and notes stay on this device. The assistant uses matching unencrypted notes.",
+  "askDiaryOfflineTitle": "Works offline",
+  "askDiaryOfflineDescription": "After a one-time model download, you can ask questions without an internet connection.",
+  "askDiaryEnable": "Enable Ask DiaryVault",
+  "askDiaryDownloadTitle": "Download the local model",
+  "askDiaryDownloadDescription": "You’ll need an internet connection and 533 MB of free space. Once the download finishes, you can start asking questions.",
+  "askDiaryDownload": "Download model (533 MB)",
+  "askDiaryDownloadProgress": "Downloading model… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "askDiaryVerifying": "Checking the downloaded model…",
+  "askDiaryEmptyTitle": "What would you like to find?",
+  "askDiaryEmptyDescription": "Try asking about a person, place, or event you’ve written about.",
+  "askDiaryRemoveModelMessage": "You’ll need to download the model again to ask questions.",
+  "askDiaryQuestion": "Ask a question about your notes",
+  "askDiarySend": "Ask",
+  "askDiaryStop": "Stop",
+  "askDiaryStopped": "Reply stopped.",
+  "askDiaryFindingNotes": "Finding matching notes…",
+  "askDiaryLoadingModel": "Loading the model on this device…",
+  "askDiaryGenerating": "Writing a reply…",
+  "askDiaryTimedOut": "The model took too long to respond. Try a shorter question.",
+  "askDiaryRemoveModel": "Remove model",
+  "askDiarySources": "Notes used",
+  "askDiaryNoMatches": "No matching entries. Try a name or keyword from your notes.",
+  "askDiaryError": "Something went wrong. Please try again.",
+  "askDiaryDownloadError": "Could not download the model. Check your connection and free space, then try again."
 }

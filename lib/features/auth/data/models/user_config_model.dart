@@ -44,6 +44,7 @@ class UserConfigModel extends Equatable {
   final Map<String, dynamic>? prefKeyVoice;
   final String? toolbarPosition;
   final bool? useOldHomePageUI;
+  final bool? askDiaryEnabled;
 
   const UserConfigModel({
     required this.userId,
@@ -64,6 +65,7 @@ class UserConfigModel extends Equatable {
     this.prefKeyVoice,
     this.toolbarPosition,
     this.useOldHomePageUI = false,
+    this.askDiaryEnabled,
   });
   @override
   List<Object?> get props => [
@@ -85,6 +87,7 @@ class UserConfigModel extends Equatable {
         prefKeyVoice,
         toolbarPosition,
         useOldHomePageUI,
+        askDiaryEnabled,
       ];
 
   static TimeOfDay? getTimeOfDayFromTimeString(String? timeString) {
@@ -154,6 +157,7 @@ class UserConfigModel extends Equatable {
                     jsonMap[UserConfigConstants.lastNextCloudSync])
                 : null,
         toolbarPosition: jsonMap[UserConfigConstants.toolbarPosition],
+        askDiaryEnabled: jsonMap[UserConfigConstants.askDiaryEnabled],
         useOldHomePageUI:
             jsonMap[UserConfigConstants.useOldHomePageUI] ?? false);
   }
@@ -181,6 +185,7 @@ class UserConfigModel extends Equatable {
           lastNextCloudSync?.millisecondsSinceEpoch,
       UserConfigConstants.toolbarPosition: toolbarPosition,
       UserConfigConstants.useOldHomePageUI: useOldHomePageUI,
+      UserConfigConstants.askDiaryEnabled: askDiaryEnabled,
     };
   }
 }

@@ -9,6 +9,7 @@ import 'package:dairy_app/core/widgets/cancel_button.dart';
 import 'package:dairy_app/core/widgets/date_input_field.dart';
 import 'package:dairy_app/core/widgets/glass_dialog.dart';
 import 'package:dairy_app/core/widgets/glassmorphism_cover.dart';
+import 'package:dairy_app/core/widgets/search_bar_decoration.dart';
 import 'package:dairy_app/core/widgets/settings_tile.dart';
 import 'package:dairy_app/core/widgets/submit_button.dart';
 import 'package:dairy_app/features/auth/data/models/user_config_model.dart';
@@ -292,10 +293,6 @@ class Title extends StatelessWidget {
   Widget build(BuildContext context) {
     final notesFetchCubit = BlocProvider.of<NotesFetchCubit>(context);
 
-    final searchBarFillColor = Theme.of(context)
-        .extension<AppbarThemeExtensions>()!
-        .searchBarFillColor;
-
     String? searchText;
     DateTime? startDate;
     DateTime? endDate;
@@ -340,33 +337,8 @@ class Title extends StatelessWidget {
               cursorColor: Colors.white,
               style:
                   TextStyle(color: Colors.white.withValues(alpha: 1), fontSize: 16.0),
-              decoration: InputDecoration(
-                contentPadding:
-                    const EdgeInsets.symmetric(vertical: 0, horizontal: 10),
+              decoration: searchBarDecoration(context).copyWith(
                 hintStyle: const TextStyle(color: Colors.white),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(15.0),
-                  borderSide: BorderSide(
-                    color: Colors.black.withValues(alpha: 0.0),
-                    width: 0.1,
-                  ),
-                ),
-                focusedBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(17.0),
-                  borderSide: BorderSide(
-                    color: Colors.black.withValues(alpha: 0.0),
-                    width: 0.1,
-                  ),
-                ),
-                enabledBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(17.0),
-                  borderSide: BorderSide(
-                    color: Colors.black.withValues(alpha: 0.0),
-                    width: 0.1,
-                  ),
-                ),
-                filled: true,
-                fillColor: searchBarFillColor,
                 suffixIcon: IconButton(
                   onPressed: () {
                     showCustomDialog(

@@ -36,7 +36,7 @@ android {
     // Keep the NDK explicit so local and CI builds use the same toolchain. AGP
     // handles APK zip alignment, but every packaged ELF must still be checked
     // separately for 16 KB LOAD-segment alignment, including prebuilt AARs.
-    ndkVersion "27.0.12077973"
+    ndkVersion "28.2.13676358"
 
     compileOptions {
         coreLibraryDesugaringEnabled true

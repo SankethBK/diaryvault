@@ -21,6 +21,7 @@ class UserConfigConstants {
   static String lastNextCloudSync = "last_next_cloud_sync";
   static String toolbarPosition = "toolbar_position";
   static String useOldHomePageUI = "use_old_home_page_ui";
+  static const askDiaryEnabled = 'ask_diary_enabled';
 }
 
 class SyncConstants {

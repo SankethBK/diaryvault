@@ -1,4 +1,4 @@
-FLUTTER ?= flutter3.32
+FLUTTER ?= flutter3.47.9
 
 .PHONY: help pub-get analyze apk-staging apk-prod aab-staging aab-prod run-staging run-prod
 

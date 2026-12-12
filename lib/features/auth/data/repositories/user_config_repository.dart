@@ -38,7 +38,7 @@ class UserConfigRepository {
 
     var userConfigMap = jsonDecode(keyValueDataSource.getValue(userId)!);
     userConfigMap = {...userConfigMap, key: value};
-    keyValueDataSource.setValue(userId, jsonEncode(userConfigMap));
+    await keyValueDataSource.setValue(userId, jsonEncode(userConfigMap));
     return UserConfigModel.fromJson(
         jsonDecode(keyValueDataSource.getValue(userId)!));
   }
