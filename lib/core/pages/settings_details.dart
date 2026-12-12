@@ -22,6 +22,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../widgets/auto_save_enable.dart';
+import '../widgets/use_old_home_ui_toggle.dart';
 
 class SettingsDetailPage extends StatefulWidget {
   static String get route => '/settings-details';
@@ -171,7 +172,9 @@ class _SettingsDetailPageState extends State<SettingsDetailPage> {
           const SizedBox(height: 20),
           const VoiceDropdown(),
           const SizedBox(height: 20),
-          const ToolbarPositionDropdown()
+          const ToolbarPositionDropdown(),
+          const SizedBox(height: 10),
+          const UseOldHomeUiToggle(),
         ];
       case SettingCategoriesConstants.importAndExport:
         return [

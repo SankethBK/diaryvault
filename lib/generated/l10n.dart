@@ -2922,6 +2922,26 @@ class S {
       args: [],
     );
   }
+
+  /// `Use classic home page`
+  String get useOldHomePageUI {
+    return Intl.message(
+      'Use classic home page',
+      name: 'useOldHomePageUI',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Revert to the simpler note list without rich previews`
+  String get useOldHomePageUIDescription {
+    return Intl.message(
+      'Revert to the simpler note list without rich previews',
+      name: 'useOldHomePageUIDescription',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

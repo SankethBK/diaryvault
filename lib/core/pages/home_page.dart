@@ -10,8 +10,10 @@ import 'package:dairy_app/features/encryption/presentation/widgets/encryption_fa
 import 'package:dairy_app/features/notes/presentation/bloc/notes_fetch/notes_fetch_cubit.dart';
 import 'package:dairy_app/features/notes/presentation/bloc/selectable_list/selectable_list_cubit.dart';
 import 'package:dairy_app/features/notes/presentation/pages/note_create_page.dart';
+import 'package:dairy_app/features/notes/presentation/widgets/note_preview_card.dart';
 import 'package:dairy_app/features/notes/presentation/widgets/rich_note_preview_card.dart';
 import 'package:dairy_app/features/notes/presentation/widgets/search_tag_list.dart';
+import 'package:dairy_app/features/auth/presentation/bloc/user_config/user_config_cubit.dart';
 import 'package:dairy_app/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -89,13 +91,21 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
         .extension<HomePageThemeExtensions>()!
         .backgroundGradientEndColor;
 
-    // Keep the full-page glass layer as a frosted blur with only a faint tint
+    final useOldHomePageUI = context.select(
+      (UserConfigCubit cubit) =>
+          cubit.state.userConfigModel?.useOldHomePageUI ?? false,
+    );
+
+    // The classic home page uses the theme gradient directly. The new UI
+    // keeps the full-page glass layer as a frosted blur with only a faint tint
     // so the wallpaper shows through the gaps between widgets, while each
     // widget still carries its own translucent glass surface.
-    final homeBackdropGradient = [
-      backgroundGradientStartColor.withValues(alpha: 0.6),
-      backgroundGradientEndColor.withValues(alpha: 0.4),
-    ];
+    final homeBackdropGradient = useOldHomePageUI
+        ? [backgroundGradientStartColor, backgroundGradientEndColor]
+        : [
+            backgroundGradientStartColor.withValues(alpha: 0.6),
+            backgroundGradientEndColor.withValues(alpha: 0.4),
+          ];
 
     final sigmaX =
         Theme.of(context).extension<HomePageThemeExtensions>()!.sigmaX;
@@ -127,8 +137,8 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
             right: 5.0,
           ),
           child: GlassMorphismCover(
-            sigmaX: 3,
-            sigmaY: 2,
+            sigmaX: useOldHomePageUI ? sigmaX : 3,
+            sigmaY: useOldHomePageUI ? sigmaY : 2,
             borderRadius: BorderRadius.circular(0.0),
             child: Container(
               padding: const EdgeInsets.all(0.0),
@@ -156,26 +166,38 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
 
                   return ListView.builder(
                     controller: _homeScrollController,
-                    padding: EdgeInsets.zero,
+                    padding: useOldHomePageUI
+                        ? EdgeInsets.zero
+                        : EdgeInsets.only(
+                            bottom: MediaQuery.of(context).padding.bottom + 80.0,
+                          ),
                     itemBuilder: (context, index) {
                       if (index == 0) {
-                        return const Column(
+                        return Column(
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            DashboardPaneCarousel(),
-                            SearchTagList(),
+                            if (!useOldHomePageUI) const DashboardPaneCarousel(),
+                            const SearchTagList(),
                           ],
                         );
                       }
                       final noteIndex = index - 1;
                       if (noteIndex < noteList.length) {
                         final note = noteList[noteIndex];
-                        return RichNotePreviewCard(
-                          note: note,
-                          index: noteIndex,
-                          searchText: state.searchText,
-                          initiallyExpanded: noteIndex == 0,
-                        );
+                        return useOldHomePageUI
+                            ? NotePreviewCard(
+                                first: noteIndex == 0,
+                                last: noteIndex == noteList.length - 1,
+                                note: note,
+                                index: noteIndex,
+                                searchText: state.searchText,
+                              )
+                            : RichNotePreviewCard(
+                                note: note,
+                                index: noteIndex,
+                                searchText: state.searchText,
+                                initiallyExpanded: noteIndex == 0,
+                              );
                       }
                       if (isLoading) {
                         return const Padding(

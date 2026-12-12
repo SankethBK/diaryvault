@@ -643,6 +643,12 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "unlockNoteAction": MessageLookupByLibrary.simpleMessage("Unlock note"),
     "unlockThisNote": MessageLookupByLibrary.simpleMessage("Unlock this note"),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Use classic home page",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Revert to the simpler note list without rich previews",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Use passphrase instead",
     ),

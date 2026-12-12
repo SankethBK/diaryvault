@@ -348,5 +348,7 @@
   "toolbarPositionTop": "Top",
   "toolbarPositionBottom": "Bottom",
   "syncSourceNone": "None",
-  "visitWebsite": "Visit our website"
+  "visitWebsite": "Visit our website",
+  "useOldHomePageUI": "Use classic home page",
+  "useOldHomePageUIDescription": "Revert to the simpler note list without rich previews"
 }

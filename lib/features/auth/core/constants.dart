@@ -20,6 +20,7 @@ class UserConfigConstants {
   static String nextCloudUserInfo = "next_cloud_user_info";
   static String lastNextCloudSync = "last_next_cloud_sync";
   static String toolbarPosition = "toolbar_position";
+  static String useOldHomePageUI = "use_old_home_page_ui";
 }
 
 class SyncConstants {
