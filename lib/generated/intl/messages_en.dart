@@ -22,6 +22,11 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m5(percent) => "Downloading model… ${percent}%";
 
+  static String m6(count) =>
+      "${Intl.plural(count, zero: 'No additional matches', one: '1 additional match', other: '${count} additional matches')}";
+
+  static String m7(term) => "Searched notes for “${term}”";
+
   static String m0(imported, skipped, failed) =>
       "Imported ${imported} notes, skipped ${skipped} existing, ${failed} failed";
 
@@ -126,6 +131,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
       "The model took too long to respond. Try a shorter question.",
     ),
+    "askDiaryToolMatches": m6,
+    "askDiaryToolSearch": m7,
     "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
       "Checking the downloaded model…",
     ),

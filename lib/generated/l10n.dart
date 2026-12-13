@@ -3188,6 +3188,29 @@ class S {
     );
   }
 
+  /// `Searched notes for “{term}”`
+  String askDiaryToolSearch(String term) {
+    return Intl.message(
+      'Searched notes for “$term”',
+      name: 'askDiaryToolSearch',
+      desc: '',
+      args: [term],
+    );
+  }
+
+  /// `{count, plural, =0{No additional matches} =1{1 additional match} other{{count} additional matches}}`
+  String askDiaryToolMatches(int count) {
+    return Intl.plural(
+      count,
+      zero: 'No additional matches',
+      one: '1 additional match',
+      other: '$count additional matches',
+      name: 'askDiaryToolMatches',
+      desc: '',
+      args: [count],
+    );
+  }
+
   /// `Notes used`
   String get askDiarySources {
     return Intl.message(

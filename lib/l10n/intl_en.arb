@@ -383,6 +383,14 @@
   "askDiaryGenerating": "Writing a reply…",
   "askDiaryTimedOut": "The model took too long to respond. Try a shorter question.",
   "askDiaryRemoveModel": "Remove model",
+  "askDiaryToolSearch": "Searched notes for “{term}”",
+  "@askDiaryToolSearch": {
+    "placeholders": {"term": {"type": "String"}}
+  },
+  "askDiaryToolMatches": "{count, plural, =0{No additional matches} =1{1 additional match} other{{count} additional matches}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {"count": {"type": "int"}}
+  },
   "askDiarySources": "Notes used",
   "askDiaryNoMatches": "No matching entries. Try a name or keyword from your notes.",
   "askDiaryError": "Something went wrong. Please try again.",
