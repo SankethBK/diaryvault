@@ -10,6 +10,7 @@ import 'package:dairy_app/core/utils/background_image.dart';
 import 'package:dairy_app/core/widgets/glass_app_bar.dart';
 import 'package:dairy_app/core/widgets/glassmorphism_cover.dart';
 import 'package:dairy_app/core/widgets/search_bar_decoration.dart';
+import 'package:dairy_app/core/widgets/send_feedback.dart';
 import 'package:dairy_app/features/auth/core/constants.dart';
 import 'package:dairy_app/features/auth/presentation/bloc/auth_session/auth_session_bloc.dart';
 import 'package:dairy_app/features/auth/presentation/bloc/user_config/user_config_cubit.dart';
@@ -202,6 +203,7 @@ class _AskDiaryPageState extends State<AskDiaryPage> {
       _sources = const [];
       _toolSearch = null;
     });
+    _question.clear();
 
     bool canShowAnswer() =>
         mounted && auth.state.user?.id == userId && !cancellation.isCancelled;
@@ -271,7 +273,6 @@ class _AskDiaryPageState extends State<AskDiaryPage> {
         },
       );
       if (canShowAnswer()) {
-        if (_answer != null) _question.clear();
         setState(() {
           _status = switch ((hasEvidence, _answer)) {
             (false, _) => strings.askDiaryNoMatches,
@@ -362,6 +363,7 @@ class _AskDiaryPageState extends State<AskDiaryPage> {
             if (enabled && _model != null)
               IconButton(
                 onPressed: _busy ? null : _removeModel,
+                disabledColor: AppBarTheme.of(context).actionsIconTheme?.color,
                 tooltip: strings.askDiaryRemoveModel,
                 icon: const Icon(Icons.delete_outline),
               ),
@@ -530,6 +532,8 @@ class _AskDiaryPageState extends State<AskDiaryPage> {
                     ),
                     const SizedBox(height: 8),
                     Text(strings.askDiaryEmptyDescription, style: bodyStyle),
+                    const SizedBox(height: 12),
+                    Text(strings.askDiaryEmptyPrivacy, style: bodyStyle),
                   ],
                   if (_toolSearch case final search?) ...[
                     const SizedBox(height: 16),
@@ -591,6 +595,22 @@ class _AskDiaryPageState extends State<AskDiaryPage> {
                         ),
                       ),
                   ],
+                  if (_answer case final answer?
+                      when answer.isNotEmpty && !_busy && _status == null) ...[
+                    const SizedBox(height: 8),
+                    Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: TextButton.icon(
+                        style: TextButton.styleFrom(foregroundColor: textColor),
+                        onPressed: () => openFeedbackEmail(
+                          context,
+                          strings.askDiaryFeedbackSubject,
+                        ),
+                        icon: const Icon(Icons.mail_outline),
+                        label: Text(strings.sendFeedback),
+                      ),
+                    ),
+                  ],
                 ],
               ),
             ),
@@ -612,7 +632,9 @@ class _AskDiaryPageState extends State<AskDiaryPage> {
                     onSubmitted: (_) => _ask(),
                     decoration: searchBarDecoration(context).copyWith(
                       hintText: strings.askDiaryQuestion,
-                      hintStyle: TextStyle(color: textColor),
+                      hintStyle: TextStyle(
+                        color: textColor.withValues(alpha: 0.65),
+                      ),
                       counterText: '',
                     ),
                   ),

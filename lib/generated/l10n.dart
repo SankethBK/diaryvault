@@ -414,6 +414,26 @@ class S {
     );
   }
 
+  /// `Feedback for DiaryVault`
+  String get feedbackSubject {
+    return Intl.message(
+      'Feedback for DiaryVault',
+      name: 'feedbackSubject',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not open an email app.`
+  String get feedbackEmailUnavailable {
+    return Intl.message(
+      'Could not open an email app.',
+      name: 'feedbackEmailUnavailable',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Share with Friends`
   String get shareWithFriends {
     return Intl.message(
@@ -3098,6 +3118,16 @@ class S {
     );
   }
 
+  /// `Ask DiaryVault runs entirely on your device. Your questions, notes, and answers never leave it.`
+  String get askDiaryEmptyPrivacy {
+    return Intl.message(
+      'Ask DiaryVault runs entirely on your device. Your questions, notes, and answers never leave it.',
+      name: 'askDiaryEmptyPrivacy',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `You’ll need to download the model again to ask questions.`
   String get askDiaryRemoveModelMessage {
     return Intl.message(
@@ -3113,6 +3143,16 @@ class S {
     return Intl.message(
       'Ask a question about your notes',
       name: 'askDiaryQuestion',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Feedback regarding ask diaryvault`
+  String get askDiaryFeedbackSubject {
+    return Intl.message(
+      'Feedback regarding ask diaryvault',
+      name: 'askDiaryFeedbackSubject',
       desc: '',
       args: [],
     );

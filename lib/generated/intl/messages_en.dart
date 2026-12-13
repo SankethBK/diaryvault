@@ -75,6 +75,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
       "Try asking about a person, place, or event you’ve written about.",
     ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault runs entirely on your device. Your questions, notes, and answers never leave it.",
+    ),
     "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
       "What would you like to find?",
     ),
@@ -83,6 +86,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "askDiaryError": MessageLookupByLibrary.simpleMessage(
       "Something went wrong. Please try again.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Feedback regarding ask diaryvault",
     ),
     "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
       "Finding matching notes…",
@@ -417,6 +423,12 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Failed to save note",
+    ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Could not open an email app.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Feedback for DiaryVault",
     ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
