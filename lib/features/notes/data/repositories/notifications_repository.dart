@@ -29,8 +29,8 @@ class NotificationsRepository implements INotificationsRepository {
 
   Future<void> _ensureTimeZoneInitialized() async {
     tz.initializeTimeZones();
-    final String? timeZoneName = await FlutterTimezone.getLocalTimezone();
-    tz.setLocalLocation(tz.getLocation(timeZoneName!));
+    final timeZone = await FlutterTimezone.getLocalTimezone();
+    tz.setLocalLocation(tz.getLocation(timeZone.identifier));
   }
 
   Future<void> _ensurePermissions() async {

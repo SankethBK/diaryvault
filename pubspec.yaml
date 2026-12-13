@@ -67,7 +67,7 @@ dependencies:
   flutter_secure_storage: ^9.0.0
   flutter_sound: ^9.30.0
   flutter_svg: ^2.0.9
-  flutter_timezone: ^3.0.1
+  flutter_timezone: ^5.1.1
   flutter_tts: ^3.8.3
   flutter_web_auth_2: ^4.0.0
   fluttertoast: ^8.0.9
