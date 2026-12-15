@@ -31,10 +31,8 @@ abstract class INotesLocalDataSource {
   Future<void> deleteNote(String id, String authorId,
       {bool hardDeletion = false});
 
-  /// Removes the empty row a soft deleted note leaves behind
-  ///
-  /// Returns false if the note was not soft deleted
-  Future<bool> purgeDeletedNote(String id);
+  /// Returns the inserted note ID, or null if it already exists.
+  Future<String?> importNote(Map<String, dynamic> noteMap, String authorId);
 
   /// Deletes the file with given filePath
   Future<void> deleteFile(String filePath);
