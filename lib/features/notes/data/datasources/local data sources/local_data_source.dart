@@ -245,6 +245,16 @@ class NotesLocalDataSource implements INotesLocalDataSource {
   }
 
   @override
+  Future<bool> purgeDeletedNote(String id) async {
+    final count = await database.delete(
+      Notes.TABLE_NAME,
+      where: "${Notes.ID} = ? and ${Notes.DELETED} = 1",
+      whereArgs: [id],
+    );
+    return count > 0;
+  }
+
+  @override
   Future<NoteModel> getNote(String id, String authorId) async {
     var result = await database
         .query(Notes.TABLE_NAME, where: "${Notes.ID} = ?", whereArgs: [id]);

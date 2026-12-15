@@ -51,6 +51,15 @@ class ImportNotesRepository implements IImportNotesRepository {
           continue;
         }
 
+        // A deleted note leaves an empty row with the same id. It has to go
+        // first, otherwise the app keeps reading it instead of the restored note
+        final purgeResult =
+            await notesRepository.purgeDeletedNote(noteJson["id"]);
+        final wasDeleted = purgeResult.fold(
+          (_) => throw Exception("could not purge the deleted note"),
+          (purged) => purged,
+        );
+
         // skip notes which are already present locally
         final existingNote = await notesRepository.getNote(noteJson["id"]);
         final noteExists = existingNote.fold((_) => false, (_) => true);
@@ -68,7 +77,11 @@ class ImportNotesRepository implements IImportNotesRepository {
           "title": noteJson["title"],
           "body": noteJson["body"],
           "hash": noteJson["hash"],
-          "last_modified": noteJson["last_modified"],
+          // a restored note must be newer than its deletion, otherwise the next
+          // sync deletes it again
+          "last_modified": wasDeleted
+              ? DateTime.now().millisecondsSinceEpoch
+              : noteJson["last_modified"],
           "plain_text": noteJson["plain_text"],
           "deleted": noteJson["deleted"] ?? 0,
           "asset_dependencies": [],
