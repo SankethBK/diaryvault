@@ -338,5 +338,64 @@
   "writingDays": "ਦਿਨ",
   "writingLongestStreak": "ਸਭ ਤੋਂ ਲੰਬੀ ਸਟਰੀਕ",
   "writingTotalWords": "ਕੁੱਲ ਸ਼ਬਦ",
-  "yourRecoveryCodeTitle": "ਤੁਹਾਡਾ ਰਿਕਵਰੀ ਕੋਡ"
+  "yourRecoveryCodeTitle": "ਤੁਹਾਡਾ ਰਿਕਵਰੀ ਕੋਡ",
+  "askDiary": "DiaryVault ਤੋਂ ਪੁੱਛੋ",
+  "askDiaryDownload": "ਮਾਡਲ ਡਾਊਨਲੋਡ ਕਰੋ (533 MB)",
+  "askDiaryDownloadDescription": "ਤੁਹਾਨੂੰ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਅਤੇ 533 MB ਦੀ ਖਾਲੀ ਥਾਂ ਦੀ ਲੋੜ ਪਵੇਗੀ। ਡਾਉਨਲੋਡ ਪੂਰਾ ਹੋਣ ਤੋਂ ਬਾਅਦ, ਤੁਸੀਂ ਸਵਾਲ ਪੁੱਛਣਾ ਸ਼ੁਰੂ ਕਰ ਸਕਦੇ ਹੋ।",
+  "askDiaryDownloadError": "ਮਾਡਲ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਆਪਣੇ ਕਨੈਕਸ਼ਨ ਅਤੇ ਖਾਲੀ ਸਪੇਸ ਦੀ ਜਾਂਚ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+  "askDiaryDownloadProgress": "ਮਾਡਲ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "ਸਥਾਨਕ ਮਾਡਲ ਡਾਊਨਲੋਡ ਕਰੋ",
+  "askDiaryEmptyDescription": "ਕਿਸੇ ਅਜਿਹੇ ਵਿਅਕਤੀ, ਸਥਾਨ ਜਾਂ ਘਟਨਾ ਬਾਰੇ ਪੁੱਛਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ ਜਿਸ ਬਾਰੇ ਤੁਸੀਂ ਲਿਖਿਆ ਹੈ।",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault ਪੂਰੀ ਤਰ੍ਹਾਂ ਤੁਹਾਡੀ ਡਿਵਾਈਸ 'ਤੇ ਚੱਲਦਾ ਹੈ। ਤੁਹਾਡੇ ਸਵਾਲ, ਨੋਟਸ ਅਤੇ ਜਵਾਬ ਕਦੇ ਵੀ ਇਸ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਜਾਂਦੇ।",
+  "askDiaryEmptyTitle": "ਤੁਸੀਂ ਕੀ ਲੱਭਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
+  "askDiaryEnable": "Ask DiaryVault ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ",
+  "askDiaryError": "ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+  "askDiaryFeedbackSubject": "Ask DiaryVault ਬਾਰੇ ਫੀਡਬੈਕ",
+  "askDiaryFindingNotes": "ਮੇਲ ਖਾਂਦੇ ਨੋਟ ਲੱਭੇ ਜਾ ਰਹੇ ਹਨ…",
+  "askDiaryGenerating": "ਜਵਾਬ ਲਿਖਿਆ ਜਾ ਰਿਹਾ ਹੈ…",
+  "askDiaryIntroDescription": "ਕਿਸੇ ਅਜਿਹੇ ਵਿਅਕਤੀ, ਸਥਾਨ ਜਾਂ ਘਟਨਾ ਬਾਰੇ ਪੁੱਛੋ ਜਿਸ ਬਾਰੇ ਤੁਸੀਂ ਲਿਖਿਆ ਹੈ। DiaryVault ਮੇਲ ਖਾਂਦੀਆਂ ਐਂਟਰੀਆਂ ਲੱਭਦਾ ਹੈ ਅਤੇ ਉਹਨਾਂ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਇੱਕ ਛੋਟਾ ਜਵਾਬ ਲਿਖਦਾ ਹੈ।",
+  "askDiaryIntroTitle": "ਆਪਣੇ ਨੋਟਸ ਵਿੱਚ ਜਵਾਬ ਲੱਭੋ",
+  "askDiaryLoadingModel": "ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਮਾਡਲ ਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…",
+  "askDiaryNoMatches": "ਕੋਈ ਮੇਲ ਖਾਂਦੀਆਂ ਐਂਟਰੀਆਂ ਨਹੀਂ ਹਨ। ਆਪਣੇ ਨੋਟਸ ਵਿੱਚੋਂ ਕੋਈ ਨਾਂ ਜਾਂ ਕੀਵਰਡ ਅਜ਼ਮਾਓ।",
+  "askDiaryOfflineDescription": "ਇੱਕ ਵਾਰ ਮਾਡਲ ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਬਾਅਦ, ਤੁਸੀਂ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਸਵਾਲ ਪੁੱਛ ਸਕਦੇ ਹੋ।",
+  "askDiaryOfflineTitle": "ਔਫਲਾਈਨ ਕੰਮ ਕਰਦਾ ਹੈ",
+  "askDiaryPrivacy": "ਤੁਹਾਡੇ ਸਵਾਲ ਅਤੇ ਨੋਟਸ ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਹੀ ਰਹਿੰਦੇ ਹਨ। ਸਹਾਇਕ ਮੇਲ ਖਾਂਦੇ ਗੈਰ-ਇੰਕ੍ਰਿਪਟਡ ਨੋਟਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।",
+  "askDiaryPrivateTitle": "ਤੁਹਾਡੀਆਂ ਨੋਟਸ ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਰਹਿੰਦੀਆਂ ਹਨ",
+  "askDiaryQuestion": "ਆਪਣੇ ਨੋਟਸ ਬਾਰੇ ਕੋਈ ਸਵਾਲ ਪੁੱਛੋ",
+  "askDiaryRemoveModel": "ਮਾਡਲ ਹਟਾਓ",
+  "askDiaryRemoveModelMessage": "ਸਵਾਲ ਪੁੱਛਣ ਲਈ ਤੁਹਾਨੂੰ ਮਾਡਲ ਨੂੰ ਦੁਬਾਰਾ ਡਾਊਨਲੋਡ ਕਰਨਾ ਪਵੇਗਾ।",
+  "askDiarySend": "ਪੁੱਛੋ",
+  "askDiarySettingsDescription": "ਆਪਣੀ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਸਥਾਨਕ ਡਾਇਰੀ ਸਹਾਇਕ ਦਿਖਾਓ।",
+  "askDiarySources": "ਵਰਤੇ ਗਏ ਨੋਟਸ",
+  "askDiaryStop": "ਰੁਕੋ",
+  "askDiaryStopped": "ਜਵਾਬ ਦੇਣਾ ਬੰਦ ਕਰ ਦਿੱਤਾ ਗਿਆ।",
+  "askDiaryTimedOut": "ਮਾਡਲ ਨੂੰ ਜਵਾਬ ਦੇਣ ਵਿੱਚ ਬਹੁਤ ਸਮਾਂ ਲੱਗਿਆ। ਇੱਕ ਛੋਟਾ ਸਵਾਲ ਪੁੱਛਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+  "askDiaryToolMatches": "{count, plural, =0{ਕੋਈ ਵਾਧੂ ਮੇਲ ਨਹੀਂ} =1{1 ਵਾਧੂ ਮੇਲ} other{{count} ਵਾਧੂ ਮੇਲ}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "“{term}” ਲਈ ਨੋਟਸ ਦੀ ਖੋਜ ਕੀਤੀ ਗਈ",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "ਡਾਊਨਲੋਡ ਕੀਤਾ ਮਾਡਲ ਚੈੱਕ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ…",
+  "feedbackEmailUnavailable": "ਈਮੇਲ ਐਪ ਨਹੀਂ ਖੋਲੀ ਜਾ ਸਕੀ।",
+  "feedbackSubject": "DiaryVault ਲਈ ਫੀਡਬੈਕ",
+  "useOldHomePageUI": "ਕਲਾਸਿਕ ਹੋਮ ਪੇਜ ਦੀ ਵਰਤੋਂ ਕਰੋ",
+  "useOldHomePageUIDescription": "ਰਿਚ ਪ੍ਰੀਵਿਊ ਤੋਂ ਬਿਨਾਂ ਸਧਾਰਨ ਨੋਟ ਸੂਚੀ 'ਤੇ ਵਾਪਸ ਜਾਓ"
 }

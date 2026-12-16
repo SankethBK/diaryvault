@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'fi';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Ladataan mallia… ${percent} %";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Ei muita osumia', one: '1 muu osuma', other: '${count} muuta osumaa')}";
+
+  static String m2(term) => "Haettiin muistiinpanoja termillä \"${term}\"";
+
+  static String m3(imported, skipped, failed) =>
       "Tuotu ${imported} muistiinpanoa, ohitettu ${skipped} olemassa, ${failed} epäonnistui";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "Tuotu ${imported} muistiinpanoa, ohitettu ${skipped} olemassa olevaa muistiinpanoa";
 
-  static String m2(count) => "Tuodut ${count} muistiinpanoa";
+  static String m5(count) => "Tuodut ${count} muistiinpanoa";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "Tunnuslauseessa on oltava vähintään ${minLength} merkkiä";
 
-  static String m4(time) => "Ilmoitusajankohta: ${time}";
+  static String m7(time) => "Ilmoitusajankohta: ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +57,92 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("Sovelluksen versio"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Haluatko varmasti kirjautua ulos?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("Kysy DiaryVaultilta"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Lataa malli (533 Mt)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "Tarvitset internetyhteyden ja 533 Mt vapaata tilaa. Kun lataus on valmis, voit alkaa esittää kysymyksiä.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Mallia ei voitu ladata. Tarkista yhteytesi ja vapaa tilasi ja yritä sitten uudelleen.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Lataa paikallinen malli",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Kokeile kysyä henkilöstä, paikasta tai tapahtumasta, josta olet kirjoittanut.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault toimii kokonaan laitteellasi. Kysymyksesi, muistiinpanosi ja vastauksesi eivät koskaan poistu sieltä.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "Mitä haluaisit tehdä?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Ota käyttöön Kysy DiaryVaultilta",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Jotain meni pieleen. Yritä uudelleen.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Palautetta koskien kysymystä DiaryVaultista",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Etsitään sopivia muistiinpanoja…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Vastausta kirjoitetaan…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Kysy henkilöstä, paikasta tai tapahtumasta, josta olet kirjoittanut. DiaryVault etsii vastaavia merkintöjä ja käyttää niitä lyhyen vastauksen kirjoittamiseen.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Etsi vastauksia muistiinpanoistasi",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Ladataan mallia tälle laitteelle…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Ei vastaavia merkintöjä. Kokeile nimeä tai avainsanaa muistiinpanoistasi.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "Kun olet ladannut mallin kerran, voit esittää kysymyksiä ilman internetyhteyttä.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Toimii offline-tilassa",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Kysymyksesi ja muistiinpanosi jäävät tälle laitteelle. Avustaja käyttää vastaavia salaamattomia muistiinpanoja.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Muistiinpanosi pysyvät tällä laitteella",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Kysy muistiinpanoistasi",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("Poista malli"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Sinun on ladattava malli uudelleen voidaksesi esittää kysymyksiä.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Kysy"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Näytä paikallinen päiväkirja-avustaja aloitusnäytölläsi.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("Käytetyt setelit"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Lopeta"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "Vastaaminen keskeytettiin.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "Mallilta kesti liian kauan vastata. Kokeile lyhyempää kysymystä.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Tarkistetaan ladattua mallia…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage(
       "Automaattinen synkronointi",
@@ -361,6 +454,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Muistiinpanon tallennus ei onnistunut",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Sähköpostisovellusta ei voitu avata.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Palautetta DiaryVaultille",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "Sormenjälkitunnistus on otettava käyttöön laitteen asetuksissa",
@@ -463,9 +562,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "Huomautus tallennetaan salaamattomana",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Muistiinpanot on synkronoitu",
     ),
@@ -487,7 +586,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Salauslause:"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Salauslause:"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Salasanat eivät täsmää",
     ),
@@ -695,6 +794,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Avaa tämän muistiinpanon lukitus",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Käytä klassista etusivua",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Palaa yksinkertaisempaan muistiinpanoluetteloon ilman monipuolisia esikatseluja",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Käytä sen sijaan salasanaa",
     ),
@@ -767,7 +872,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "Muutoksia ei ole tallennettu",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Palautuskoodisi",
     ),

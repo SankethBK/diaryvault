@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'de';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Modell wird heruntergeladen … ${percent} %";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Keine weiteren Übereinstimmungen', one: '1 weitere Übereinstimmung', other: '${count} weitere Übereinstimmungen')}";
+
+  static String m2(term) => "In Notizen nach „${term}“ gesucht";
+
+  static String m3(imported, skipped, failed) =>
       "${imported} Notizen importiert, übersprungen ${skipped} vorhanden, ${failed} fehlgeschlagen";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "${imported} Notizen importiert, ${skipped} vorhandene Notizen übersprungen";
 
-  static String m2(count) => "${count} Notizen importiert";
+  static String m5(count) => "${count} Notizen importiert";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "Muss mindestens ${minLength} Zeichen enthalten";
 
-  static String m4(time) => "Sie werden unter benachrichtigt ${time}";
+  static String m7(time) => "Sie werden unter benachrichtigt ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +57,94 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("App Version"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Sind Sie sicher, dass Sie sich abmelden möchten?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("DiaryVault fragen"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Modell herunterladen (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "Sie benötigen eine Internetverbindung und 533 MB freien Speicherplatz. Sobald der Download abgeschlossen ist, können Sie anfangen, Fragen zu stellen.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Das Modell konnte nicht heruntergeladen werden. Überprüfen Sie Ihre Verbindung und Ihren freien Speicherplatz und versuchen Sie es dann erneut.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Lokales Modell herunterladen",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Versuche, nach einer Person, einem Ort oder einem Ereignis zu fragen, über das du geschrieben hast.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault läuft ausschließlich auf Ihrem Gerät. Ihre Fragen, Notizen und Antworten verlassen es niemals.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "Was möchten Sie tun <Modus>?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "„DiaryVault fragen“ aktivieren",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Feedback zu „DiaryVault fragen“",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Passende Notizen werden gesucht …",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Antwort wird geschrieben …",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Fragen Sie nach einer Person, einem Ort oder einem Ereignis, über das Sie geschrieben haben. DiaryVault findet passende Einträge und verwendet sie, um eine kurze Antwort zu verfassen.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Finden Sie Antworten in Ihren Notizen",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Das Modell wird auf dieses Gerät geladen …",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Keine übereinstimmenden Einträge. Versuchen Sie es mit einem Namen oder einem Schlüsselwort aus Ihren Notizen.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "Nach einem einmaligen Herunterladen des Modells können Sie Fragen stellen, ohne eine Internetverbindung zu haben.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Auch offline arbeiten",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ihre Fragen und Notizen bleiben auf diesem Gerät. Der Assistent verwendet übereinstimmende unverschlüsselte Notizen.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Ihre Notizen bleiben auf diesem Gerät",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Stellen Sie eine Frage zu Ihren Notizen",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "Modell entfernen",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Sie müssen das Modell erneut herunterladen, um Fragen zu stellen.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Fragen"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Zeigen Sie den lokalen Terminplaner-Assistenten auf Ihrem Startbildschirm an.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("Verwendete Noten"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Stopp"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "Antwort abgebrochen.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "Das Modell hat zu lange gebraucht, um zu antworten. Versuchen Sie es mit einer kürzeren Frage.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Das heruntergeladene Modell wird überprüft …",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage(
       "Automatische Synchronisation",
@@ -363,6 +458,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Notiz konnte nicht gespeichert werden",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Es konnte keine E-Mail-App geöffnet werden.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Feedback für DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "Die Fingerabdruck authentifizierung sollte in den Geräteeinstellungen aktiviert sein",
@@ -465,9 +566,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "Hinweis wird unverschlüsselt gespeichert",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Synchronisierung der Notizen erfolgreich",
     ),
@@ -491,7 +592,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Passphrase"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Passphrase"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Die Passphrasen stimmen nicht überein",
     ),
@@ -707,6 +808,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Diese Notiz entsperren",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Klassische Startseite verwenden",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Zurück zur einfacheren Notizenliste ohne erweiterte Vorschauen",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Verwenden Sie stattdessen Passphrase",
     ),
@@ -775,7 +882,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "Du hast nicht gespeicherte Änderungen",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Wiederherstellungscode",
     ),

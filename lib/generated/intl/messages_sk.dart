@@ -20,17 +20,24 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'sk';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Prebieha sťahovanie modelu… ${percent} %";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Žiadne ďalšie zhody', one: '1 ďalšia zhoda', other: '${count} ďalšie(-ích) zhody(-ód)')}";
+
+  static String m2(term) => "Vyhľadávané poznámky pre výraz „${term}“";
+
+  static String m3(imported, skipped, failed) =>
       "Importované ${imported} poznámky, preskočené ${skipped} existujúce, ${failed} zlyhalo";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "Importované ${imported} poznámky, preskočené ${skipped} existujúce poznámky";
 
-  static String m2(count) => "Importované ${count} poznámky";
+  static String m5(count) => "Importované ${count} poznámky";
 
-  static String m3(minLength) => "Heslo musí mať aspoň ${minLength} znakov";
+  static String m6(minLength) => "Heslo musí mať aspoň ${minLength} znakov";
 
-  static String m4(time) => "Notifikácia o ${time}";
+  static String m7(time) => "Notifikácia o ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -49,6 +56,94 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("Verzia aplikácie"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Chcete sa odhlásiť?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("Opýtajte sa DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Stiahnuť model (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "Budete potrebovať pripojenie na internet a 533 MB voľného miesta. Po dokončení sťahovania môžete začať klásť otázky.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Model sa nepodarilo stiahnuť. Skontrolujte pripojenie a voľné miesto a potom to skúste znova.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Stiahnuť miestny model",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Skúste sa opýtať na osobu, miesto alebo udalosť, o ktorej ste písali.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault beží výlučne na vašom zariadení. Vaše otázky, poznámky a odpovede ho nikdy neopustia.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "Čo by ste chceli vyskúšať? ",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Povoliť funkciu Opýtať sa DiaryVault",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Niečo je zle! Prosím skúste to znova.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Spätná väzba týkajúca sa funkcie „Opýtať sa DiaryVault“",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Hľadajú sa zodpovedajúce poznámky…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Píše sa odpoveď…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Opýtajte sa na osobu, miesto alebo udalosť, o ktorej ste písali. DiaryVault nájde zodpovedajúce záznamy a použije ich na napísanie krátkej odpovede.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Nájdite odpovede vo svojich poznámkach",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Načítava sa model na tomto zariadení…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Žiadne zodpovedajúce položky. Skúste zadať názov alebo kľúčové slovo z vašich poznámok.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "Po jednorazovom stiahnutí modelu môžete klásť otázky aj bez pripojenia na internet.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Funguje offline",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Vaše otázky a poznámky zostávajú v tomto zariadení. Asistent používa zodpovedajúce nezašifrované poznámky.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Vaše poznámky zostanú v tomto zariadení",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Položte otázku týkajúcu sa vašich poznámok",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "Odstrániť model",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Ak chcete klásť otázky, budete si musieť model znova stiahnuť.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Požiadajte "),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Zobraziť miestneho asistenta denníka na domovskej obrazovke.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("Použité bankovky"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Zastaviť"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "Odpovedanie bolo zastavené.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "Modelu trvalo príliš dlho, kým odpovedal. Skúste kratšiu otázku.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Prebieha kontrola stiahnutého modelu…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("Auto-synchronizácia"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -346,6 +441,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Uloženie poznámky neúspešné",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Nepodarilo sa otvoriť e-mailovú aplikáciu.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Spätná väzba pre DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "Autentifikácia odtlačkom prsta potrebuje povolenie v nastaveniach zariadenia",
@@ -448,9 +549,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "Poznámka sa uloží nešifrovaná",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Synchronizovanie poznámok úspešné",
     ),
@@ -472,7 +573,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Heslo:"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Heslo:"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Heslá sa nezhodujú",
     ),
@@ -688,6 +789,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Odomknúť túto poznámku",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Použiť klasickú domovskú stránku",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Vrátiť sa k jednoduchšiemu zoznamu poznámok bez rozšírených náhľadov",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Namiesto toho použite prístupovú frázu",
     ),
@@ -758,7 +865,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "Máte neuložené zmeny",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Váš kód na obnovenie",
     ),

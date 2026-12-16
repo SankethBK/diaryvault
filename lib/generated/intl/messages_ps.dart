@@ -20,17 +20,24 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ps';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "د ماډل ډاونلوډ کیږي… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'هیڅ اضافي سمونونه نشته', one: '1 اضافي سمون', other: '${count} اضافي سمونونه')}";
+
+  static String m2(term) => "د \"${term}\" لپاره یادښتونه ولټول شول";
+
+  static String m3(imported, skipped, failed) =>
       "وارد شوي ${imported} یادښتونه، پریښودل شوی ${skipped} موجوده، ${failed}";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "وارد شوي ${imported} یادښتونه، له ${skipped} شته یادښتونه";
 
-  static String m2(count) => "وارد شوي ${count} یادښتونه";
+  static String m5(count) => "وارد شوي ${count} یادښتونه";
 
-  static String m3(minLength) => "پاسفون باید لږترلږه ${minLength} حروف وي";
+  static String m6(minLength) => "پاسفون باید لږترلږه ${minLength} حروف وي";
 
-  static String m4(time) => "تاسو ته به په ${time} کې خبر درکړل شي";
+  static String m7(time) => "تاسو ته به په ${time} کې خبر درکړل شي";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -49,6 +56,96 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("د اپلیکیشن نسخه"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "ایا تاسو د وتلو په اړه ډاډه یاست ؟",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage(
+      "له DiaryVault څخه وپوښتئ",
+    ),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "ماډل ډاونلوډ کړئ (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "تاسو به انټرنیټ اتصال او 533 MB وړیا ځای ته اړتیا ولرئ. کله چې ډاونلوډ بشپړ شي، تاسو کولی شئ د پوښتنو کولو پیل وکړئ.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "ماډل نشي ډاونلوډ کېدای. خپله اړیکه او خالي ځای وګورئ، بیا هڅه وکړئ.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "ځایی ماډل ډاونلوډ کړئ",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "د یو شخص، ځای یا پیښې په اړه پوښتنه کولو هڅه وکړئ چې تاسو یې په اړه لیکلي دي.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault په بشپړ ډول ستاسو په وسیله کې کار کوي. ستاسو پوښتنې، یادښتونه او ځوابونه هیڅکله له دې څخه نه ځي.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "تاسو څه موندل غواړئ؟",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "د ډایري والټ څخه د پوښتنې کولو وړتیا ورکړئ",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "یو څه ناسم دي، مهرباني وکړئ بیا هڅه وکړئ",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "د ډایري والټ څخه د پوښتنې په اړه نظر",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "د سمون لرونکو یادښتونو موندل…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage("د ځواب لیکل…"),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "د هغه شخص، ځای یا پیښې په اړه پوښتنه وکړئ چې تاسو یې په اړه لیکلي دي. DiaryVault سمې ننوتنې مومي او د لنډ ځواب لیکلو لپاره یې کاروي.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "په خپلو یادښتونو کې ځوابونه ومومئ",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "په دې وسیله کې د ماډل پورته کول…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "هیڅ سمون لرونکي ننوتنې نشته. د خپلو یادښتونو څخه د یو نوم یا کلیدي کلمې هڅه وکړئ.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "د یو ځل لپاره د ماډل ډاونلوډ کولو وروسته، تاسو کولی شئ پرته له انټرنیټ اتصال څخه پوښتنې وکړئ.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "بې انټرنېټه کار کوي",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "ستاسو پوښتنې او یادښتونه په دې وسیله کې پاتې کیږي. مرستيال د سمون لرونکي نه کوډ شوي یادښتونه کاروي.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "ستاسو یادښتونه په دې وسیله کې پاتې کیږي",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "د خپلو یادښتونو په اړه پوښتنه وکړئ",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("ماډل لرې کړئ"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "تاسو به اړتیا ولرئ چې د پوښتنو د کولو لپاره یو ځل بیا ماډل ډاونلوډ کړئ.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("پوښتنه"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "په خپل کورني سکرین کې د ځایی ډایري مرستيال وښایاست.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "استفاده شوې یادښتونه",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage(
+      "له ځان په مکمله توګه بېخي سم څه",
+    ),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "ځواب ورکول بند شول.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "ماډل د ځواب ورکولو لپاره ډیر وخت ونیوه. یو لنډه پوښتنه وکړئ.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "ډاونلوډ شوی ماډل چیک کیږي…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("اتومات هممهالي"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -342,6 +439,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "د یادښت خوندي کولو کې پاتې راغلی",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "د ایمېل اپلیکیشن نشي خلاصولی.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "د DiaryVault لپاره نظرونه",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "د ګوتو نښو auth باید د وسیلې په ترتیباتو کې فعال شي",
@@ -436,9 +539,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "یادښت به خوندي شي غیر کوډ شوی",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "د یادښتونو همغږي بریالی شو",
     ),
@@ -460,7 +563,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("پټ ټکي"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("پټ ټکي"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "د پاس جملې سره سمون نه خوري",
     ),
@@ -660,6 +763,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "دا یادداشت خلاص کړئ",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "کلاسیک کور پاڼه وکاروئ",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "د بډایه مخکتنو پرته ساده یادښتونو لیست ته بیرته وګرځئ",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "پرځای یې پاسفټ وکاروئ",
     ),
@@ -726,7 +835,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "تاسو نه خوندي شوي بدلونونه لرئ.",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "ستاسو د بیا رغونې کوډ",
     ),

@@ -12,8 +12,8 @@ on:
 
 env:
   # Keep FLUTTER_VERSION in sync with .fvmrc.
-  # JAVA_VERSION must be 17+: the Android build uses AGP 8.7.3 / Gradle 8.12.
-  FLUTTER_VERSION: '3.32.0'
+  # AGP 9 and Gradle 9 require JDK 17 or later.
+  FLUTTER_VERSION: '3.47.9'
   JAVA_VERSION: '17'
 
 jobs:
@@ -99,7 +99,7 @@ jobs:
       # from the prebuilt .so files with llvm-strip, so the NDK must be present
       # even though nothing here compiles native code. Version is read from
       # build.gradle so the two can't drift apart.
-      # build-tools 35.0.0 matches compileSdkVersion 35 in build.gradle.
+      # AGP 9.1 uses Android SDK Build Tools 36.0.0.
       - name: Install pinned NDK and build-tools
         run: |
           NDK_VERSION=$(sed -n 's/^[[:space:]]*ndkVersion[[:space:]]*"\([^"]*\)".*/\1/p' android/app/build.gradle)
@@ -109,7 +109,7 @@ jobs:
           fi
           echo "Installing ndk;$NDK_VERSION"
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "ndk;$NDK_VERSION" "build-tools;35.0.0"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "ndk;$NDK_VERSION" "build-tools;36.0.0"
 
       # Step 6 & 7: Create keystore and key.properties if ALL signing secrets are present
       - name: Create keystore and key.properties

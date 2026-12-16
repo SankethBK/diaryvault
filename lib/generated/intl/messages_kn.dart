@@ -20,18 +20,26 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'kn';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) =>
+      "ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ಹೊಂದಾಣಿಕೆಗಳಿಲ್ಲ', one: '1 ಹೆಚ್ಚುವರಿ ಹೊಂದಾಣಿಕೆ', other: '${count} ಹೆಚ್ಚುವರಿ ಹೊಂದಾಣಿಕೆಗಳು')}";
+
+  static String m2(term) => "\"${term}\" ಗಾಗಿ ನೋಟ್‌ಗಳನ್ನು ಹುಡುಕಲಾಗಿದೆ";
+
+  static String m3(imported, skipped, failed) =>
       "${imported} ಟಿಪ್ಪಣಿಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ, ${skipped} ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ, ${failed} ವಿಫಲವಾಗಿದೆ";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "${imported} ಟಿಪ್ಪಣಿಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ, ${skipped} ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಟಿಪ್ಪಣಿಗಳನ್ನು ಬಿಟ್ಟುಬಿಡಲಾಗಿದೆ";
 
-  static String m2(count) => "${count} ಟಿಪ್ಪಣಿಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ";
+  static String m5(count) => "${count} ಟಿಪ್ಪಣಿಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "ಪಾಸ್‌ಫ್ರೇಸ್ ಕನಿಷ್ಠ ${minLength} ಅಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕು";
 
-  static String m4(time) => "ನಿಮಗೆ ${time} ಸಮಯದಲ್ಲಿ ಸೂಚಿಸಲಾಗುವುದು";
+  static String m7(time) => "ನಿಮಗೆ ${time} ಸಮಯದಲ್ಲಿ ಸೂಚಿಸಲಾಗುವುದು";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +58,94 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("ಅಪ್ಲಿಕೇಶನ್ ಆವೃತ್ತಿ"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "ಲಾಗ್ ಔಟ್ ಮಾಡುವ ಕುರಿತು ನೀವು ಖಚಿತವಾಗಿರುವಿರಾ?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("DiaryVault ಅನ್ನು ಕೇಳಿ"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "ನಿಮಗೆ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಮತ್ತು 533 MB ಉಚಿತ ಸ್ಥಳಾವಕಾಶದ ಅಗತ್ಯವಿದೆ. ಡೌನ್‌ಲೋಡ್ ಪೂರ್ಣಗೊಂಡ ನಂತರ, ನೀವು ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಲು ಪ್ರಾರಂಭಿಸಬಹುದು.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕ ಮತ್ತು ಖಾಲಿ ಸ್ಥಳವನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "ಸ್ಥಳೀಯ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "ನೀವು ಬರೆದಿರುವ ವ್ಯಕ್ತಿ, ಸ್ಥಳ ಅಥವಾ ಘಟನೆಯ ಬಗ್ಗೆ ಕೇಳಲು ಪ್ರಯತ್ನಿಸಿ.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault ಸಂಪೂರ್ಣವಾಗಿ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು, ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಅದನ್ನು ಎಂದಿಗೂ ಬಿಟ್ಟು ಹೋಗುವುದಿಲ್ಲ.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "ನೀವು ಏನನ್ನು ಹುಡುಕಲು ಬಯಸುತ್ತೀರಿ?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Based on your request your order OD 432369827043832400 has been cancelled",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "ಆಸ್ಕ್ ಡೈರಿವಾಲ್ಟ್ ಕುರಿತು ಪ್ರತಿಕ್ರಿಯೆ",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "ಹೊಂದಾಣಿಕೆಯಾಗುವ ಟಿಪ್ಪಣಿಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "ಪ್ರತ್ಯುತ್ತರ ಬರೆಯಲಾಗುತ್ತಿದೆ…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "ನೀವು ಬರೆದಿರುವ ವ್ಯಕ್ತಿ, ಸ್ಥಳ ಅಥವಾ ಘಟನೆಯ ಬಗ್ಗೆ ಕೇಳಿ. DiaryVault ಹೊಂದಾಣಿಕೆಯಾಗುವ ನಮೂದುಗಳನ್ನು ಹುಡುಕುತ್ತದೆ ಮತ್ತು ಸಂಕ್ಷಿಪ್ತ ಉತ್ತರವನ್ನು ಬರೆಯಲು ಅವುಗಳನ್ನು ಬಳಸುತ್ತದೆ.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉತ್ತರಗಳನ್ನು ಹುಡುಕಿ",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "ಈ ಸಾಧನದಲ್ಲಿ ಮಾದರಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "ಹೊಂದಾಣಿಕೆಯಾಗುವ ನಮೂದುಗಳಿಲ್ಲ. ನಿಮ್ಮ ಟಿಪ್ಪಣಿಯಿಂದ ಹೆಸರು ಅಥವಾ ಕೀವರ್ಡ್ ಅನ್ನು ಪ್ರಯತ್ನಿಸಿ.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "ಒಂದು ಬಾರಿ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ನಂತರ, ನೀವು ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲದೆ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಬಹುದು.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಟಿಪ್ಪಣಿಗಳು ಈ ಸಾಧನದಲ್ಲಿಯೇ ಉಳಿಯುತ್ತವೆ. ಸಹಾಯಕರು ಹೊಂದಾಣಿಕೆಯಾಗುವ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡದ ಟಿಪ್ಪಣಿಗಳನ್ನು ಬಳಸುತ್ತಾರೆ.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳು ಈ ಸಾಧನದಲ್ಲಿಯೇ ಉಳಿಯುತ್ತವೆ",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಕೇಳಿ",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "ಮಾದರಿಯನ್ನು ತೆಗೆದುಹಾಕಿ",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಲು ನೀವು ಮಾದರಿಯನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕಾಗುತ್ತದೆ.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("ಕೇಳಿ"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "ನಿಮ್ಮ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಸ್ಥಳೀಯ ಡೈರಿ ಅಸಿಸ್ಟೆಂಟ್ ಅನ್ನು ತೋರಿಸಿ.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("ಬಳಸಿದ ನೋಟ್‌ಗಳು"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("ನಿಲ್ಲಿಸಿ"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "ಪ್ರತ್ಯುತ್ತರ ನಿಲ್ಲಿಸಲಾಗಿದೆ.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "ಮಾಡೆಲ್‌ಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಲು ತುಂಬಾ ಸಮಯ ತೆಗೆದುಕೊಂಡಿತು. ಹೆಚ್ಚು ಚಿಕ್ಕ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳಿ ನೋಡಿ.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಮಾದರಿಯನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("ಸ್ವಯಂ ಸಿಂಕ್ರೊನೈಸ್"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -356,6 +452,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "ಟಿಪ್ಪಣಿಯನ್ನು ಉಳಿಸಲು ವಿಫಲವಾಗಿದೆ",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "ಇಮೇಲ್ ಆ್ಯಪ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault ಗಾಗಿ ಪ್ರತಿಕ್ರಿಯೆ",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "ಸಾಧನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ದೃಢೀಕರಣವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಬೇಕು",
@@ -457,9 +559,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "ಟಿಪ್ಪಣಿಯನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡದೆ ಉಳಿಸಲಾಗುತ್ತದೆ",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "ಟಿಪ್ಪಣಿಗಳ ಸಿಂಕ್ ಯಶಸ್ವಿಯಾಗಿದೆ",
     ),
@@ -481,7 +583,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("ಪಾಸ್‌ಫ್ರೇಸ್"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("ಪಾಸ್‌ಫ್ರೇಸ್"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "ಪಾಸ್‌ಫ್ರೇಸ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ",
     ),
@@ -697,6 +799,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "ಈ ಟಿಪ್ಪಣಿಯನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಿ",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "ಕ್ಲಾಸಿಕ್ ಹೋಮ್ ಪೇಜ್ ಬಳಸಿ",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "ರಿಚ್ ಪ್ರಿವ್ಯೂಗಳಿಲ್ಲದೆ ಸರಳವಾದ ನೋಟ್ ಲಿಸ್ಟ್‌ಗೆ ಹಿಂತಿರುಗಿ",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "ಬದಲಿಗೆ ಪಾಸ್‌ಫ್ರೇಸ್ ಬಳಸಿ",
     ),
@@ -767,7 +875,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "ನೀವು ಉಳಿಸದ ಬದಲಾವಣೆಗಳನ್ನು ಹೊಂದಿರುವಿರಿ",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "ನಿಮ್ಮ ಮರುಪಡೆಯುವಿಕೆ ಕೋಡ್",
     ),

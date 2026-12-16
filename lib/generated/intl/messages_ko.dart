@@ -20,17 +20,24 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ko';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "모델 다운로드 중… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: '추가 일치 항목 없음', one: '추가 일치 항목 1개', other: '${count}개의 추가 일치 항목')}";
+
+  static String m2(term) => "\'${term}\'에 대한 메모 검색";
+
+  static String m3(imported, skipped, failed) =>
       "가져온 ${imported} 메모, ${skipped} 기존 항목 건너뜀, ${failed} 실패";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "가져온 ${imported} 메모, 기존 메모 ${skipped} 건너뜀";
 
-  static String m2(count) => "가져온 메모 ${count} 개";
+  static String m5(count) => "가져온 메모 ${count} 개";
 
-  static String m3(minLength) => "암호는 ${minLength} 자 이상이어야 합니다";
+  static String m6(minLength) => "암호는 ${minLength} 자 이상이어야 합니다";
 
-  static String m4(time) => "알림 시간: ${time}";
+  static String m7(time) => "알림 시간: ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -49,6 +56,76 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("앱 버전"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "정말 로그아웃하시겠습니까?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("DiaryVault에 문의하기"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage("모델 다운로드(533MB)"),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "인터넷 연결과 533MB의 여유 공간이 필요합니다. 다운로드가 완료되면 질문을 시작할 수 있습니다.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "모델을 다운로드할 수 없습니다. 인터넷 연결 상태와 여유 공간을 확인한 후 다시 시도하세요.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage("로컬 모델 다운로드"),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "여러분이 쓴 글에 등장하는 인물, 장소 또는 사건에 대해 질문해 보세요.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault는 전적으로 사용자의 기기에서 실행됩니다. 사용자의 질문, 메모, 답변은 기기를 절대 벗어나지 않습니다.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage("뭐 궁금한 거 있어?"),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault에 문의하기 활성화",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "문제가 발생했습니다. 다시 시도해 보십시오.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault 질문에 대한 피드백",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "일치하는 노트 찾기...",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage("답글 작성 중…"),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "기록한 사람, 장소 또는 이벤트에 대해 질문하세요. DiaryVault가 일치하는 항목을 찾아 이를 사용하여 짧은 답변을 작성합니다.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage("노트에서 답변 찾기"),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "이 기기에 모델을 로드하는 중...",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "일치하는 항목이 없습니다. 노트에 있는 이름이나 키워드를 입력해 보세요.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "모델을 한 번 다운로드한 후에는 인터넷 연결 없이도 질문할 수 있습니다.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage("오프라인에서 작동"),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "질문과 메모는 이 기기에 저장됩니다. 어시스턴트는 일치하는 암호화되지 않은 메모를 사용합니다.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "메모는 이 기기에 저장됩니다.",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage("노트에 대해 질문하기"),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("모델 삭제"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "질문을 하려면 모델을 다시 다운로드해야 합니다.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("질문하기"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "홈 화면에 로컬 다이어리 도우미를 표시합니다.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("사용된 지폐"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("정지"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage("답장이 중단되었습니다."),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "모델이 응답하는 데 너무 오래 걸렸습니다. 더 짧은 질문을 해보세요.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "다운로드한 모델을 확인하는 중...",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("자동 동기화"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -270,6 +347,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "exportToPlainText": MessageLookupByLibrary.simpleMessage("일반 텍스트로 내보내기"),
     "failedToFetchNote": MessageLookupByLibrary.simpleMessage("노트를 가져오지 못했습니다"),
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage("노트 저장에 실패했습니다"),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "이메일 앱을 열 수 없습니다.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault에 대한 피드백",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage("지문 인증은 기기 설정에서 활성화되어야 합니다"),
     "fingerprintLoginFailed": MessageLookupByLibrary.simpleMessage("지문 로그인 실패"),
@@ -346,9 +429,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "메모는 암호화되지 않은 상태로 저장됩니다",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "노트 동기화가 성공적으로 완료되었습니다",
     ),
@@ -368,7 +451,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Passphrase"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Passphrase"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "암호가 일치하지 않습니다",
     ),
@@ -518,6 +601,10 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "unlockNoteAction": MessageLookupByLibrary.simpleMessage("메모 잠금 해제"),
     "unlockThisNote": MessageLookupByLibrary.simpleMessage("이 메모 잠금 해제"),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage("기존 홈페이지 사용"),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "리치 미리 보기 없이 더 간단한 노트 목록으로 되돌리기",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage("대신 암호 사용"),
     "video": MessageLookupByLibrary.simpleMessage("비디오"),
     "visitWebsite": MessageLookupByLibrary.simpleMessage("당사 홈페이지 방문"),
@@ -576,7 +663,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "저장되지 않은 변경사항이 있습니다",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage("복구 코드"),
   };
 }

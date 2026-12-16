@@ -338,5 +338,53 @@
   "writingDays": "дней",
   "writingLongestStreak": "Самую длинную серию прибыльных позиций",
   "writingTotalWords": "Итого слов",
-  "yourRecoveryCodeTitle": "Код восстановления"
+  "yourRecoveryCodeTitle": "Код восстановления",
+  "askDiary": "Спросите DiaryVault",
+  "askDiaryDownloadError": "Не удалось загрузить модель. Проверьте подключение и свободное место, затем повторите попытку.",
+  "askDiaryDownloadProgress": "Загрузка модели… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Загрузить локальную модель",
+  "askDiaryEmptyDescription": "Попробуйте спросить о человеке, месте или событии, о которых вы писали.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault работает исключительно на вашем устройстве. Ваши вопросы, заметки и ответы никогда не покидают его.",
+  "askDiaryEmptyTitle": "Что бы вы хотели сделать",
+  "askDiaryError": "Что-то пошло не так. Пожалуйста, попробуйте еще раз.",
+  "askDiaryFeedbackSubject": "Обратная связь по поводу запроса в DiaryVault",
+  "askDiaryFindingNotes": "Поиск совпадающих заметок…",
+  "askDiaryGenerating": "Написание ответа…",
+  "askDiaryIntroDescription": "Задайте вопрос о человеке, месте или событии, о которых вы писали. DiaryVault находит соответствующие записи и использует их, чтобы написать короткий ответ.",
+  "askDiaryIntroTitle": "Найдите ответы в своих заметках",
+  "askDiaryLoadingModel": "Загрузка модели на это устройство…",
+  "askDiaryNoMatches": "Нет совпадающих записей. Попробуйте ввести имя или ключевое слово из своих заметок.",
+  "askDiaryOfflineDescription": "После однократной загрузки модели вы можете задавать вопросы без подключения к Интернету.",
+  "askDiaryOfflineTitle": "Работает в автономном режиме",
+  "askDiaryPrivacy": "Ваши вопросы и заметки остаются на этом устройстве. Помощник использует соответствующие незашифрованные заметки.",
+  "askDiaryPrivateTitle": "Ваши заметки останутся на этом устройстве",
+  "askDiaryQuestion": "Задайте вопрос о своих заметках",
+  "askDiaryRemoveModel": "Удалить модель",
+  "askDiaryRemoveModelMessage": "Чтобы задавать вопросы, вам нужно будет снова скачать модель.",
+  "askDiarySend": "Спросить",
+  "askDiarySettingsDescription": "Показать помощника по местному дневнику на главном экране.",
+  "askDiarySources": "Использованные банкноты",
+  "askDiaryStop": "Остановка",
+  "askDiaryStopped": "Ответ прекращен.",
+  "askDiaryTimedOut": "Модель слишком долго отвечала. Попробуйте задать более короткий вопрос.",
+  "askDiaryVerifying": "Проверка загруженной модели…",
+  "feedbackEmailUnavailable": "Не удалось открыть приложение электронной почты.",
+  "feedbackSubject": "Отзыв о DiaryVault",
+  "useOldHomePageUI": "Использовать классическую главную страницу",
+  "useOldHomePageUIDescription": "Вернуться к более простому списку заметок без расширенных предварительных просмотров",
+  "askDiaryToolMatches": "{count, plural, =0{Нет дополнительных совпадений} =1{1 дополнительное совпадение} other{{count} дополнительных совпадений}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

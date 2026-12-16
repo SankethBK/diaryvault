@@ -337,5 +337,64 @@
   "writingDays": "أيام",
   "writingLongestStreak": "أطول سلسلة فوز:",
   "writingTotalWords": "مجموع الكلمات",
-  "yourRecoveryCodeTitle": "رمز الاسترداد"
+  "yourRecoveryCodeTitle": "رمز الاسترداد",
+  "askDiary": "اسأل DiaryVault",
+  "askDiaryDownload": "تنزيل النموذج (533 ميجابايت)",
+  "askDiaryDownloadDescription": "ستحتاج إلى اتصال بالإنترنت ومساحة خالية تبلغ 533 ميجابايت. بمجرد انتهاء التنزيل، يمكنك البدء في طرح الأسئلة.",
+  "askDiaryDownloadError": "تعذّر تنزيل النموذج. تحقق من اتصالك ومساحتك الخالية، ثم حاول مرة أخرى.",
+  "askDiaryDownloadProgress": "جارٍ تنزيل النموذج… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "تنزيل النموذج المحلي",
+  "askDiaryEmptyDescription": "حاول أن تسأل عن شخص أو مكان أو حدث كتبت عنه.",
+  "askDiaryEmptyPrivacy": "يعمل تطبيق Ask DiaryVault بالكامل على جهازك. ولا تغادر أسئلتك وملاحظاتك وإجاباتك الجهاز أبدًا.",
+  "askDiaryEmptyTitle": "ماذا تريد أن تعرف؟",
+  "askDiaryEnable": "تمكين Ask DiaryVault",
+  "askDiaryError": "لقد حدث خطأ ما. برجاء إعادة المحاولة.",
+  "askDiaryFeedbackSubject": "ملاحظات تتعلق بـ ask diaryvault",
+  "askDiaryFindingNotes": "جارٍ البحث عن الملاحظات المطابقة…",
+  "askDiaryGenerating": "جارٍ كتابة رد…",
+  "askDiaryIntroDescription": "اسأل عن شخص أو مكان أو حدث كتبت عنه. يعثر DiaryVault على الإدخالات المطابقة ويستخدمها لكتابة إجابة قصيرة.",
+  "askDiaryIntroTitle": "اعثر على الإجابات في ملاحظاتك",
+  "askDiaryLoadingModel": "جارٍ تحميل النموذج على هذا الجهاز...",
+  "askDiaryNoMatches": "لا توجد إدخالات مطابقة. جرّب اسمًا أو كلمة رئيسية من ملاحظاتك.",
+  "askDiaryOfflineDescription": "بعد تنزيل النموذج لمرة واحدة، يمكنك طرح الأسئلة من دون اتصال بالإنترنت.",
+  "askDiaryOfflineTitle": "يعمل دون اتصال انترنت",
+  "askDiaryPrivacy": "تظل أسئلتك وملاحظاتك على هذا الجهاز. يستخدم المساعد الملاحظات غير المشفرة المطابقة.",
+  "askDiaryPrivateTitle": "ستبقى ملاحظاتك على هذا الجهاز",
+  "askDiaryQuestion": "اطرح سؤالاً حول ملاحظاتك",
+  "askDiaryRemoveModel": "إزالة النموذج",
+  "askDiaryRemoveModelMessage": "ستحتاج إلى تنزيل النموذج مرة أخرى لطرح الأسئلة.",
+  "askDiarySend": "اطرح الأسئلة",
+  "askDiarySettingsDescription": "اعرض مساعد المفكرة المحلية على شاشتك الرئيسية.",
+  "askDiarySources": "الأوراق النقدية المستخدمة",
+  "askDiaryStop": "التوقف عن استخدام الرد",
+  "askDiaryStopped": "تم إيقاف الرد.",
+  "askDiaryTimedOut": "استغرق النموذج وقتًا طويلاً جدًا للرد. حاول طرح سؤال أقصر.",
+  "askDiaryToolMatches": "{count, plural, =0{لا توجد تطابقات إضافية} =1{تطابق إضافي واحد} other{{count} تطابقات إضافية}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "تم البحث عن \"{term}\" في الملاحظات",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "جارٍ التحقق من النموذج الذي تم تنزيله...",
+  "feedbackEmailUnavailable": "تعذّر فتح تطبيق البريد الإلكتروني.",
+  "feedbackSubject": "ملاحظات حول DiaryVault",
+  "useOldHomePageUI": "استخدام الصفحة الرئيسية الكلاسيكية",
+  "useOldHomePageUIDescription": "العودة إلى قائمة الملاحظات الأبسط دون معاينات غنية"
 }

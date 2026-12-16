@@ -338,5 +338,64 @@
   "writingDays": "siku",
   "writingLongestStreak": "Mlolongo mrefu zaidi",
   "writingTotalWords": "Jumla ya maneno",
-  "yourRecoveryCodeTitle": "Msimbo wako wa kurejesha"
+  "yourRecoveryCodeTitle": "Msimbo wako wa kurejesha",
+  "askDiary": "Muulize DiaryVault",
+  "askDiaryDownload": "Pakua modeli (MB 533)",
+  "askDiaryDownloadDescription": "Utahitaji muunganisho wa intaneti na nafasi ya bure ya MB 533. Mara baada ya upakuaji kukamilika, unaweza kuanza kuuliza maswali.",
+  "askDiaryDownloadError": "Imeshindwa kupakua modeli. Angalia muunganisho wako na nafasi iliyo wazi, kisha ujaribu tena.",
+  "askDiaryDownloadProgress": "Inapakua modeli… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Pakua modeli ya eneo husika",
+  "askDiaryEmptyDescription": "Jaribu kuuliza kuhusu mtu, mahali au tukio ambalo umeandika kulihusu.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault inafanya kazi kabisa kwenye kifaa chako. Maswali yako, maelezo na majibu yako hayaondoki kamwe.",
+  "askDiaryEmptyTitle": "Je, ungependa kufahamu nini? ",
+  "askDiaryEnable": "Wezesha Uliza DiaryVault",
+  "askDiaryError": "Hitilafu imetokea. Tafadhali jaribu tena.",
+  "askDiaryFeedbackSubject": "Maoni kuhusu kuuliza diaryvault",
+  "askDiaryFindingNotes": "Inatafuta madokezo yanayolingana…",
+  "askDiaryGenerating": "Inaandika jibu…",
+  "askDiaryIntroDescription": "Uliza kuhusu mtu, mahali au tukio ambalo umeandika kulihusu. DiaryVault hupata maingizo yanayolingana na kuyatumia kuandika jibu fupi.",
+  "askDiaryIntroTitle": "Pata majibu katika madokezo yako",
+  "askDiaryLoadingModel": "Inapakia modeli kwenye kifaa hiki…",
+  "askDiaryNoMatches": "Hakuna maingizo yanayolingana. Jaribu jina au neno kuu kutoka kwenye madokezo yako.",
+  "askDiaryOfflineDescription": "Baada ya kupakua modeli mara moja, unaweza kuuliza maswali bila muunganisho wa intaneti.",
+  "askDiaryOfflineTitle": "Inafanya kazi nje ya mtandao",
+  "askDiaryPrivacy": "Maswali na maelezo yako hubaki kwenye kifaa hiki. Msaidizi hutumia madokezo yanayolingana ambayo hayajasimbwa.",
+  "askDiaryPrivateTitle": "Vidokezo vyako vinabaki kwenye kifaa hiki",
+  "askDiaryQuestion": "Uliza swali kuhusu madokezo yako",
+  "askDiaryRemoveModel": "Ondoa modeli",
+  "askDiaryRemoveModelMessage": "Utahitaji kupakua modeli tena ili kuuliza maswali.",
+  "askDiarySend": "Uliza",
+  "askDiarySettingsDescription": "Onyesha msaidizi wa daftari la matukio la eneo husika kwenye skrini yako ya mwanzo.",
+  "askDiarySources": "Noti zilizotumika",
+  "askDiaryStop": "Simamisha",
+  "askDiaryStopped": "Jibu limekomeshwa.",
+  "askDiaryTimedOut": "Modeli ilichukua muda mrefu sana kujibu. Jaribu kuuliza swali fupi.",
+  "askDiaryToolMatches": "{count, plural, =0{Hakuna matokeo mengine yanayolingana} =1{Matokeo 1 jingine linalingana} other{{count} matokeo mengine yanayolingana}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "Dokezo zilizotafutwa za \"{term}\"",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "Inakagua modeli iliyopakuliwa…",
+  "feedbackEmailUnavailable": "Imeshindwa kufungua programu ya barua pepe.",
+  "feedbackSubject": "Maoni kwa ajili ya DiaryVault",
+  "useOldHomePageUI": "Tumia ukurasa wa mwanzo wa kawaida",
+  "useOldHomePageUIDescription": "Rejea kwenye orodha rahisi ya madokezo bila hakiki za kina"
 }

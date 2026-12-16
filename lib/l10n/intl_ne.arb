@@ -337,5 +337,64 @@
   "writingDays": "दिन",
   "writingLongestStreak": "सबैभन्दा लामो लकीर",
   "writingTotalWords": "कुल शब्दहरू",
-  "yourRecoveryCodeTitle": "तपाईंको रिकभरी कोड"
+  "yourRecoveryCodeTitle": "तपाईंको रिकभरी कोड",
+  "askDiary": "DiaryVault लाई सोध्नुहोस्",
+  "askDiaryDownload": "मोडेल डाउनलोड गर्नुहोस् (533 MB)",
+  "askDiaryDownloadDescription": "तपाईँलाई इन्टरनेट कनेक्सन र 533 MB खाली ठाउँ चाहिन्छ। डाउनलोड पूरा भएपछि, तपाईं प्रश्नहरू सोध्न सुरु गर्न सक्नुहुन्छ।",
+  "askDiaryDownloadError": "मोडेल डाउनलोड गर्न सकिएन । आफ्नो कनेक्टिभिटी र खाली ठाउँ जाँच गर्नुहोस्, त्यसपछि फेरि प्रयास गर्नुहोस्।",
+  "askDiaryDownloadProgress": "मोडेल डाउनलोड भइरहेको छ... {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "स्थानीय मोडेल डाउनलोड गर्नुहोस्",
+  "askDiaryEmptyDescription": "तपाईंले लेख्नुभएको कुनै व्यक्ति, स्थान वा घटनाको बारेमा सोध्ने प्रयास गर्नुहोस्।",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault पूर्ण रूपमा तपाईंको उपकरणमा चल्छ। तपाईंका प्रश्नहरू, नोटहरू र उत्तरहरू कहिल्यै त्यहाँबाट बाहिर जान्दैनन्।",
+  "askDiaryEmptyTitle": "तपाईँ यो कार्य गर्न चाहनुहुन्छ ?",
+  "askDiaryEnable": "'Ask DiaryVault' सक्षम गर्नुहोस्",
+  "askDiaryError": "केही गलत भयो, कृपया पछि फेरि प्रयास गर्नुहोस् ।",
+  "askDiaryFeedbackSubject": "Ask DiaryVault सम्बन्धी प्रतिक्रिया",
+  "askDiaryFindingNotes": "मेल खाने नोटहरू खोज्दै...",
+  "askDiaryGenerating": "प्रतिक्रिया लेख्दै...",
+  "askDiaryIntroDescription": "तपाईंले लेखेको कुनै व्यक्ति, स्थान वा घटनाको बारेमा सोध्नुहोस्। DiaryVault ले मिल्ने प्रविष्टिहरू फेला पार्छ र ती प्रविष्टिहरू प्रयोग गरेर छोटो जवाफ लेख्छ।",
+  "askDiaryIntroTitle": "आफ्ना नोटहरूमा जवाफहरू खोज्नुहोस्",
+  "askDiaryLoadingModel": "यस उपकरणमा मोडल लोड हुँदैछ...",
+  "askDiaryNoMatches": "कुनै मिल्ने प्रविष्टिहरू छैनन् । तपाईंको नोटहरूबाट कुनै नाम वा कुञ्जी शब्द प्रयास गर्नुहोस् ।",
+  "askDiaryOfflineDescription": "एक पटक मोडेल डाउनलोड गरेपछि, तपाईं इन्टरनेट जडान बिना नै प्रश्नहरू सोध्न सक्नुहुन्छ ।",
+  "askDiaryOfflineTitle": "अफलाइन काम गर्दछ",
+  "askDiaryPrivacy": "तपाईंका प्रश्नहरू र नोटहरू यस उपकरणमा नै रहन्छन् । सहायकले मिल्दोजुल्दो इन्क्रिप्ट नगरिएका नोटहरू प्रयोग गर्दछ ।",
+  "askDiaryPrivateTitle": "तपाईंका नोटहरू यस उपकरणमा रहने छन्",
+  "askDiaryQuestion": "आफ्ना नोटहरूका बारेमा प्रश्न सोध्नुहोस्",
+  "askDiaryRemoveModel": "मोडेल हटाउनुहोस्",
+  "askDiaryRemoveModelMessage": "प्रश्नहरू सोध्न तपाईंले फेरि मोडेल डाउनलोड गर्नुपर्ने हुन्छ।",
+  "askDiarySend": "Public files of %s%.0s",
+  "askDiarySettingsDescription": "तपाईंको गृह स्क्रिनमा स्थानीय डायरी सहायक देखाउनुहोस् ।",
+  "askDiarySources": "प्रयोग गरिएका नोटहरू",
+  "askDiaryStop": "चरण",
+  "askDiaryStopped": "जवाफ दिन बन्द गरियो ।",
+  "askDiaryTimedOut": "मोडेललाई जवाफ दिन धेरै समय लाग्यो। छोटो प्रश्न सोध्नुहोस्।",
+  "askDiaryToolMatches": "{count, plural, =0{कुनै थप मिलानहरू छैनन्} =1{1 थप मिलान} other{{count} थप मिलानहरू}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "\"{term}\" को लागि नोटहरू खोजियो",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "डाउनलोड गरिएको मोडेल जाँच गरिँदै...",
+  "feedbackEmailUnavailable": "इमेल एप खोल्न सकिएन ।",
+  "feedbackSubject": "DiaryVault का लागि प्रतिक्रिया",
+  "useOldHomePageUI": "क्लासिक गृहपृष्ठ प्रयोग गर्नुहोस्",
+  "useOldHomePageUIDescription": "रिच प्रिव्युहरू बिनाको सरल नोट सूचीमा फर्कनुहोस्"
 }

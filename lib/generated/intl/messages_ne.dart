@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ne';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "मोडेल डाउनलोड भइरहेको छ... ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'कुनै थप मिलानहरू छैनन्', one: '1 थप मिलान', other: '${count} थप मिलानहरू')}";
+
+  static String m2(term) => "\"${term}\" को लागि नोटहरू खोजियो";
+
+  static String m3(imported, skipped, failed) =>
       "${imported} नोटहरू आयात गरियो, ${skipped} अवस्थित छोडियो, ${failed} असफल भयो";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "${imported} नोटहरू आयात गरियो, ${skipped} अवस्थित नोटहरू छोडियो";
 
-  static String m2(count) => "${count} नोटहरू आयात गरियो";
+  static String m5(count) => "${count} नोटहरू आयात गरियो";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "पासफ्रेज कम्तिमा ${minLength} क्यारेक्टर हुनुपर्छ";
 
-  static String m4(time) => "तपाईंलाई ${time} मा सूचित गरिनेछ";
+  static String m7(time) => "तपाईंलाई ${time} मा सूचित गरिनेछ";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +57,100 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("एप संस्करण"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "के तपाईं लगआउट गर्न निश्चित हुनुहुन्छ?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault लाई सोध्नुहोस्",
+    ),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "मोडेल डाउनलोड गर्नुहोस् (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "तपाईँलाई इन्टरनेट कनेक्सन र 533 MB खाली ठाउँ चाहिन्छ। डाउनलोड पूरा भएपछि, तपाईं प्रश्नहरू सोध्न सुरु गर्न सक्नुहुन्छ।",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "मोडेल डाउनलोड गर्न सकिएन । आफ्नो कनेक्टिभिटी र खाली ठाउँ जाँच गर्नुहोस्, त्यसपछि फेरि प्रयास गर्नुहोस्।",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "स्थानीय मोडेल डाउनलोड गर्नुहोस्",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "तपाईंले लेख्नुभएको कुनै व्यक्ति, स्थान वा घटनाको बारेमा सोध्ने प्रयास गर्नुहोस्।",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault पूर्ण रूपमा तपाईंको उपकरणमा चल्छ। तपाईंका प्रश्नहरू, नोटहरू र उत्तरहरू कहिल्यै त्यहाँबाट बाहिर जान्दैनन्।",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "तपाईँ यो कार्य गर्न चाहनुहुन्छ ?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "\'Ask DiaryVault\' सक्षम गर्नुहोस्",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "केही गलत भयो, कृपया पछि फेरि प्रयास गर्नुहोस् ।",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault सम्बन्धी प्रतिक्रिया",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "मेल खाने नोटहरू खोज्दै...",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "प्रतिक्रिया लेख्दै...",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "तपाईंले लेखेको कुनै व्यक्ति, स्थान वा घटनाको बारेमा सोध्नुहोस्। DiaryVault ले मिल्ने प्रविष्टिहरू फेला पार्छ र ती प्रविष्टिहरू प्रयोग गरेर छोटो जवाफ लेख्छ।",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "आफ्ना नोटहरूमा जवाफहरू खोज्नुहोस्",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "यस उपकरणमा मोडल लोड हुँदैछ...",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "कुनै मिल्ने प्रविष्टिहरू छैनन् । तपाईंको नोटहरूबाट कुनै नाम वा कुञ्जी शब्द प्रयास गर्नुहोस् ।",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "एक पटक मोडेल डाउनलोड गरेपछि, तपाईं इन्टरनेट जडान बिना नै प्रश्नहरू सोध्न सक्नुहुन्छ ।",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "अफलाइन काम गर्दछ",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "तपाईंका प्रश्नहरू र नोटहरू यस उपकरणमा नै रहन्छन् । सहायकले मिल्दोजुल्दो इन्क्रिप्ट नगरिएका नोटहरू प्रयोग गर्दछ ।",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "तपाईंका नोटहरू यस उपकरणमा रहने छन्",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "आफ्ना नोटहरूका बारेमा प्रश्न सोध्नुहोस्",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "मोडेल हटाउनुहोस्",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "प्रश्नहरू सोध्न तपाईंले फेरि मोडेल डाउनलोड गर्नुपर्ने हुन्छ।",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage(
+      "Public files of %s%.0s",
+    ),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "तपाईंको गृह स्क्रिनमा स्थानीय डायरी सहायक देखाउनुहोस् ।",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "प्रयोग गरिएका नोटहरू",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("चरण"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "जवाफ दिन बन्द गरियो ।",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "मोडेललाई जवाफ दिन धेरै समय लाग्यो। छोटो प्रश्न सोध्नुहोस्।",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "डाउनलोड गरिएको मोडेल जाँच गरिँदै...",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("स्वचालित सिंक"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -373,6 +474,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "नोट सुरक्षित गर्न असफल भयो",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "इमेल एप खोल्न सकिएन ।",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault का लागि प्रतिक्रिया",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "उपकरणको सेटिङमा फिंगरप्रिन्ट प्रमाणीकरण सक्षम गरिनु पर्छ",
@@ -471,9 +578,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "नोट अनइन्क्रिप्टेड बचत हुनेछ",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "नोटहरू सिंक सफल भयो",
     ),
@@ -495,7 +602,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("पासफ्रेज"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("पासफ्रेज"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "पासफ्रेजहरू मेल खाँदैनन्",
     ),
@@ -716,6 +823,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "यो नोट अनलक गर्नुहोस्",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "क्लासिक गृहपृष्ठ प्रयोग गर्नुहोस्",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "रिच प्रिव्युहरू बिनाको सरल नोट सूचीमा फर्कनुहोस्",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "यसको सट्टा पासफ्रेज प्रयोग गर्नुहोस्",
     ),
@@ -784,7 +897,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "तपाईंसँग असुरक्षित परिवर्तनहरू छन्",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "तपाईंको रिकभरी कोड",
     ),

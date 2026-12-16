@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'id';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Mengunduh model… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Tidak ada kecocokan tambahan', one: '1 kecocokan tambahan', other: '${count} kecocokan tambahan')}";
+
+  static String m2(term) => "Mencari \"${term}\" di catatan";
+
+  static String m3(imported, skipped, failed) =>
       "Catatan ${imported} yang diimpor, dilewati ${skipped} yang sudah ada, ${failed} gagal";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "Mengimpor catatan ${imported}, melewatkan ${skipped} catatan yang sudah ada";
 
-  static String m2(count) => "Mengimpor ${count} catatan";
+  static String m5(count) => "Mengimpor ${count} catatan";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "Frasa sandi harus setidaknya ${minLength} karakter";
 
-  static String m4(time) => "Anda akan diberitahu pada ${time}";
+  static String m7(time) => "Anda akan diberitahu pada ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +57,94 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("Versi app"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Apakah Anda yakin untuk logout?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("Tanyakan ke DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Unduh model (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "Anda memerlukan koneksi internet dan ruang kosong sebesar 533 MB. Setelah pengunduhan selesai, Anda dapat mulai mengajukan pertanyaan.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Tidak dapat mengunduh model. Periksa koneksi dan ruang kosong Anda, lalu coba lagi.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Unduh model lokal",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Coba tanyakan tentang orang, tempat, atau peristiwa yang telah Anda tulis.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault berjalan sepenuhnya di perangkat Anda. Pertanyaan, catatan, dan jawaban Anda tidak pernah keluar dari perangkat Anda.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "Kamu Menginginkan ",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Aktifkan Tanya DiaryVault",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Terjadi kesalahan, silakan coba lagi.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Umpan balik terkait ask diaryvault",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Mencari catatan yang cocok…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Menulis balasan…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Tanyakan tentang orang, tempat, atau peristiwa yang telah Anda tulis. DiaryVault menemukan entri yang cocok dan menggunakannya untuk menulis jawaban singkat.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Temukan jawaban di catatan Anda",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Memuat model di perangkat ini…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Tidak ada entri yang cocok. Coba nama atau kata kunci dari catatan Anda.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "Setelah mengunduh model satu kali, Anda dapat mengajukan pertanyaan tanpa koneksi internet.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Dapat Dijalankan Luring",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Pertanyaan dan catatan Anda tetap ada di perangkat ini. Asisten menggunakan catatan yang cocok dan tidak terenkripsi.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Catatan Anda tetap ada di perangkat ini",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Ajukan pertanyaan tentang catatan Anda",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("Hapus model"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Anda harus mengunduh model ini lagi untuk mengajukan pertanyaan.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Tanya"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Tampilkan asisten buku harian lokal di layar beranda Anda.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "Uang kertas yang digunakan",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Berhenti"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "Balasan dihentikan.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "Model membutuhkan waktu terlalu lama untuk merespons. Coba pertanyaan yang lebih pendek.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Memeriksa model yang diunduh…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("Sinkron Otomatis"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -167,6 +262,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "dashboardDueToday": MessageLookupByLibrary.simpleMessage(
       "Jatuh Tempo Hari Ini",
+    ),
+    "dashboardEditTodo": MessageLookupByLibrary.simpleMessage(
+      "Edit daftar tugas",
     ),
     "dashboardMoodCheckIn": MessageLookupByLibrary.simpleMessage("check-in"),
     "dashboardMoodContextPrompt": MessageLookupByLibrary.simpleMessage(
@@ -342,6 +440,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Gagal menyimpan catatan",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Tidak dapat membuka aplikasi email.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Umpan balik untuk DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "Otentikasi sidik jari harus diaktifkan di pengaturan perangkat",
@@ -440,9 +544,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "Catatan akan disimpan tanpa dienkripsi",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Sinkron catatan berhasil",
     ),
@@ -466,7 +570,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Frasa sandi"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Frasa sandi"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Frasa sandi tidak cocok",
     ),
@@ -668,6 +772,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Buka kunci catatan ini",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Gunakan beranda klasik",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Kembali ke daftar catatan yang lebih sederhana tanpa pratinjau kaya",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Gunakan frasa sandi saja",
     ),
@@ -742,7 +852,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "Anda memiliki perubahan yang belum disimpan",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Kode pemulihan",
     ),

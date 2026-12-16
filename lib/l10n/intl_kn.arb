@@ -336,5 +336,64 @@
   "writingLongestStreak": "&#10;ಉದ್ದದ ವಿನ್ ಸ್ಟ್ರೀಕ್:",
   "writingTotalWords": "ಒಟ್ಟು ಪದಗಳು",
   "yourRecoveryCodeTitle": "ನಿಮ್ಮ ಮರುಪಡೆಯುವಿಕೆ ಕೋಡ್",
-  "visitWebsite": "ನಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ"
+  "visitWebsite": "ನಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ",
+  "askDiary": "DiaryVault ಅನ್ನು ಕೇಳಿ",
+  "askDiaryDownload": "ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (533 MB)",
+  "askDiaryDownloadDescription": "ನಿಮಗೆ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಮತ್ತು 533 MB ಉಚಿತ ಸ್ಥಳಾವಕಾಶದ ಅಗತ್ಯವಿದೆ. ಡೌನ್‌ಲೋಡ್ ಪೂರ್ಣಗೊಂಡ ನಂತರ, ನೀವು ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಲು ಪ್ರಾರಂಭಿಸಬಹುದು.",
+  "askDiaryDownloadError": "ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕ ಮತ್ತು ಖಾಲಿ ಸ್ಥಳವನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  "askDiaryDownloadProgress": "ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "ಸ್ಥಳೀಯ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+  "askDiaryEmptyDescription": "ನೀವು ಬರೆದಿರುವ ವ್ಯಕ್ತಿ, ಸ್ಥಳ ಅಥವಾ ಘಟನೆಯ ಬಗ್ಗೆ ಕೇಳಲು ಪ್ರಯತ್ನಿಸಿ.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault ಸಂಪೂರ್ಣವಾಗಿ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು, ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಅದನ್ನು ಎಂದಿಗೂ ಬಿಟ್ಟು ಹೋಗುವುದಿಲ್ಲ.",
+  "askDiaryEmptyTitle": "ನೀವು ಏನನ್ನು ಹುಡುಕಲು ಬಯಸುತ್ತೀರಿ?",
+  "askDiaryEnable": "Ask DiaryVault ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ",
+  "askDiaryError": "Based on your request your order OD 432369827043832400 has been cancelled",
+  "askDiaryFeedbackSubject": "ಆಸ್ಕ್ ಡೈರಿವಾಲ್ಟ್ ಕುರಿತು ಪ್ರತಿಕ್ರಿಯೆ",
+  "askDiaryFindingNotes": "ಹೊಂದಾಣಿಕೆಯಾಗುವ ಟಿಪ್ಪಣಿಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…",
+  "askDiaryGenerating": "ಪ್ರತ್ಯುತ್ತರ ಬರೆಯಲಾಗುತ್ತಿದೆ…",
+  "askDiaryIntroDescription": "ನೀವು ಬರೆದಿರುವ ವ್ಯಕ್ತಿ, ಸ್ಥಳ ಅಥವಾ ಘಟನೆಯ ಬಗ್ಗೆ ಕೇಳಿ. DiaryVault ಹೊಂದಾಣಿಕೆಯಾಗುವ ನಮೂದುಗಳನ್ನು ಹುಡುಕುತ್ತದೆ ಮತ್ತು ಸಂಕ್ಷಿಪ್ತ ಉತ್ತರವನ್ನು ಬರೆಯಲು ಅವುಗಳನ್ನು ಬಳಸುತ್ತದೆ.",
+  "askDiaryIntroTitle": "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉತ್ತರಗಳನ್ನು ಹುಡುಕಿ",
+  "askDiaryLoadingModel": "ಈ ಸಾಧನದಲ್ಲಿ ಮಾದರಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…",
+  "askDiaryNoMatches": "ಹೊಂದಾಣಿಕೆಯಾಗುವ ನಮೂದುಗಳಿಲ್ಲ. ನಿಮ್ಮ ಟಿಪ್ಪಣಿಯಿಂದ ಹೆಸರು ಅಥವಾ ಕೀವರ್ಡ್ ಅನ್ನು ಪ್ರಯತ್ನಿಸಿ.",
+  "askDiaryOfflineDescription": "ಒಂದು ಬಾರಿ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ನಂತರ, ನೀವು ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲದೆ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಬಹುದು.",
+  "askDiaryOfflineTitle": "ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
+  "askDiaryPrivacy": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಟಿಪ್ಪಣಿಗಳು ಈ ಸಾಧನದಲ್ಲಿಯೇ ಉಳಿಯುತ್ತವೆ. ಸಹಾಯಕರು ಹೊಂದಾಣಿಕೆಯಾಗುವ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡದ ಟಿಪ್ಪಣಿಗಳನ್ನು ಬಳಸುತ್ತಾರೆ.",
+  "askDiaryPrivateTitle": "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳು ಈ ಸಾಧನದಲ್ಲಿಯೇ ಉಳಿಯುತ್ತವೆ",
+  "askDiaryQuestion": "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಕೇಳಿ",
+  "askDiaryRemoveModel": "ಮಾದರಿಯನ್ನು ತೆಗೆದುಹಾಕಿ",
+  "askDiaryRemoveModelMessage": "ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಲು ನೀವು ಮಾದರಿಯನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕಾಗುತ್ತದೆ.",
+  "askDiarySend": "ಕೇಳಿ",
+  "askDiarySettingsDescription": "ನಿಮ್ಮ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಸ್ಥಳೀಯ ಡೈರಿ ಅಸಿಸ್ಟೆಂಟ್ ಅನ್ನು ತೋರಿಸಿ.",
+  "askDiarySources": "ಬಳಸಿದ ನೋಟ್‌ಗಳು",
+  "askDiaryStop": "ನಿಲ್ಲಿಸಿ",
+  "askDiaryStopped": "ಪ್ರತ್ಯುತ್ತರ ನಿಲ್ಲಿಸಲಾಗಿದೆ.",
+  "askDiaryTimedOut": "ಮಾಡೆಲ್‌ಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಲು ತುಂಬಾ ಸಮಯ ತೆಗೆದುಕೊಂಡಿತು. ಹೆಚ್ಚು ಚಿಕ್ಕ ಪ್ರಶ್ನೆಯನ್ನು ಕೇಳಿ ನೋಡಿ.",
+  "askDiaryToolMatches": "{count, plural, =0{ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ಹೊಂದಾಣಿಕೆಗಳಿಲ್ಲ} =1{1 ಹೆಚ್ಚುವರಿ ಹೊಂದಾಣಿಕೆ} other{{count} ಹೆಚ್ಚುವರಿ ಹೊಂದಾಣಿಕೆಗಳು}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "\"{term}\" ಗಾಗಿ ನೋಟ್‌ಗಳನ್ನು ಹುಡುಕಲಾಗಿದೆ",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಮಾದರಿಯನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…",
+  "feedbackEmailUnavailable": "ಇಮೇಲ್ ಆ್ಯಪ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+  "feedbackSubject": "DiaryVault ಗಾಗಿ ಪ್ರತಿಕ್ರಿಯೆ",
+  "useOldHomePageUI": "ಕ್ಲಾಸಿಕ್ ಹೋಮ್ ಪೇಜ್ ಬಳಸಿ",
+  "useOldHomePageUIDescription": "ರಿಚ್ ಪ್ರಿವ್ಯೂಗಳಿಲ್ಲದೆ ಸರಳವಾದ ನೋಟ್ ಲಿಸ್ಟ್‌ಗೆ ಹಿಂತಿರುಗಿ"
 }

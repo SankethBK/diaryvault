@@ -7,6 +7,7 @@ import 'package:dairy_app/features/auth/core/constants.dart';
 import 'package:dairy_app/features/notes/data/datasources/local%20data%20sources/local_data_source_template.dart';
 import 'package:dairy_app/features/notes/data/models/notes_model.dart';
 import 'package:sqflite/sqflite.dart';
+import 'package:uuid/uuid.dart';
 
 import '../../../../../core/logger/logger.dart';
 
@@ -24,6 +25,11 @@ class NotesLocalDataSource implements INotesLocalDataSource {
 
   @override
   Future<void> saveNote(Map<String, dynamic> noteMap) async {
+    await _insertNote(database, noteMap);
+  }
+
+  Future<void> _insertNote(
+      DatabaseExecutor executor, Map<String, dynamic> noteMap) async {
     // extract asset dependecies and remove it from the map
 
     var assetDependencies = noteMap["asset_dependencies"];
@@ -34,7 +40,7 @@ class NotesLocalDataSource implements INotesLocalDataSource {
 
     // Insert notes
     try {
-      var res = await database.insert(Notes.TABLE_NAME, noteMap);
+      var res = await executor.insert(Notes.TABLE_NAME, noteMap);
 
       if (res == -1) {
         log.e("database insertion for ${noteMap["id"]} unsuccessful");
@@ -53,7 +59,7 @@ class NotesLocalDataSource implements INotesLocalDataSource {
     for (NoteAssetModel asset in assetDependencies) {
       try {
         var res =
-            await database.insert(NoteDependencies.TABLE_NAME, asset.toJson());
+            await executor.insert(NoteDependencies.TABLE_NAME, asset.toJson());
         if (res == -1) {
           log.e("Insertion of ${asset.assetPath} faied");
           throw const DatabaseInsertionException();
@@ -72,7 +78,7 @@ class NotesLocalDataSource implements INotesLocalDataSource {
       if (trimmedTag.isEmpty || !seenTags.add(trimmedTag)) continue;
 
       try {
-        var res = await database.insert(
+        var res = await executor.insert(
             Tags.TABLE_NAME, {Tags.NOTE_ID: noteMap["id"], Tags.NAME: trimmedTag});
         if (res == -1) {
           log.e("Insertion of $tag faied");
@@ -245,9 +251,62 @@ class NotesLocalDataSource implements INotesLocalDataSource {
   }
 
   @override
+  Future<String?> importNote(Map<String, dynamic> noteMap, String authorId) {
+    final originalId = noteMap[Notes.ID] as String;
+    return database.transaction((txn) async {
+      final accountIds = [authorId, GuestUserDetails.guestUserId];
+      final existingRows = await txn.query(
+        Notes.TABLE_NAME,
+        columns: [Notes.DELETED, Notes.AUTHOR_ID],
+        where: "${Notes.ID} = ?",
+        whereArgs: [originalId],
+      );
+      // Note IDs are shared across the local database. Avoid inserting a
+      // duplicate when a live row or another account already owns the ID.
+      if (existingRows.any(
+        (row) =>
+            row[Notes.DELETED] != 1 ||
+            !accountIds.contains(row[Notes.AUTHOR_ID]),
+      )) {
+        return null;
+      }
+
+      final previousRestores = await txn.query(
+        NoteImportRestores.TABLE_NAME,
+        columns: [NoteImportRestores.RESTORED_ID],
+        where:
+            "${NoteImportRestores.ORIGINAL_ID} = ? AND "
+            "${NoteImportRestores.AUTHOR_ID} IN (?, ?)",
+        whereArgs: [originalId, ...accountIds],
+        limit: 1,
+      );
+      if (previousRestores.isNotEmpty) return null;
+
+      final isRestore = existingRows.isNotEmpty;
+      final importedId = isRestore ? const Uuid().v4() : originalId;
+      await _insertNote(txn, {
+        ...noteMap,
+        Notes.ID: importedId,
+        Notes.AUTHOR_ID: authorId,
+      });
+      if (isRestore) {
+        await txn.insert(NoteImportRestores.TABLE_NAME, {
+          NoteImportRestores.AUTHOR_ID: authorId,
+          NoteImportRestores.ORIGINAL_ID: originalId,
+          NoteImportRestores.RESTORED_ID: importedId,
+        });
+      }
+      return importedId;
+    });
+  }
+
+  @override
   Future<NoteModel> getNote(String id, String authorId) async {
-    var result = await database
-        .query(Notes.TABLE_NAME, where: "${Notes.ID} = ?", whereArgs: [id]);
+    var result = await database.query(
+      Notes.TABLE_NAME,
+      where: "${Notes.ID} = ? AND ${Notes.DELETED} IS NOT 1",
+      whereArgs: [id],
+    );
     if (result.isEmpty) {
       log.e("Notes with id: $id not found");
       throw const DatabaseQueryException();

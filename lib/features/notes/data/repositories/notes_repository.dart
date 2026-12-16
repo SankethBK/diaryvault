@@ -207,6 +207,36 @@ class NotesRepository with NoteHelperMixin implements INotesRepository {
   }
 
   @override
+  Future<Either<NotesFailure, bool>> importNote(
+    Map<String, dynamic> noteMap,
+  ) async {
+    final String? importedId;
+    try {
+      importedId = await notesLocalDataSource.importNote(
+        noteMap,
+        authSessionBloc.state.user!.id,
+      );
+    } catch (e) {
+      log.e(e);
+      return Left(NotesFailure.unknownError());
+    }
+    if (importedId == null) return const Right(false);
+
+    try {
+      await todoRemindersRepository.syncTodosForNote(
+        noteId: importedId,
+        noteTitle: noteMap["title"] as String,
+        body: noteMap["body"] as String,
+        isEncrypted: false,
+      );
+    } catch (e) {
+      // The note and its tags have already been committed.
+      log.e(e);
+    }
+    return const Right(true);
+  }
+
+  @override
   Future<Either<NotesFailure, List<String>>> getAllNoteIds() async {
     try {
       var noteIdList = await notesLocalDataSource

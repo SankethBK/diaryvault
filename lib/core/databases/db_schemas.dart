@@ -82,3 +82,10 @@ class NoteSyncReceipts {
   static const String NOTE_ID = "note_id";
   static const String CONTENT_HASH = "content_hash";
 }
+
+class NoteImportRestores {
+  static const TABLE_NAME = "note_import_restores";
+  static const AUTHOR_ID = "author_id";
+  static const ORIGINAL_ID = "original_id";
+  static const RESTORED_ID = "restored_id";
+}

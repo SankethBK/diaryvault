@@ -338,5 +338,64 @@
   "writingDays": "dni",
   "writingLongestStreak": "Najdłuższa seria",
   "writingTotalWords": "Łączna liczba słów",
-  "yourRecoveryCodeTitle": "Twój kod odzyskiwania"
+  "yourRecoveryCodeTitle": "Twój kod odzyskiwania",
+  "askDiary": "Zapytaj DiaryVault",
+  "askDiaryDownload": "Pobierz model (533 MB)",
+  "askDiaryDownloadDescription": "Potrzebne będzie połączenie z Internetem i 533 MB wolnego miejsca. Po zakończeniu pobierania możesz zacząć zadawać pytania.",
+  "askDiaryDownloadError": "Nie udało się pobrać modelu. Sprawdź połączenie i dostępną przestrzeń dyskową, a następnie spróbuj ponownie.",
+  "askDiaryDownloadProgress": "Pobieranie modelu… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Pobierz model lokalny",
+  "askDiaryEmptyDescription": "Spróbuj zapytać o osobę, miejsce lub wydarzenie, o którym pisałeś(-aś).",
+  "askDiaryEmptyPrivacy": "Aplikacja Ask DiaryVault działa wyłącznie na Twoim urządzeniu. Twoje pytania, notatki i odpowiedzi nigdy go nie opuszczają.",
+  "askDiaryEmptyTitle": "Co chciałbyś",
+  "askDiaryEnable": "Włącz opcję „Zapytaj DiaryVault”",
+  "askDiaryError": "Coś poszło nie tak. Proszę spróbuj ponownie.",
+  "askDiaryFeedbackSubject": "Opinia dotycząca pytania do DiaryVault",
+  "askDiaryFindingNotes": "Wyszukiwanie pasujących notatek…",
+  "askDiaryGenerating": "Pisanie odpowiedzi…",
+  "askDiaryIntroDescription": "Zapytaj o osobę, miejsce lub wydarzenie, o którym pisałeś(-aś). DiaryVault znajduje pasujące wpisy i wykorzystuje je do napisania krótkiej odpowiedzi.",
+  "askDiaryIntroTitle": "Znajdź odpowiedzi w swoich notatkach",
+  "askDiaryLoadingModel": "Ładowanie modelu na to urządzenie…",
+  "askDiaryNoMatches": "Brak pasujących wpisów. Spróbuj użyć nazwy lub słowa kluczowego z Twoich notatek.",
+  "askDiaryOfflineDescription": "Po jednorazowym pobraniu modelu możesz zadawać pytania bez połączenia z internetem.",
+  "askDiaryOfflineTitle": "Działa w trybie offline",
+  "askDiaryPrivacy": "Twoje pytania i notatki pozostają na tym urządzeniu. Asystent korzysta z pasujących niezabezpieczonych notatek.",
+  "askDiaryPrivateTitle": "Twoje notatki pozostają na tym urządzeniu",
+  "askDiaryQuestion": "Zadaj pytanie dotyczące Twoich notatek",
+  "askDiaryRemoveModel": "Usuń model",
+  "askDiaryRemoveModelMessage": "Aby zadawać pytania, musisz ponownie pobrać model.",
+  "askDiarySend": "Zapytaj",
+  "askDiarySettingsDescription": "Wyświetl lokalnego asystenta kalendarza na ekranie głównym.",
+  "askDiarySources": "Wykorzystane banknoty",
+  "askDiaryStop": "Stop",
+  "askDiaryStopped": "Odpowiadanie zostało zatrzymane.",
+  "askDiaryTimedOut": "Model zbyt długo odpowiadał. Spróbuj zadać krótsze pytanie.",
+  "askDiaryToolMatches": "{count, plural, =0{Brak dodatkowych dopasowań} =1{1 dodatkowe dopasowanie} other{{count} dodatkowe(-ych) dopasowania(-ń)}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "Wyszukano notatki zawierające „{term}”",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "Sprawdzanie pobranego modelu…",
+  "feedbackEmailUnavailable": "Nie udało się otworzyć aplikacji e-mail.",
+  "feedbackSubject": "Opinia na temat DiaryVault",
+  "useOldHomePageUI": "Użyj klasycznej strony głównej",
+  "useOldHomePageUIDescription": "Powrót do prostszej listy notatek bez zaawansowanych podglądów"
 }

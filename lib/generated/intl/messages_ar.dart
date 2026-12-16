@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "جارٍ تنزيل النموذج… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'لا توجد تطابقات إضافية', one: 'تطابق إضافي واحد', other: '${count} تطابقات إضافية')}";
+
+  static String m2(term) => "تم البحث عن \"${term}\" في الملاحظات";
+
+  static String m3(imported, skipped, failed) =>
       "تم استيراد ${imported} ملاحظة، تم تخطي ${skipped} ملاحظة موجودة، ${failed} فشل";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "ملاحظات ${imported} مستوردة، تم تخطي ${skipped} ملاحظات موجودة";
 
-  static String m2(count) => "تم استيراد ${count} ملاحظة";
+  static String m5(count) => "تم استيراد ${count} ملاحظة";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "يجب أن تتكون عبارة المرور من ${minLength} حرفًا (أحرف) على الأقل";
 
-  static String m4(time) => "سيتم إعلامك في ${time}";
+  static String m7(time) => "سيتم إعلامك في ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -52,6 +59,96 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("إصدار التطبيق"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "هل أنت متأكد من تسجيل الخروج؟",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("اسأل DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "تنزيل النموذج (533 ميجابايت)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "ستحتاج إلى اتصال بالإنترنت ومساحة خالية تبلغ 533 ميجابايت. بمجرد انتهاء التنزيل، يمكنك البدء في طرح الأسئلة.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "تعذّر تنزيل النموذج. تحقق من اتصالك ومساحتك الخالية، ثم حاول مرة أخرى.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "تنزيل النموذج المحلي",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "حاول أن تسأل عن شخص أو مكان أو حدث كتبت عنه.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "يعمل تطبيق Ask DiaryVault بالكامل على جهازك. ولا تغادر أسئلتك وملاحظاتك وإجاباتك الجهاز أبدًا.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "ماذا تريد أن تعرف؟",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "تمكين Ask DiaryVault",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "لقد حدث خطأ ما. برجاء إعادة المحاولة.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "ملاحظات تتعلق بـ ask diaryvault",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "جارٍ البحث عن الملاحظات المطابقة…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "جارٍ كتابة رد…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "اسأل عن شخص أو مكان أو حدث كتبت عنه. يعثر DiaryVault على الإدخالات المطابقة ويستخدمها لكتابة إجابة قصيرة.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "اعثر على الإجابات في ملاحظاتك",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "جارٍ تحميل النموذج على هذا الجهاز...",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "لا توجد إدخالات مطابقة. جرّب اسمًا أو كلمة رئيسية من ملاحظاتك.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "بعد تنزيل النموذج لمرة واحدة، يمكنك طرح الأسئلة من دون اتصال بالإنترنت.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "يعمل دون اتصال انترنت",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "تظل أسئلتك وملاحظاتك على هذا الجهاز. يستخدم المساعد الملاحظات غير المشفرة المطابقة.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "ستبقى ملاحظاتك على هذا الجهاز",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "اطرح سؤالاً حول ملاحظاتك",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "إزالة النموذج",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "ستحتاج إلى تنزيل النموذج مرة أخرى لطرح الأسئلة.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("اطرح الأسئلة"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "اعرض مساعد المفكرة المحلية على شاشتك الرئيسية.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "الأوراق النقدية المستخدمة",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage(
+      "التوقف عن استخدام الرد",
+    ),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage("تم إيقاف الرد."),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "استغرق النموذج وقتًا طويلاً جدًا للرد. حاول طرح سؤال أقصر.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "جارٍ التحقق من النموذج الذي تم تنزيله...",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("مزامنة تلقائية"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -348,6 +445,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "فشل جلب المذكرة",
     ),
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage("فشل حفظ المذكرة"),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "تعذّر فتح تطبيق البريد الإلكتروني.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "ملاحظات حول DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "يجب تفعيل تسجيل الدخول ببصمة الإصبع في إعدادات الجهاز",
@@ -440,9 +543,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "سيتم حفظ الملاحظة غير مشفرة",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "تمّ مزامنة الملاحظات بنجاح",
     ),
@@ -464,7 +567,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("عبارة المرور"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("عبارة المرور"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "عبارات المرور غير متطابقة",
     ),
@@ -666,6 +769,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "ملاحظة إلغاء القفل",
     ),
     "unlockThisNote": MessageLookupByLibrary.simpleMessage("افتح هذه الملاحظة"),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "استخدام الصفحة الرئيسية الكلاسيكية",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "العودة إلى قائمة الملاحظات الأبسط دون معاينات غنية",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "استخدم عبارة المرور بدلاً من ذلك",
     ),
@@ -734,7 +843,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "لديك تعديلات غير محفوظة",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "رمز الاسترداد",
     ),

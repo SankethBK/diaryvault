@@ -23,7 +23,7 @@ subprojects {
         if (android != null && android.namespace == null) {
             def manifest = file("${project.projectDir}/src/main/AndroidManifest.xml")
             if (manifest.exists()) {
-                def pkg = new groovy.util.XmlSlurper().parse(manifest).@package.text()
+                def pkg = new groovy.xml.XmlSlurper().parse(manifest).@package.text()
                 if (pkg) {
                     android.namespace = pkg
                 }

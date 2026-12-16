@@ -20,18 +20,23 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ru';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Загрузка модели… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Нет дополнительных совпадений', one: '1 дополнительное совпадение', other: '${count} дополнительных совпадений')}";
+
+  static String m3(imported, skipped, failed) =>
       "Импортировано ${imported} заметок, пропущено ${skipped} существующих, ${failed} не удалось";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "Импортировано ${imported} заметок, пропущено ${skipped} существующих заметок";
 
-  static String m2(count) => "Импортировано ${count} заметок";
+  static String m5(count) => "Импортировано ${count} заметок";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "Парольная фраза должна содержать не менее ${minLength} символов";
 
-  static String m4(time) => "Вы получите уведомление в ${time}";
+  static String m7(time) => "Вы получите уведомление в ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +55,84 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("Версия приложения"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Вы уверены, что хотите выйти?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("Спросите DiaryVault"),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Не удалось загрузить модель. Проверьте подключение и свободное место, затем повторите попытку.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Загрузить локальную модель",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Попробуйте спросить о человеке, месте или событии, о которых вы писали.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault работает исключительно на вашем устройстве. Ваши вопросы, заметки и ответы никогда не покидают его.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "Что бы вы хотели сделать",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Что-то пошло не так. Пожалуйста, попробуйте еще раз.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Обратная связь по поводу запроса в DiaryVault",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Поиск совпадающих заметок…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Написание ответа…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Задайте вопрос о человеке, месте или событии, о которых вы писали. DiaryVault находит соответствующие записи и использует их, чтобы написать короткий ответ.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Найдите ответы в своих заметках",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Загрузка модели на это устройство…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Нет совпадающих записей. Попробуйте ввести имя или ключевое слово из своих заметок.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "После однократной загрузки модели вы можете задавать вопросы без подключения к Интернету.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Работает в автономном режиме",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ваши вопросы и заметки остаются на этом устройстве. Помощник использует соответствующие незашифрованные заметки.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Ваши заметки останутся на этом устройстве",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Задайте вопрос о своих заметках",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "Удалить модель",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Чтобы задавать вопросы, вам нужно будет снова скачать модель.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Спросить"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Показать помощника по местному дневнику на главном экране.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "Использованные банкноты",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Остановка"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage("Ответ прекращен."),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "Модель слишком долго отвечала. Попробуйте задать более короткий вопрос.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Проверка загруженной модели…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("Автосинхронизация"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -357,6 +440,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "Не удалось получить примечание",
     ),
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage("Сбой сохранения"),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Не удалось открыть приложение электронной почты.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Отзыв о DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "Аутентификация по отпечатку пальца должна быть включена в настройках устройства",
@@ -459,9 +548,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "Примечание будет сохранено в незашифрованном виде",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Синхронизация заметок выполнена успешно",
     ),
@@ -483,7 +572,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Кодовая фраза"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Кодовая фраза"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Пароль не совпадает!",
     ),
@@ -690,6 +779,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Разблокировать это примечание",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Использовать классическую главную страницу",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Вернуться к более простому списку заметок без расширенных предварительных просмотров",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Вместо этого используйте парольную фразу",
     ),
@@ -762,7 +857,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "У вас есть несохраненные изменения",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Код восстановления",
     ),

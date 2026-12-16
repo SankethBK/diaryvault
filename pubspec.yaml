@@ -17,10 +17,11 @@ publish_to: "none" # Remove this line if you wish to publish to pub.dev
 # In iOS, build-name is used as CFBundleShortVersionString while build-number used as CFBundleVersion.
 # Read more about iOS versioning at
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
-version: 2.4.0+2033
+version: 2.4.3+2034
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: ">=3.13.7 <4.0.0"
+  flutter: ">=3.47.9"
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -66,12 +67,12 @@ dependencies:
   flutter_secure_storage: ^9.0.0
   flutter_sound: ^9.30.0
   flutter_svg: ^2.0.9
-  flutter_timezone: ^3.0.1
+  flutter_timezone: ^5.1.1
   flutter_tts: ^3.8.3
   flutter_web_auth_2: ^4.0.0
   fluttertoast: ^8.0.9
   get_it: ^7.2.0
-  google_fonts: ^4.0.4
+  google_fonts: ^6.3.3
   google_sign_in: ^5.3.3
   googleapis: ^15.0.0
   http: ^1.2.2
@@ -84,6 +85,7 @@ dependencies:
   internet_connection_checker: ^0.0.1+4
   intl: ^0.20.2
   local_auth: ^2.1.6
+  llamadart: 0.26.2
   logger: ^2.0.2
   markdown: ^7.1.1
   package_info_plus: ^4.1.0
@@ -104,12 +106,20 @@ dependencies:
 dev_dependencies:
   bloc_test: ^9.0.3
   build_runner: ^2.1.7
-  flutter_launcher_icons: ^0.9.2
+  flutter_launcher_icons: ^0.14.4
   flutter_lints: ^1.0.0
   flutter_test:
     sdk: flutter
   intl_utils: ^2.8.14
   mockito: ^5.1.0
+  sqflite_common_ffi: ^2.3.6
+
+hooks:
+  user_defines:
+    llamadart:
+      llamadart_native_runtimes:
+        platforms:
+          android: [llama_cpp]
 
 # not using this as of now
 # flutter_icons:

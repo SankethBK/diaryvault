@@ -338,5 +338,64 @@
   "whatsNewStreakTrackingTitle": "Juovien ja tilastojen kirjoittaminen",
   "whatsNewTodosSubtitle": "Lisää muistiinpanoihin tarkistuslistoja, luo itsenäisiä tehtäviä ja saa muistutuksia.",
   "whatsNewTodosTitle": "Todot muistutuksilla",
-  "visitWebsite": "Vieraile verkkosivustollamme."
+  "visitWebsite": "Vieraile verkkosivustollamme.",
+  "askDiary": "Kysy DiaryVaultilta",
+  "askDiaryDownload": "Lataa malli (533 Mt)",
+  "askDiaryDownloadDescription": "Tarvitset internetyhteyden ja 533 Mt vapaata tilaa. Kun lataus on valmis, voit alkaa esittää kysymyksiä.",
+  "askDiaryDownloadError": "Mallia ei voitu ladata. Tarkista yhteytesi ja vapaa tilasi ja yritä sitten uudelleen.",
+  "askDiaryDownloadProgress": "Ladataan mallia… {percent} %",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Lataa paikallinen malli",
+  "askDiaryEmptyDescription": "Kokeile kysyä henkilöstä, paikasta tai tapahtumasta, josta olet kirjoittanut.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault toimii kokonaan laitteellasi. Kysymyksesi, muistiinpanosi ja vastauksesi eivät koskaan poistu sieltä.",
+  "askDiaryEmptyTitle": "Mitä haluaisit tehdä?",
+  "askDiaryEnable": "Ota käyttöön Kysy DiaryVaultilta",
+  "askDiaryError": "Jotain meni pieleen. Yritä uudelleen.",
+  "askDiaryFeedbackSubject": "Palautetta koskien kysymystä DiaryVaultista",
+  "askDiaryFindingNotes": "Etsitään sopivia muistiinpanoja…",
+  "askDiaryGenerating": "Vastausta kirjoitetaan…",
+  "askDiaryIntroDescription": "Kysy henkilöstä, paikasta tai tapahtumasta, josta olet kirjoittanut. DiaryVault etsii vastaavia merkintöjä ja käyttää niitä lyhyen vastauksen kirjoittamiseen.",
+  "askDiaryIntroTitle": "Etsi vastauksia muistiinpanoistasi",
+  "askDiaryLoadingModel": "Ladataan mallia tälle laitteelle…",
+  "askDiaryNoMatches": "Ei vastaavia merkintöjä. Kokeile nimeä tai avainsanaa muistiinpanoistasi.",
+  "askDiaryOfflineDescription": "Kun olet ladannut mallin kerran, voit esittää kysymyksiä ilman internetyhteyttä.",
+  "askDiaryOfflineTitle": "Toimii offline-tilassa",
+  "askDiaryPrivacy": "Kysymyksesi ja muistiinpanosi jäävät tälle laitteelle. Avustaja käyttää vastaavia salaamattomia muistiinpanoja.",
+  "askDiaryPrivateTitle": "Muistiinpanosi pysyvät tällä laitteella",
+  "askDiaryQuestion": "Kysy muistiinpanoistasi",
+  "askDiaryRemoveModel": "Poista malli",
+  "askDiaryRemoveModelMessage": "Sinun on ladattava malli uudelleen voidaksesi esittää kysymyksiä.",
+  "askDiarySend": "Kysy",
+  "askDiarySettingsDescription": "Näytä paikallinen päiväkirja-avustaja aloitusnäytölläsi.",
+  "askDiarySources": "Käytetyt setelit",
+  "askDiaryStop": "Lopeta",
+  "askDiaryStopped": "Vastaaminen keskeytettiin.",
+  "askDiaryTimedOut": "Mallilta kesti liian kauan vastata. Kokeile lyhyempää kysymystä.",
+  "askDiaryToolMatches": "{count, plural, =0{Ei muita osumia} =1{1 muu osuma} other{{count} muuta osumaa}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "Haettiin muistiinpanoja termillä \"{term}\"",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "Tarkistetaan ladattua mallia…",
+  "feedbackEmailUnavailable": "Sähköpostisovellusta ei voitu avata.",
+  "feedbackSubject": "Palautetta DiaryVaultille",
+  "useOldHomePageUI": "Käytä klassista etusivua",
+  "useOldHomePageUIDescription": "Palaa yksinkertaisempaan muistiinpanoluetteloon ilman monipuolisia esikatseluja"
 }

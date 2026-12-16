@@ -338,5 +338,64 @@
   "whatsNewStreakTrackingTitle": "Rachas y estadísticas de escritura",
   "whatsNewTodosSubtitle": "Añade listas de verificación dentro de las notas, crea todos independientes y recibe notificaciones con recordatorios.",
   "whatsNewTodosTitle": "Todos con recordatorios",
-  "visitWebsite": "Visita nuestra página web"
+  "visitWebsite": "Visita nuestra página web",
+  "askDiary": "Preguntar a DiaryVault",
+  "askDiaryDownload": "Descargar modelo (533 MB)",
+  "askDiaryDownloadDescription": "Necesitarás una conexión a internet y 533 MB de espacio libre. Una vez que finalice la descarga, podrás empezar a hacer preguntas.",
+  "askDiaryDownloadError": "No se ha podido descargar el modelo. Comprueba tu conexión y el espacio libre y vuelve a intentarlo.",
+  "askDiaryDownloadProgress": "Descargando el modelo… {percent} %",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Descargar el modelo local",
+  "askDiaryEmptyDescription": "Intenta preguntar sobre una persona, un lugar o un acontecimiento sobre los que hayas escrito.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault funciona íntegramente en tu dispositivo. Tus preguntas, notas y respuestas nunca salen de él.",
+  "askDiaryEmptyTitle": "¿Que te gustaría encontrar?",
+  "askDiaryEnable": "Habilitar «Preguntar a DiaryVault»",
+  "askDiaryError": "Algo salió mal. Inténtalo de nuevo.",
+  "askDiaryFeedbackSubject": "Comentarios sobre Ask DiaryVault",
+  "askDiaryFindingNotes": "Buscando notas coincidentes...",
+  "askDiaryGenerating": "Escribiendo una respuesta...",
+  "askDiaryIntroDescription": "Pregunta sobre una persona, un lugar o un acontecimiento sobre los que hayas escrito. DiaryVault busca entradas coincidentes y las utiliza para escribir una respuesta breve.",
+  "askDiaryIntroTitle": "Encuentra respuestas en tus notas",
+  "askDiaryLoadingModel": "Cargando el modelo en este dispositivo...",
+  "askDiaryNoMatches": "No hay entradas coincidentes. Prueba con un nombre o una palabra clave de tus notas.",
+  "askDiaryOfflineDescription": "Después de descargar el modelo una sola vez, puedes hacer preguntas sin conexión a internet.",
+  "askDiaryOfflineTitle": "Funciona sin conexión",
+  "askDiaryPrivacy": "Tus preguntas y notas permanecen en este dispositivo. El asistente utiliza notas coincidentes sin cifrar.",
+  "askDiaryPrivateTitle": "Tus notas permanecen en este dispositivo",
+  "askDiaryQuestion": "Haz una pregunta sobre tus notas",
+  "askDiaryRemoveModel": "Eliminar modelo",
+  "askDiaryRemoveModelMessage": "Tendrás que volver a descargar el modelo para hacer preguntas.",
+  "askDiarySend": "Pregúntate",
+  "askDiarySettingsDescription": "Muestra el asistente de agenda local en la pantalla de inicio.",
+  "askDiarySources": "Notas utilizadas",
+  "askDiaryStop": "Parada",
+  "askDiaryStopped": "Se ha detenido la respuesta.",
+  "askDiaryTimedOut": "El modelo tardó demasiado en responder. Prueba con una pregunta más corta.",
+  "askDiaryToolMatches": "{count, plural, =0{No hay coincidencias adicionales} =1{1 coincidencia adicional} other{{count} coincidencias adicionales}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "Se han buscado notas para «{term}»",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "Comprobando el modelo descargado…",
+  "feedbackEmailUnavailable": "No se ha podido abrir una aplicación de correo electrónico.",
+  "feedbackSubject": "Comentarios sobre DiaryVault",
+  "useOldHomePageUI": "Usar la página de inicio clásica",
+  "useOldHomePageUIDescription": "Volver a la lista de notas más sencilla sin vistas previas enriquecidas"
 }

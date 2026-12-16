@@ -338,5 +338,64 @@
   "writingLongestStreak": "Najdlhší pruh",
   "writingTotalWords": "Celkom slovom:",
   "yourRecoveryCodeTitle": "Váš kód na obnovenie",
-  "visitWebsite": "Navštívte našu web stránku"
+  "visitWebsite": "Navštívte našu web stránku",
+  "askDiary": "Opýtajte sa DiaryVault",
+  "askDiaryDownload": "Stiahnuť model (533 MB)",
+  "askDiaryDownloadDescription": "Budete potrebovať pripojenie na internet a 533 MB voľného miesta. Po dokončení sťahovania môžete začať klásť otázky.",
+  "askDiaryDownloadError": "Model sa nepodarilo stiahnuť. Skontrolujte pripojenie a voľné miesto a potom to skúste znova.",
+  "askDiaryDownloadProgress": "Prebieha sťahovanie modelu… {percent} %",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Stiahnuť miestny model",
+  "askDiaryEmptyDescription": "Skúste sa opýtať na osobu, miesto alebo udalosť, o ktorej ste písali.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault beží výlučne na vašom zariadení. Vaše otázky, poznámky a odpovede ho nikdy neopustia.",
+  "askDiaryEmptyTitle": "Čo by ste chceli vyskúšať? ",
+  "askDiaryEnable": "Povoliť funkciu Opýtať sa DiaryVault",
+  "askDiaryError": "Niečo je zle! Prosím skúste to znova.",
+  "askDiaryFeedbackSubject": "Spätná väzba týkajúca sa funkcie „Opýtať sa DiaryVault“",
+  "askDiaryFindingNotes": "Hľadajú sa zodpovedajúce poznámky…",
+  "askDiaryGenerating": "Píše sa odpoveď…",
+  "askDiaryIntroDescription": "Opýtajte sa na osobu, miesto alebo udalosť, o ktorej ste písali. DiaryVault nájde zodpovedajúce záznamy a použije ich na napísanie krátkej odpovede.",
+  "askDiaryIntroTitle": "Nájdite odpovede vo svojich poznámkach",
+  "askDiaryLoadingModel": "Načítava sa model na tomto zariadení…",
+  "askDiaryNoMatches": "Žiadne zodpovedajúce položky. Skúste zadať názov alebo kľúčové slovo z vašich poznámok.",
+  "askDiaryOfflineDescription": "Po jednorazovom stiahnutí modelu môžete klásť otázky aj bez pripojenia na internet.",
+  "askDiaryOfflineTitle": "Funguje offline",
+  "askDiaryPrivacy": "Vaše otázky a poznámky zostávajú v tomto zariadení. Asistent používa zodpovedajúce nezašifrované poznámky.",
+  "askDiaryPrivateTitle": "Vaše poznámky zostanú v tomto zariadení",
+  "askDiaryQuestion": "Položte otázku týkajúcu sa vašich poznámok",
+  "askDiaryRemoveModel": "Odstrániť model",
+  "askDiaryRemoveModelMessage": "Ak chcete klásť otázky, budete si musieť model znova stiahnuť.",
+  "askDiarySend": "Požiadajte ",
+  "askDiarySettingsDescription": "Zobraziť miestneho asistenta denníka na domovskej obrazovke.",
+  "askDiarySources": "Použité bankovky",
+  "askDiaryStop": "Zastaviť",
+  "askDiaryStopped": "Odpovedanie bolo zastavené.",
+  "askDiaryTimedOut": "Modelu trvalo príliš dlho, kým odpovedal. Skúste kratšiu otázku.",
+  "askDiaryToolMatches": "{count, plural, =0{Žiadne ďalšie zhody} =1{1 ďalšia zhoda} other{{count} ďalšie(-ích) zhody(-ód)}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "Vyhľadávané poznámky pre výraz „{term}“",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "Prebieha kontrola stiahnutého modelu…",
+  "feedbackEmailUnavailable": "Nepodarilo sa otvoriť e-mailovú aplikáciu.",
+  "feedbackSubject": "Spätná väzba pre DiaryVault",
+  "useOldHomePageUI": "Použiť klasickú domovskú stránku",
+  "useOldHomePageUIDescription": "Vrátiť sa k jednoduchšiemu zoznamu poznámok bez rozšírených náhľadov"
 }

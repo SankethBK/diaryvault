@@ -20,17 +20,24 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'tr';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Model indiriliyor… %${percent}";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Ek eşleşme yok', one: '1 ek eşleşme', other: '${count} ek eşleşme')}";
+
+  static String m2(term) => "\"${term}\" için notlar arandı";
+
+  static String m3(imported, skipped, failed) =>
       "İçe aktarılan ${imported} notlar, atlanan ${skipped} mevcut, ${failed} başarısız";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "İçe aktarılan ${imported} notlar, atlanan ${skipped} mevcut notlar";
 
-  static String m2(count) => "${count} not içe aktarıldı";
+  static String m5(count) => "${count} not içe aktarıldı";
 
-  static String m3(minLength) => "Parola en az ${minLength} karakter olmalıdır";
+  static String m6(minLength) => "Parola en az ${minLength} karakter olmalıdır";
 
-  static String m4(time) => "${time} saatinde bilgilendirileceksiniz";
+  static String m7(time) => "${time} saatinde bilgilendirileceksiniz";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -49,6 +56,96 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("Uygulama versiyonu"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Oturumu kapatmak istediğinizden emin misiniz?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("DiaryVault\'a sorun"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Modeli indir (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "İnternet bağlantısına ve 533 MB boş alana ihtiyacınız olacak. İndirme işlemi tamamlandığında soru sormaya başlayabilirsiniz.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Model indirilemedi. Bağlantınızı ve boş alanınızı kontrol edin, ardından tekrar deneyin.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Yerel modeli indirin",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Hakkında yazdığınız bir kişi, yer veya etkinlik hakkında soru sormayı deneyin.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault tamamen cihazınızda çalışır. Sorularınız, notlarınız ve yanıtlarınız asla cihazınızdan çıkmaz.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "Neyi kaldırmak istiyorsunuz?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault\'a Sor\'u Etkinleştir",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault\'a soru sorma ile ilgili geri bildirim",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Eşleşen notlar bulunuyor…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Yanıt yazılıyor…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Hakkında yazdığınız bir kişi, yer veya olay hakkında soru sorun. DiaryVault eşleşen girişleri bulur ve bunları kısa bir yanıt yazmak için kullanır.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Cevapları notlarınızda bulun",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Model bu cihaza yükleniyor…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Eşleşen giriş yok. Notlarınızdan bir ad veya anahtar kelime deneyin.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "Modeli bir kez indirdikten sonra internet bağlantısı olmadan soru sorabilirsiniz.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      " Çevrimdışı Çalışır",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Sorularınız ve notlarınız bu cihazda kalır. Asistan, eşleşen şifrelenmemiş notları kullanır.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Notlarınız bu cihazda kalır",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Notlarınız hakkında bir soru sorun",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "Modeli kaldır",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Soru sormak için modeli tekrar indirmeniz gerekecek.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Sor"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Ana ekranınızda yerel günlük asistanını gösterin.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "Kullanılan banknotlar",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Durdurma"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "Yanıt durduruldu.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "Modelin yanıt vermesi çok uzun sürdü. Daha kısa bir soru sorun.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "İndirilen model kontrol ediliyor…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("Otomatik senkronizasyon"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -352,6 +449,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Not kaydedilemedi",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "E-posta uygulaması açılamadı.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "DiaryVault için geri bildirim",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "Parmak izi doğrulama cihaz ayarlarında etkinleştirilmelidir",
@@ -445,9 +548,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "Not şifrelenmeden kaydedilecek",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Notlar başarıyla senkronize edildi",
     ),
@@ -469,7 +572,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Parola"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Parola"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Parolalar eşleşmiyor",
     ),
@@ -687,6 +790,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Bu notun kilidini aç",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Klasik ana sayfayı kullan",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Zengin ön izlemeler olmadan daha basit not listesine geri dönün",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Bunun yerine parola kullanın",
     ),
@@ -757,7 +866,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "Kaydedilmemiş değişiklikleriniz var",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Kurtarma kodunuz",
     ),

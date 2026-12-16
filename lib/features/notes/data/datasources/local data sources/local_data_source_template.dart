@@ -31,6 +31,9 @@ abstract class INotesLocalDataSource {
   Future<void> deleteNote(String id, String authorId,
       {bool hardDeletion = false});
 
+  /// Returns the inserted note ID, or null if it already exists.
+  Future<String?> importNote(Map<String, dynamic> noteMap, String authorId);
+
   /// Deletes the file with given filePath
   Future<void> deleteFile(String filePath);
 

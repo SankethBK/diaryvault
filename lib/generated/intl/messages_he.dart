@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'he';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "מוריד את המודל… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'אין התאמות נוספות', one: 'התאמה נוספת אחת', other: '${count} התאמות נוספות')}";
+
+  static String m2(term) => "בוצע חיפוש אחר \"${term}\" בהערות";
+
+  static String m3(imported, skipped, failed) =>
       "יובא ${imported} הערות, דילג על ${skipped} קיים, ${failed} נכשל";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "יובא ${imported} הערות, דילג על ${skipped} הערות קיימות";
 
-  static String m2(count) => "${count} הערות יובאו";
+  static String m5(count) => "${count} הערות יובאו";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "משפט הסיסמה חייב להיות לפחות ${minLength} תווים";
 
-  static String m4(time) => "תקבל הודעה בשעה ${time}";
+  static String m7(time) => "תקבל הודעה בשעה ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +57,90 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("גרסת ישומון"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "האם אתה בטוח שאתה רוצה להתנתק?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("שאלו את DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "הורדת הדגם (533 מגה-בייט)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "תזדקקו לחיבור לאינטרנט ול-533 מגה-בייט של שטח פנוי. לאחר סיום ההורדה, תוכלו להתחיל לשאול שאלות.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "לא ניתן להוריד את המודל. יש לבדוק את החיבור ואת השטח הפנוי, ולאחר מכן לנסות שוב.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "הורדת המודל המקומי",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "נסו לשאול על אדם, מקום או אירוע שכתבתם עליהם.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault פועלת במלואה במכשיר שלכם. השאלות, ההערות והתשובות שלכם לעולם לא עוזבות אותו.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "מה תרצה לעשות?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "הפעל את Ask DiaryVault",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "משהו השתבש! אנא נסה שוב!",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "משוב בנוגע ל-ask diaryvault",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "מחפשים פתקים תואמים…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage("כותבים תשובה…"),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "שאלו על אדם, מקום או אירוע שכתבתם עליהם. DiaryVault מוצא רשומות תואמות ומשתמש בהן כדי לכתוב תשובה קצרה.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "מצאו תשובות ברשימות שלכם",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "טוען את המודל במכשיר זה…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "אין רשומות תואמות. נסו שם או מילת מפתח מהרשימות שלכם.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "לאחר הורדה חד-פעמית של המודל, תוכלו לשאול שאלות ללא חיבור לאינטרנט.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "3. שחקו במצב לא מקוון.",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "השאלות וההערות שלכם נשארות במכשיר זה. העוזר משתמש בהערות תואמות שאינן מוצפנות.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "ההערות שלך נשארות במכשיר זה",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "שאלו שאלה לגבי הרשימות שלכם",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("הסרת הדגם"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "תצטרכו להוריד את המודל שוב כדי לשאול שאלות.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("לשאול"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "הצגת עוזר היומן המקומי במסך הבית שלכם.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "הערות שנעשה בהן שימוש",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("עצור"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage("התשובה הופסקה."),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "המודל התעכב זמן רב מדי במתן מענה. יש לנסות שאלה קצרה יותר.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "בודק את הדגם שהורד...",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("סנכרון אוטומטי"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -327,6 +418,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "נכשל בלשמור על פתק",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "לא ניתן לפתוח אפליקציית אימייל.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "משוב עבור DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "אימות על ידי טביעת אצבע צריך להיות מופעל בהגדרות המכשיר",
@@ -423,9 +520,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "הערה תישמר ללא הצפנה",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "סנכרון פתקים התבצע בהצלחה",
     ),
@@ -447,7 +544,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("מילת צופן"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("מילת צופן"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "ביטויי סיסמה אינם תואמים",
     ),
@@ -635,6 +732,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "שחרור הנעילה של ההערה הזו",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "שימוש בדף הבית הקלאסי",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "חזרה לרשימת הפתקים הפשוטה יותר ללא תצוגות מקדימות עשירות",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "השתמש בביטוי סיסמה במקום זאת",
     ),
@@ -701,7 +804,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "יש לך שינויים שלא נשמרו",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "קוד השחזור שלך",
     ),
