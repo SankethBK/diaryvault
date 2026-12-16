@@ -338,5 +338,64 @@
   "writingDays": "-Tage",
   "writingLongestStreak": "Längste Serie",
   "writingTotalWords": "Wörter  Gesamt",
-  "yourRecoveryCodeTitle": "Wiederherstellungscode"
+  "yourRecoveryCodeTitle": "Wiederherstellungscode",
+  "askDiary": "DiaryVault fragen",
+  "askDiaryDownload": "Modell herunterladen (533 MB)",
+  "askDiaryDownloadDescription": "Sie benötigen eine Internetverbindung und 533 MB freien Speicherplatz. Sobald der Download abgeschlossen ist, können Sie anfangen, Fragen zu stellen.",
+  "askDiaryDownloadError": "Das Modell konnte nicht heruntergeladen werden. Überprüfen Sie Ihre Verbindung und Ihren freien Speicherplatz und versuchen Sie es dann erneut.",
+  "askDiaryDownloadProgress": "Modell wird heruntergeladen … {percent} %",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Lokales Modell herunterladen",
+  "askDiaryEmptyDescription": "Versuche, nach einer Person, einem Ort oder einem Ereignis zu fragen, über das du geschrieben hast.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault läuft ausschließlich auf Ihrem Gerät. Ihre Fragen, Notizen und Antworten verlassen es niemals.",
+  "askDiaryEmptyTitle": "Was möchten Sie tun <Modus>?",
+  "askDiaryEnable": "„DiaryVault fragen“ aktivieren",
+  "askDiaryError": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+  "askDiaryFeedbackSubject": "Feedback zu „DiaryVault fragen“",
+  "askDiaryFindingNotes": "Passende Notizen werden gesucht …",
+  "askDiaryGenerating": "Antwort wird geschrieben …",
+  "askDiaryIntroDescription": "Fragen Sie nach einer Person, einem Ort oder einem Ereignis, über das Sie geschrieben haben. DiaryVault findet passende Einträge und verwendet sie, um eine kurze Antwort zu verfassen.",
+  "askDiaryIntroTitle": "Finden Sie Antworten in Ihren Notizen",
+  "askDiaryLoadingModel": "Das Modell wird auf dieses Gerät geladen …",
+  "askDiaryNoMatches": "Keine übereinstimmenden Einträge. Versuchen Sie es mit einem Namen oder einem Schlüsselwort aus Ihren Notizen.",
+  "askDiaryOfflineDescription": "Nach einem einmaligen Herunterladen des Modells können Sie Fragen stellen, ohne eine Internetverbindung zu haben.",
+  "askDiaryOfflineTitle": "Auch offline arbeiten",
+  "askDiaryPrivacy": "Ihre Fragen und Notizen bleiben auf diesem Gerät. Der Assistent verwendet übereinstimmende unverschlüsselte Notizen.",
+  "askDiaryPrivateTitle": "Ihre Notizen bleiben auf diesem Gerät",
+  "askDiaryQuestion": "Stellen Sie eine Frage zu Ihren Notizen",
+  "askDiaryRemoveModel": "Modell entfernen",
+  "askDiaryRemoveModelMessage": "Sie müssen das Modell erneut herunterladen, um Fragen zu stellen.",
+  "askDiarySend": "Fragen",
+  "askDiarySettingsDescription": "Zeigen Sie den lokalen Terminplaner-Assistenten auf Ihrem Startbildschirm an.",
+  "askDiarySources": "Verwendete Noten",
+  "askDiaryStop": "Stopp",
+  "askDiaryStopped": "Antwort abgebrochen.",
+  "askDiaryTimedOut": "Das Modell hat zu lange gebraucht, um zu antworten. Versuchen Sie es mit einer kürzeren Frage.",
+  "askDiaryToolMatches": "{count, plural, =0{Keine weiteren Übereinstimmungen} =1{1 weitere Übereinstimmung} other{{count} weitere Übereinstimmungen}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "In Notizen nach „{term}“ gesucht",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "Das heruntergeladene Modell wird überprüft …",
+  "feedbackEmailUnavailable": "Es konnte keine E-Mail-App geöffnet werden.",
+  "feedbackSubject": "Feedback für DiaryVault",
+  "useOldHomePageUI": "Klassische Startseite verwenden",
+  "useOldHomePageUIDescription": "Zurück zur einfacheren Notizenliste ohne erweiterte Vorschauen"
 }

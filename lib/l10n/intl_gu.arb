@@ -338,5 +338,64 @@
   "writingDays": "દિવસો",
   "writingLongestStreak": "સૌથી લાંબો દોર",
   "writingTotalWords": "કુલ શબ્દો",
-  "yourRecoveryCodeTitle": "તમારો રિકવરી કોડ"
+  "yourRecoveryCodeTitle": "તમારો રિકવરી કોડ",
+  "askDiary": "ડાયરીવોલ્ટને પૂછો",
+  "askDiaryDownload": "મોડેલ ડાઉનલોડ કરો (533 MB)",
+  "askDiaryDownloadDescription": "તમને ઇન્ટરનેટ કનેક્શન અને 533 MB જગ્યાની જરૂર પડશે. ડાઉનલોડ પૂર્ણ થયા પછી, તમે પ્રશ્નો પૂછવાનું શરૂ કરી શકો છો.",
+  "askDiaryDownloadError": "મોડેલ ડાઉનલોડ કરી શકાયું નહીં. તમારું કનેક્શન અને ખાલી જગ્યા તપાસો, પછી ફરી પ્રયાસ કરો.",
+  "askDiaryDownloadProgress": "મોડેલ ડાઉનલોડ થઈ રહ્યું છે… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "સ્થાનિક મોડેલ ડાઉનલોડ કરો",
+  "askDiaryEmptyDescription": "તમે જે વ્યક્તિ, સ્થળ અથવા ઘટના વિશે લખ્યું છે તેના વિશે પૂછવાનો પ્રયાસ કરો.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault સંપૂર્ણપણે તમારા ઉપકરણ પર ચાલે છે. તમારા પ્રશ્નો, નોંધો અને જવાબો ક્યારેય તેનાથી બહાર જતા નથી.",
+  "askDiaryEmptyTitle": "તમે શું શોધવા માંગો છો?",
+  "askDiaryEnable": "Ask DiaryVaultને સક્ષમ કરો",
+  "askDiaryError": "something went wrong please try again",
+  "askDiaryFeedbackSubject": "ડાયરીવોલ્ટને પૂછવા સંબંધિત પ્રતિસાદ",
+  "askDiaryFindingNotes": "મેળ ખાતા નોટ્સ શોધી રહ્યા છીએ…",
+  "askDiaryGenerating": "જવાબ લખી રહ્યા છીએ…",
+  "askDiaryIntroDescription": "તમે જે વ્યક્તિ, સ્થળ અથવા ઘટના વિશે લખ્યું છે તેના વિશે પૂછો. DiaryVault મેળ ખાતી એન્ટ્રીઓ શોધે છે અને તેનો ઉપયોગ કરીને ટૂંકો જવાબ લખે છે.",
+  "askDiaryIntroTitle": "તમારી નોંધોમાં જવાબો શોધો",
+  "askDiaryLoadingModel": "આ ડિવાઇસ પર મોડેલ લોડ થઈ રહ્યું છે…",
+  "askDiaryNoMatches": "કોઈ મેળ ખાતી એન્ટ્રીઓ નથી. તમારા નોંધોમાંથી કોઈ નામ અથવા કીવર્ડ અજમાવી જુઓ.",
+  "askDiaryOfflineDescription": "એક વખત મોડેલ ડાઉનલોડ કર્યા પછી, તમે ઇન્ટરનેટ કનેક્શન વિના પ્રશ્નો પૂછી શકો છો.",
+  "askDiaryOfflineTitle": "ઑફલાઇન કામ કરે છે",
+  "askDiaryPrivacy": "તમારા પ્રશ્નો અને નોંધો આ ડિવાઇસ પર જ રહે છે. સહાયક મેળ ખાતી એનક્રિપ્ટેડ ન હોય તેવી નોંધોનો ઉપયોગ કરે છે.",
+  "askDiaryPrivateTitle": "તમારી નોંધો આ ડિવાઇસ પર જ રહે છે",
+  "askDiaryQuestion": "તમારી નોંધો વિશે કોઈ પ્રશ્ન પૂછો",
+  "askDiaryRemoveModel": "મોડેલ દૂર કરો",
+  "askDiaryRemoveModelMessage": "પ્રશ્નો પૂછવા માટે તમારે ફરીથી મોડેલ ડાઉનલોડ કરવું પડશે.",
+  "askDiarySend": "પૂછો",
+  "askDiarySettingsDescription": "તમારી હોમ સ્ક્રીન પર સ્થાનિક ડાયરી સહાયક બતાવો.",
+  "askDiarySources": "ઉપયોગમાં લેવાયેલા નોટ્સ",
+  "askDiaryStop": "થોભો",
+  "askDiaryStopped": "જવાબ આપવાનું બંધ થયું.",
+  "askDiaryTimedOut": "મોડેલને જવાબ આપવામાં ખૂબ સમય લાગ્યો. વધુ ટૂંકો પ્રશ્ન પૂછવાનો પ્રયાસ કરો.",
+  "askDiaryToolMatches": "{count, plural, =0{કોઈ વધારાના મેળ ખાતા નથી} =1{1 વધારાનો મેળ ખાતો} other{{count} વધારાના મેળ ખાતા}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "\"{term}\" માટે નોટ્સ સર્ચ કરવામાં આવી",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "ડાઉનલોડ કરેલ મોડેલ તપાસી રહ્યું છે…",
+  "feedbackEmailUnavailable": "ઇમેઇલ ઍપ ખોલી શકાઈ નથી.",
+  "feedbackSubject": "ડાયરીવોલ્ટ માટે પ્રતિસાદ",
+  "useOldHomePageUI": "ક્લાસિક હોમ પેજનો ઉપયોગ કરો",
+  "useOldHomePageUIDescription": "રિચ પ્રિવ્યૂ વિનાની સરળ નોંધ સૂચિ પર પાછા જાઓ"
 }

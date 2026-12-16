@@ -337,5 +337,64 @@
   "writingDays": "gün",
   "writingLongestStreak": "En Uzun Galibiyet Serisi:",
   "writingTotalWords": "Toplam Sözcükler",
-  "yourRecoveryCodeTitle": "Kurtarma kodunuz"
+  "yourRecoveryCodeTitle": "Kurtarma kodunuz",
+  "askDiary": "DiaryVault'a sorun",
+  "askDiaryDownload": "Modeli indir (533 MB)",
+  "askDiaryDownloadDescription": "İnternet bağlantısına ve 533 MB boş alana ihtiyacınız olacak. İndirme işlemi tamamlandığında soru sormaya başlayabilirsiniz.",
+  "askDiaryDownloadError": "Model indirilemedi. Bağlantınızı ve boş alanınızı kontrol edin, ardından tekrar deneyin.",
+  "askDiaryDownloadProgress": "Model indiriliyor… %{percent}",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Yerel modeli indirin",
+  "askDiaryEmptyDescription": "Hakkında yazdığınız bir kişi, yer veya etkinlik hakkında soru sormayı deneyin.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault tamamen cihazınızda çalışır. Sorularınız, notlarınız ve yanıtlarınız asla cihazınızdan çıkmaz.",
+  "askDiaryEmptyTitle": "Neyi kaldırmak istiyorsunuz?",
+  "askDiaryEnable": "DiaryVault'a Sor'u Etkinleştir",
+  "askDiaryError": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+  "askDiaryFeedbackSubject": "DiaryVault'a soru sorma ile ilgili geri bildirim",
+  "askDiaryFindingNotes": "Eşleşen notlar bulunuyor…",
+  "askDiaryGenerating": "Yanıt yazılıyor…",
+  "askDiaryIntroDescription": "Hakkında yazdığınız bir kişi, yer veya olay hakkında soru sorun. DiaryVault eşleşen girişleri bulur ve bunları kısa bir yanıt yazmak için kullanır.",
+  "askDiaryIntroTitle": "Cevapları notlarınızda bulun",
+  "askDiaryLoadingModel": "Model bu cihaza yükleniyor…",
+  "askDiaryNoMatches": "Eşleşen giriş yok. Notlarınızdan bir ad veya anahtar kelime deneyin.",
+  "askDiaryOfflineDescription": "Modeli bir kez indirdikten sonra internet bağlantısı olmadan soru sorabilirsiniz.",
+  "askDiaryOfflineTitle": " Çevrimdışı Çalışır",
+  "askDiaryPrivacy": "Sorularınız ve notlarınız bu cihazda kalır. Asistan, eşleşen şifrelenmemiş notları kullanır.",
+  "askDiaryPrivateTitle": "Notlarınız bu cihazda kalır",
+  "askDiaryQuestion": "Notlarınız hakkında bir soru sorun",
+  "askDiaryRemoveModel": "Modeli kaldır",
+  "askDiaryRemoveModelMessage": "Soru sormak için modeli tekrar indirmeniz gerekecek.",
+  "askDiarySend": "Sor",
+  "askDiarySettingsDescription": "Ana ekranınızda yerel günlük asistanını gösterin.",
+  "askDiarySources": "Kullanılan banknotlar",
+  "askDiaryStop": "Durdurma",
+  "askDiaryStopped": "Yanıt durduruldu.",
+  "askDiaryTimedOut": "Modelin yanıt vermesi çok uzun sürdü. Daha kısa bir soru sorun.",
+  "askDiaryToolMatches": "{count, plural, =0{Ek eşleşme yok} =1{1 ek eşleşme} other{{count} ek eşleşme}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "\"{term}\" için notlar arandı",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "İndirilen model kontrol ediliyor…",
+  "feedbackEmailUnavailable": "E-posta uygulaması açılamadı.",
+  "feedbackSubject": "DiaryVault için geri bildirim",
+  "useOldHomePageUI": "Klasik ana sayfayı kullan",
+  "useOldHomePageUIDescription": "Zengin ön izlemeler olmadan daha basit not listesine geri dönün"
 }

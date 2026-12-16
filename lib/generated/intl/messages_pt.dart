@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'pt';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Baixando o modelo… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Nenhuma correspondência adicional', one: '1 correspondência adicional', other: '${count} correspondências adicionais')}";
+
+  static String m2(term) => "Notas pesquisadas por \"${term}\"";
+
+  static String m3(imported, skipped, failed) =>
       "Notas importadas ${imported}, ignoradas ${skipped} existentes, ${failed} falhou";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "Notas importadas ${imported}, ignoradas ${skipped} notas existentes";
 
-  static String m2(count) => "${count} notas importadas";
+  static String m5(count) => "${count} notas importadas";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "A senha deve ter pelo menos ${minLength} caracteres";
 
-  static String m4(time) => "Você será notificado às ${time}";
+  static String m7(time) => "Você será notificado às ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -46,9 +53,98 @@ class MessageLookup extends MessageLookupByLibrary {
       "Discover diaryVault - um aplicativo de diário feito para te ajudar a salvar seus pensamentos, suas memórias e seus momentos sem maiores esforços. Disponível agora na Play Store!",
     ),
     "appLanguage": MessageLookupByLibrary.simpleMessage("Idioma do aplicativo"),
+    "appTitle": MessageLookupByLibrary.simpleMessage("Meus laticínios"),
     "appVersion": MessageLookupByLibrary.simpleMessage("Versão do app"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Deseja sair do aplicativo?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("Perguntar ao DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Baixar modelo (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "Você precisará de uma conexão com a Internet e 533 MB de espaço livre. Assim que o download terminar, você poderá começar a fazer perguntas.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Não foi possível baixar o modelo. Verifique sua conexão e o espaço livre e tente novamente.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Baixar o modelo local",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Tente perguntar sobre uma pessoa, um lugar ou um evento sobre o qual você escreveu.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "O Ask DiaryVault funciona totalmente no seu dispositivo. Suas perguntas, anotações e respostas nunca saem dele.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "O que gostaria de enviar?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Ativar o Ask DiaryVault",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Algo correu mal. Por favor, tente novamente.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Feedback sobre o Ask DiaryVault",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Buscando notas correspondentes…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Escrevendo uma resposta...",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Pergunte sobre uma pessoa, um lugar ou um evento sobre o qual você escreveu. O DiaryVault encontra entradas correspondentes e as usa para escrever uma resposta curta.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Encontre respostas nas suas anotações",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Carregando o modelo neste dispositivo…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Nenhum resultado encontrado. Tente um nome ou uma palavra-chave das suas notas.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "Depois de baixar o modelo uma única vez, você pode fazer perguntas sem conexão com a Internet.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Funciona offline",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Suas perguntas e anotações ficam neste dispositivo. O assistente usa notas correspondentes não criptografadas.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Suas anotações ficam neste dispositivo",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Faça uma pergunta sobre suas anotações",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "Remover o modelo",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Você precisará baixar o modelo novamente para fazer perguntas.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Perguntar"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Mostre o assistente de agenda local na sua tela inicial.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("Notas usadas"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Parar"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "Resposta interrompida.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "O modelo demorou muito para responder. Tente fazer uma pergunta mais curta.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Verificando o modelo baixado…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage(
       "Sincronizar automaticamente",
@@ -350,6 +446,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Falha ao salvar anotação",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Não foi possível abrir um aplicativo de e-mail.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Feedback para o DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "O login por biometria deve ser habilitado nas configurações do dispositivo",
@@ -450,9 +552,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "A nota será guardada sem encriptação",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Anotações sincronizadas com sucesso",
     ),
@@ -476,7 +578,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Frase- senha"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Frase- senha"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "As senhas não conferem.\n",
     ),
@@ -692,6 +794,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Desbloquear esta nota",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Usar a página inicial clássica",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Reverter para a lista de notas mais simples, sem pré-visualizações avançadas",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Em vez disso, use a frase secreta",
     ),
@@ -764,7 +872,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "Você possui alterações não salvas",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Código de recuperação",
     ),

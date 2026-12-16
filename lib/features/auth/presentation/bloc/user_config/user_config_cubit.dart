@@ -42,11 +42,14 @@ class UserConfigCubit extends Cubit<UserConfigState> {
     }
   }
 
-  setUserConfig(String key, dynamic value) async {
-    if (userId != null) {
+  Future<void> setUserConfig(String key, dynamic value) async {
+    final currentUserId = userId;
+    if (currentUserId != null) {
       UserConfigModel userConfig =
-          await userConfigRepository.setValue(userId!, key, value);
-      emit(UserConfigDataState(userConfigModel: userConfig));
+          await userConfigRepository.setValue(currentUserId, key, value);
+      if (!isClosed && currentUserId == userId) {
+        emit(UserConfigDataState(userConfigModel: userConfig));
+      }
     } else {
       log.i("userId is null");
     }

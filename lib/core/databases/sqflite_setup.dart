@@ -26,7 +26,7 @@ class DBProvider {
     String path = join(documentsDirectory.path, "prod.db");
     return await openDatabase(
       path,
-      version: 6,
+      version: 7,
       onOpen: (db) {},
       onCreate: (Database db, int version) async {
         try {
@@ -86,6 +86,8 @@ class DBProvider {
             )""");
 
           await db.execute(_createNoteSyncReceiptsTable);
+
+          await db.execute(_createNoteImportRestoresTable);
 
           log.i("All create queries executed successfully");
           log.i("Inserting welcome note");
@@ -166,9 +168,22 @@ class DBProvider {
         if (oldVersion < 6) {
           await db.execute(_createNoteSyncReceiptsTable);
         }
+        if (oldVersion < 7) {
+          await db.execute(_createNoteImportRestoresTable);
+        }
       },
     );
   }
+
+  String get _createNoteImportRestoresTable =>
+      """
+    CREATE TABLE ${NoteImportRestores.TABLE_NAME} (
+      ${NoteImportRestores.AUTHOR_ID} TEXT NOT NULL,
+      ${NoteImportRestores.ORIGINAL_ID} TEXT NOT NULL,
+      ${NoteImportRestores.RESTORED_ID} TEXT NOT NULL,
+      PRIMARY KEY (${NoteImportRestores.AUTHOR_ID}, ${NoteImportRestores.ORIGINAL_ID})
+    )
+  """;
 
   String get _createNoteSyncReceiptsTable => """
     CREATE TABLE IF NOT EXISTS ${NoteSyncReceipts.TABLE_NAME} (

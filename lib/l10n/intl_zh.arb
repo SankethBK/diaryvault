@@ -338,5 +338,64 @@
   "writingDays": "天",
   "writingLongestStreak": "最长连胜",
   "writingTotalWords": "总字数",
-  "yourRecoveryCodeTitle": "您的救援码"
+  "yourRecoveryCodeTitle": "您的救援码",
+  "askDiary": "询问DiaryVault",
+  "askDiaryDownload": "下载模型（533 MB）",
+  "askDiaryDownloadDescription": "您需要互联网连接和 533 MB 的可用空间。下载完成后，您就可以开始提问了。",
+  "askDiaryDownloadError": "无法下载模型。请检查您的网络连接和可用空间，然后重试。",
+  "askDiaryDownloadProgress": "正在下载模型……{percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "下载本地模型",
+  "askDiaryEmptyDescription": "不妨询问一下您写过的人物、地点或事件。",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault 完全在您的设备上运行。您的提问、笔记和答案绝不会离开您的设备。",
+  "askDiaryEmptyTitle": "请问您想看什么呢？",
+  "askDiaryEnable": "启用 Ask DiaryVault",
+  "askDiaryError": "出错了。请重试。",
+  "askDiaryFeedbackSubject": "关于询问DiaryVault的反馈",
+  "askDiaryFindingNotes": "正在查找匹配的笔记……",
+  "askDiaryGenerating": "正在撰写回复……",
+  "askDiaryIntroDescription": "询问您写过的人、地点或事件。DiaryVault 会找到匹配的条目，并使用它们来撰写简短的答案。",
+  "askDiaryIntroTitle": "在您的笔记中查找答案",
+  "askDiaryLoadingModel": "正在将模型加载到此设备上……",
+  "askDiaryNoMatches": "没有匹配的条目。请尝试使用笔记中的名称或关键词。",
+  "askDiaryOfflineDescription": "一次性下载模型后，您无需联网即可提问。",
+  "askDiaryOfflineTitle": "离线工作",
+  "askDiaryPrivacy": "您的提问和笔记将保留在此设备上。助手使用匹配的未加密笔记。",
+  "askDiaryPrivateTitle": "您的笔记将保留在此设备上",
+  "askDiaryQuestion": "询问有关您笔记的问题",
+  "askDiaryRemoveModel": "移除模型",
+  "askDiaryRemoveModelMessage": "您需要再次下载模型才能提问。",
+  "askDiarySend": "發問",
+  "askDiarySettingsDescription": "在主屏幕上显示本地日记助手。",
+  "askDiarySources": "已使用的优惠券",
+  "askDiaryStop": "停止",
+  "askDiaryStopped": "已停止回复。",
+  "askDiaryTimedOut": "模型响应时间过长。请尝试提出一个更简短的问题。",
+  "askDiaryToolMatches": "{count, plural, =0{没有其他匹配项} =1{1 个其他匹配项} other{{count} 个其他匹配项}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "已搜索包含“{term}”的笔记",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "正在检查已下载的模型……",
+  "feedbackEmailUnavailable": "无法打开电子邮件应用。",
+  "feedbackSubject": "对DiaryVault的反馈",
+  "useOldHomePageUI": "使用经典主页",
+  "useOldHomePageUIDescription": "恢复到不带富文本预览的更简洁的笔记列表"
 }

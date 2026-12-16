@@ -16,7 +16,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           # Keep in sync with .fvmrc
-          flutter-version: '3.32.0'
+          flutter-version: '3.47.9'
           channel: 'stable'
           cache: true
       - name: Set up JDK 17
@@ -36,7 +36,7 @@ jobs:
       - name: Install Android build tools
         run: |
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "ndk;27.0.12077973" "build-tools;35.0.0"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "ndk;28.2.13676358" "build-tools;36.0.0"
       - name: Configure CI signing
         run: |
           keytool -genkeypair -v -keystore "$RUNNER_TEMP/ci-signing.jks" -storepass changeit -keypass changeit -alias ci -keyalg RSA -keysize 2048 -validity 1 -dname "CN=CI"
@@ -51,7 +51,7 @@ jobs:
         run: |
           set -euo pipefail
           flutter build apk --split-per-abi --release
-          zipalign="$ANDROID_HOME/build-tools/35.0.0/zipalign"
+          zipalign="$ANDROID_HOME/build-tools/36.0.0/zipalign"
           readelf_bin="$(command -v llvm-readelf || command -v readelf)"
 
           for apk in build/app/outputs/flutter-apk/*.apk; do

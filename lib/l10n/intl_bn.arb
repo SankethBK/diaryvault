@@ -338,5 +338,64 @@
   "writingDays": "দিন",
   "writingLongestStreak": "দীর্ঘতম উইন স্ট্রেক :",
   "writingTotalWords": "মোট শব্দ",
-  "yourRecoveryCodeTitle": "আপনার রিকভারি কোড"
+  "yourRecoveryCodeTitle": "আপনার রিকভারি কোড",
+  "askDiary": "DiaryVault-কে জিজ্ঞাসা করুন",
+  "askDiaryDownload": "মডেল ডাউনলোড করুন (৫৩৩ এমবি)",
+  "askDiaryDownloadDescription": "আপনার একটি ইন্টারনেট সংযোগ এবং ৫৩৩ MB ফ্রি স্পেস প্রয়োজন হবে। ডাউনলোড শেষ হলে, আপনি প্রশ্ন জিজ্ঞাসা করা শুরু করতে পারেন।",
+  "askDiaryDownloadError": "মডেলটি ডাউনলোড করা যায়নি। আপনার কানেকশন এবং ফাঁকা জায়গা চেক করুন, তারপর আবার চেষ্টা করুন।",
+  "askDiaryDownloadProgress": "মডেল ডাউনলোড করা হচ্ছে… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "স্থানীয় মডেল ডাউনলোড করুন",
+  "askDiaryEmptyDescription": "আপনি যে ব্যক্তি, স্থান বা ঘটনা সম্পর্কে লিখেছেন সে সম্পর্কে জিজ্ঞাসা করার চেষ্টা করুন।",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault সম্পূর্ণভাবে আপনার ডিভাইসে চলে। আপনার প্রশ্ন, নোট এবং উত্তরগুলি কখনই এটি থেকে বাইরে যায় না।",
+  "askDiaryEmptyTitle": "আপনি কী খুঁজতে চান?",
+  "askDiaryEnable": "Ask DiaryVault চালু করুন",
+  "askDiaryError": "কিছু ভুল হয়েছে, আবার চেষ্টা করুন।",
+  "askDiaryFeedbackSubject": "ডায়ারিবল্ট-কে জিজ্ঞাসা করা সম্পর্কে মতামত",
+  "askDiaryFindingNotes": "ম্যাচিং নোট খোঁজা হচ্ছে…",
+  "askDiaryGenerating": "একটি উত্তর লেখা হচ্ছে…",
+  "askDiaryIntroDescription": "আপনি যে ব্যক্তি, স্থান বা ঘটনা সম্পর্কে লিখেছেন সে সম্পর্কে জিজ্ঞাসা করুন। DiaryVault মিল থাকা এন্ট্রিগুলি খুঁজে বের করে এবং একটি সংক্ষিপ্ত উত্তর লিখতে সেগুলি ব্যবহার করে।",
+  "askDiaryIntroTitle": "আপনার নোটগুলিতে উত্তর খুঁজুন",
+  "askDiaryLoadingModel": "এই ডিভাইসে মডেলটি লোড করা হচ্ছে…",
+  "askDiaryNoMatches": "কোনও মিল পাওয়া যায়নি। আপনার নোট থেকে কোনও নাম বা কীওয়ার্ড ব্যবহার করে দেখুন।",
+  "askDiaryOfflineDescription": "একবার মডেল ডাউনলোড করার পরে, আপনি ইন্টারনেট সংযোগ ছাড়াই প্রশ্ন করতে পারবেন।",
+  "askDiaryOfflineTitle": "অফলাইনে কাজ করে",
+  "askDiaryPrivacy": "আপনার প্রশ্ন এবং নোটগুলি এই ডিভাইসেই থাকবে। সহকারী মিল থাকা এনক্রিপ্ট করা নয় এমন নোট ব্যবহার করে।",
+  "askDiaryPrivateTitle": "আপনার নোটগুলি এই ডিভাইসে থাকবে",
+  "askDiaryQuestion": "আপনার নোট সম্পর্কে একটি প্রশ্ন জিজ্ঞাসা করুন",
+  "askDiaryRemoveModel": "মডেল সরান",
+  "askDiaryRemoveModelMessage": "প্রশ্ন জিজ্ঞাসা করতে আপনাকে আবার মডেলটি ডাউনলোড করতে হবে।",
+  "askDiarySend": "জিজ্ঞাসা করুন",
+  "askDiarySettingsDescription": "আপনার হোম স্ক্রিনে স্থানীয় ডায়েরি অ্যাসিস্ট্যান্ট দেখান।",
+  "askDiarySources": "ব্যবহৃত নোট",
+  "askDiaryStop": "থামুন",
+  "askDiaryStopped": "উত্তর দেওয়া বন্ধ করা হয়েছে।",
+  "askDiaryTimedOut": "মডেলটির উত্তর দিতে অনেক সময় লেগেছে। একটি ছোট প্রশ্ন করার চেষ্টা করুন।",
+  "askDiaryToolMatches": "{count, plural, =0{কোনও অতিরিক্ত মিল নেই} =1{১টি অতিরিক্ত মিল} other{{count}টি অতিরিক্ত মিল}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "\"{term}\"-এর জন্য নোটগুলি সার্চ করা হয়েছে",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "ডাউনলোড করা মডেলটি পরীক্ষা করা হচ্ছে…",
+  "feedbackEmailUnavailable": "কোনও ইমেল অ্যাপ খুলতে পারা যায়নি।",
+  "feedbackSubject": "DiaryVault-এর জন্য ফিডব্যাক",
+  "useOldHomePageUI": "ক্লাসিক হোম পেজ ব্যবহার করুন",
+  "useOldHomePageUIDescription": "রিচ প্রিভিউ ছাড়াই সরল নোট তালিকায় ফিরে যান"
 }

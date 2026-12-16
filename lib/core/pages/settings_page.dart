@@ -16,6 +16,7 @@ import 'package:dairy_app/features/auth/core/constants.dart';
 import 'package:dairy_app/features/auth/presentation/bloc/auth_session/auth_session_bloc.dart';
 import 'package:dairy_app/features/auth/presentation/widgets/setup_account.dart';
 import 'package:dairy_app/features/encryption/presentation/pages/encryption_settings_page.dart';
+import 'package:dairy_app/features/local_diary/presentation/ask_diary_controls.dart';
 import 'package:dairy_app/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -132,6 +133,7 @@ class _SettingsPageState extends State<SettingsPage> {
               children: [
                 const SetupAccount(),
                 const SizedBox(height: 10),
+                const AskDiarySettingsTile(),
                 SettingsTile(
                   child: Text(
                     S.current.cloudBackup,

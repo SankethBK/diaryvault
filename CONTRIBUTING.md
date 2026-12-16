@@ -6,7 +6,7 @@ Thank you for your interest in contributing to DiaryVault! We welcome contributi
 
 DiaryVault is written in Flutter. Even though Flutter is cross-platform, DiaryVault is currently focused on Android. So in order to setup and run the project locally, you need to have an Android emulator or a real device.
 
-DiaryVault is built with **flutter 3.32.0**, which is pinned in `.fvmrc`. Use that version — the Android build requires AGP 8.7.3 / Gradle 8.12 and JDK 17.
+DiaryVault uses **Flutter 3.47.9**, pinned in `.fvmrc`. The FOSS Android build uses AGP 9.1.0, Gradle 9.3.1, and JDK 17.
 
 Running the project is as simple as:
 
@@ -27,7 +27,7 @@ git fetch --tags
 ```
 3. Checkout to the correct flutter version: 
 ```
-git checkout 3.32.0
+git checkout 3.47.9
 ```
 4. Ensure flutter's version updated: 
 ```

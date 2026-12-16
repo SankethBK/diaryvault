@@ -337,5 +337,65 @@
   "writingLongestStreak": "Kemenangan Beruntun terpanjang:",
   "writingTotalWords": "Total kata: 1619",
   "yourRecoveryCodeTitle": "Kode pemulihan",
-  "visitWebsite": "Kunjungi situs web kami"
+  "visitWebsite": "Kunjungi situs web kami",
+  "askDiary": "Tanyakan ke DiaryVault",
+  "askDiaryDownload": "Unduh model (533 MB)",
+  "askDiaryDownloadDescription": "Anda memerlukan koneksi internet dan ruang kosong sebesar 533 MB. Setelah pengunduhan selesai, Anda dapat mulai mengajukan pertanyaan.",
+  "askDiaryDownloadError": "Tidak dapat mengunduh model. Periksa koneksi dan ruang kosong Anda, lalu coba lagi.",
+  "askDiaryDownloadProgress": "Mengunduh model… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "Unduh model lokal",
+  "askDiaryEmptyDescription": "Coba tanyakan tentang orang, tempat, atau peristiwa yang telah Anda tulis.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault berjalan sepenuhnya di perangkat Anda. Pertanyaan, catatan, dan jawaban Anda tidak pernah keluar dari perangkat Anda.",
+  "askDiaryEmptyTitle": "Kamu Menginginkan ",
+  "askDiaryEnable": "Aktifkan Tanya DiaryVault",
+  "askDiaryError": "Terjadi kesalahan, silakan coba lagi.",
+  "askDiaryFeedbackSubject": "Umpan balik terkait ask diaryvault",
+  "askDiaryFindingNotes": "Mencari catatan yang cocok…",
+  "askDiaryGenerating": "Menulis balasan…",
+  "askDiaryIntroDescription": "Tanyakan tentang orang, tempat, atau peristiwa yang telah Anda tulis. DiaryVault menemukan entri yang cocok dan menggunakannya untuk menulis jawaban singkat.",
+  "askDiaryIntroTitle": "Temukan jawaban di catatan Anda",
+  "askDiaryLoadingModel": "Memuat model di perangkat ini…",
+  "askDiaryNoMatches": "Tidak ada entri yang cocok. Coba nama atau kata kunci dari catatan Anda.",
+  "askDiaryOfflineDescription": "Setelah mengunduh model satu kali, Anda dapat mengajukan pertanyaan tanpa koneksi internet.",
+  "askDiaryOfflineTitle": "Dapat Dijalankan Luring",
+  "askDiaryPrivacy": "Pertanyaan dan catatan Anda tetap ada di perangkat ini. Asisten menggunakan catatan yang cocok dan tidak terenkripsi.",
+  "askDiaryPrivateTitle": "Catatan Anda tetap ada di perangkat ini",
+  "askDiaryQuestion": "Ajukan pertanyaan tentang catatan Anda",
+  "askDiaryRemoveModel": "Hapus model",
+  "askDiaryRemoveModelMessage": "Anda harus mengunduh model ini lagi untuk mengajukan pertanyaan.",
+  "askDiarySend": "Tanya",
+  "askDiarySettingsDescription": "Tampilkan asisten buku harian lokal di layar beranda Anda.",
+  "askDiarySources": "Uang kertas yang digunakan",
+  "askDiaryStop": "Berhenti",
+  "askDiaryStopped": "Balasan dihentikan.",
+  "askDiaryTimedOut": "Model membutuhkan waktu terlalu lama untuk merespons. Coba pertanyaan yang lebih pendek.",
+  "askDiaryToolMatches": "{count, plural, =0{Tidak ada kecocokan tambahan} =1{1 kecocokan tambahan} other{{count} kecocokan tambahan}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "Mencari \"{term}\" di catatan",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "Memeriksa model yang diunduh…",
+  "dashboardEditTodo": "Edit daftar tugas",
+  "feedbackEmailUnavailable": "Tidak dapat membuka aplikasi email.",
+  "feedbackSubject": "Umpan balik untuk DiaryVault",
+  "useOldHomePageUI": "Gunakan beranda klasik",
+  "useOldHomePageUIDescription": "Kembali ke daftar catatan yang lebih sederhana tanpa pratinjau kaya"
 }

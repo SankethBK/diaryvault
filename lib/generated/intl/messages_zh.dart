@@ -20,16 +20,23 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'zh';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "正在下载模型……${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: '没有其他匹配项', one: '1 个其他匹配项', other: '${count} 个其他匹配项')}";
+
+  static String m2(term) => "已搜索包含“${term}”的笔记";
+
+  static String m3(imported, skipped, failed) =>
       "导入${imported}笔记，跳过${skipped}现有， ${failed}失败";
 
-  static String m1(imported, skipped) => "已导入${imported}笔记，已跳过${skipped}个现有笔记";
+  static String m4(imported, skipped) => "已导入${imported}笔记，已跳过${skipped}个现有笔记";
 
-  static String m2(count) => "已导入${count}条备注";
+  static String m5(count) => "已导入${count}条备注";
 
-  static String m3(minLength) => "密码必须至少为${minLength}个字符";
+  static String m6(minLength) => "密码必须至少为${minLength}个字符";
 
-  static String m4(time) => "将在 ${time} 收到提醒";
+  static String m7(time) => "将在 ${time} 收到提醒";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -45,6 +52,68 @@ class MessageLookup extends MessageLookupByLibrary {
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "确定要退出登录吗？",
     ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("询问DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage("下载模型（533 MB）"),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "您需要互联网连接和 533 MB 的可用空间。下载完成后，您就可以开始提问了。",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "无法下载模型。请检查您的网络连接和可用空间，然后重试。",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage("下载本地模型"),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "不妨询问一下您写过的人物、地点或事件。",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault 完全在您的设备上运行。您的提问、笔记和答案绝不会离开您的设备。",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage("请问您想看什么呢？"),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage("启用 Ask DiaryVault"),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage("出错了。请重试。"),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "关于询问DiaryVault的反馈",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage("正在查找匹配的笔记……"),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage("正在撰写回复……"),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "询问您写过的人、地点或事件。DiaryVault 会找到匹配的条目，并使用它们来撰写简短的答案。",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage("在您的笔记中查找答案"),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "正在将模型加载到此设备上……",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "没有匹配的条目。请尝试使用笔记中的名称或关键词。",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "一次性下载模型后，您无需联网即可提问。",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage("离线工作"),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "您的提问和笔记将保留在此设备上。助手使用匹配的未加密笔记。",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "您的笔记将保留在此设备上",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage("询问有关您笔记的问题"),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("移除模型"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "您需要再次下载模型才能提问。",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("發問"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "在主屏幕上显示本地日记助手。",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage("已使用的优惠券"),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("停止"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage("已停止回复。"),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "模型响应时间过长。请尝试提出一个更简短的问题。",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage("正在检查已下载的模型……"),
     "autoSync": MessageLookupByLibrary.simpleMessage("自动同步"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage("每隔十秒自动保存笔记"),
     "automaticallySyncNotesWithCloud": MessageLookupByLibrary.simpleMessage(
@@ -237,6 +306,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "exportToPlainText": MessageLookupByLibrary.simpleMessage("导出为文本"),
     "failedToFetchNote": MessageLookupByLibrary.simpleMessage("获取笔记失败"),
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage("保存笔记失败"),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "无法打开电子邮件应用。",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage("对DiaryVault的反馈"),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage("请先在系统设置中开启指纹解锁"),
     "fingerprintLoginFailed": MessageLookupByLibrary.simpleMessage("指纹登陆失败"),
@@ -295,9 +368,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "备注将未加密保存",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage("笔记同步成功"),
     "notificationDescription1": MessageLookupByLibrary.simpleMessage(
       "花几分钟记下今日感悟吧",
@@ -311,7 +384,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "paletteInstruction": MessageLookupByLibrary.simpleMessage("调色板（点击色板进行编辑）"),
     "passphrase": MessageLookupByLibrary.simpleMessage("密码短语 "),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("密码短语 "),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage("密码短语不匹配"),
     "passwordResetMailSent": MessageLookupByLibrary.simpleMessage("重置密码邮件已发送"),
     "passwordResetSuccessful": MessageLookupByLibrary.simpleMessage("密码重置成功"),
@@ -439,6 +512,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockEncryptedNotes": MessageLookupByLibrary.simpleMessage("解锁加密笔记"),
     "unlockNoteAction": MessageLookupByLibrary.simpleMessage("解锁备注"),
     "unlockThisNote": MessageLookupByLibrary.simpleMessage("解锁此备注"),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage("使用经典主页"),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "恢复到不带富文本预览的更简洁的笔记列表",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage("改用密码短语"),
     "video": MessageLookupByLibrary.simpleMessage("录像"),
     "visitWebsite": MessageLookupByLibrary.simpleMessage("访问我们的网站"),
@@ -487,7 +564,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "writingTotalWords": MessageLookupByLibrary.simpleMessage("总字数"),
     "wrongPIN": MessageLookupByLibrary.simpleMessage("错误的PIN码"),
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage("修改未保存"),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage("您的救援码"),
   };
 }

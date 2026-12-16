@@ -338,5 +338,64 @@
   "whatsNewStreakTrackingTitle": "د دریځونو او احصایو لیکل",
   "whatsNewTodosSubtitle": "په نوټونو کې دننه د چک لیستونه اضافه کړئ، د سټینډلون ټوډوس جوړ کړئ او د یادونې سره خبر شئ.",
   "whatsNewTodosTitle": "د یادونې سره Todos",
-  "visitWebsite": "زموږ له ویب پاڼی څخه لیدنه وکړئ."
+  "visitWebsite": "زموږ له ویب پاڼی څخه لیدنه وکړئ.",
+  "askDiary": "له DiaryVault څخه وپوښتئ",
+  "askDiaryDownload": "ماډل ډاونلوډ کړئ (533 MB)",
+  "askDiaryDownloadDescription": "تاسو به انټرنیټ اتصال او 533 MB وړیا ځای ته اړتیا ولرئ. کله چې ډاونلوډ بشپړ شي، تاسو کولی شئ د پوښتنو کولو پیل وکړئ.",
+  "askDiaryDownloadError": "ماډل نشي ډاونلوډ کېدای. خپله اړیکه او خالي ځای وګورئ، بیا هڅه وکړئ.",
+  "askDiaryDownloadProgress": "د ماډل ډاونلوډ کیږي… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "ځایی ماډل ډاونلوډ کړئ",
+  "askDiaryEmptyDescription": "د یو شخص، ځای یا پیښې په اړه پوښتنه کولو هڅه وکړئ چې تاسو یې په اړه لیکلي دي.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault په بشپړ ډول ستاسو په وسیله کې کار کوي. ستاسو پوښتنې، یادښتونه او ځوابونه هیڅکله له دې څخه نه ځي.",
+  "askDiaryEmptyTitle": "تاسو څه موندل غواړئ؟",
+  "askDiaryEnable": "د ډایري والټ څخه د پوښتنې کولو وړتیا ورکړئ",
+  "askDiaryError": "یو څه ناسم دي، مهرباني وکړئ بیا هڅه وکړئ",
+  "askDiaryFeedbackSubject": "د ډایري والټ څخه د پوښتنې په اړه نظر",
+  "askDiaryFindingNotes": "د سمون لرونکو یادښتونو موندل…",
+  "askDiaryGenerating": "د ځواب لیکل…",
+  "askDiaryIntroDescription": "د هغه شخص، ځای یا پیښې په اړه پوښتنه وکړئ چې تاسو یې په اړه لیکلي دي. DiaryVault سمې ننوتنې مومي او د لنډ ځواب لیکلو لپاره یې کاروي.",
+  "askDiaryIntroTitle": "په خپلو یادښتونو کې ځوابونه ومومئ",
+  "askDiaryLoadingModel": "په دې وسیله کې د ماډل پورته کول…",
+  "askDiaryNoMatches": "هیڅ سمون لرونکي ننوتنې نشته. د خپلو یادښتونو څخه د یو نوم یا کلیدي کلمې هڅه وکړئ.",
+  "askDiaryOfflineDescription": "د یو ځل لپاره د ماډل ډاونلوډ کولو وروسته، تاسو کولی شئ پرته له انټرنیټ اتصال څخه پوښتنې وکړئ.",
+  "askDiaryOfflineTitle": "بې انټرنېټه کار کوي",
+  "askDiaryPrivacy": "ستاسو پوښتنې او یادښتونه په دې وسیله کې پاتې کیږي. مرستيال د سمون لرونکي نه کوډ شوي یادښتونه کاروي.",
+  "askDiaryPrivateTitle": "ستاسو یادښتونه په دې وسیله کې پاتې کیږي",
+  "askDiaryQuestion": "د خپلو یادښتونو په اړه پوښتنه وکړئ",
+  "askDiaryRemoveModel": "ماډل لرې کړئ",
+  "askDiaryRemoveModelMessage": "تاسو به اړتیا ولرئ چې د پوښتنو د کولو لپاره یو ځل بیا ماډل ډاونلوډ کړئ.",
+  "askDiarySend": "پوښتنه",
+  "askDiarySettingsDescription": "په خپل کورني سکرین کې د ځایی ډایري مرستيال وښایاست.",
+  "askDiarySources": "استفاده شوې یادښتونه",
+  "askDiaryStop": "له ځان په مکمله توګه بېخي سم څه",
+  "askDiaryStopped": "ځواب ورکول بند شول.",
+  "askDiaryTimedOut": "ماډل د ځواب ورکولو لپاره ډیر وخت ونیوه. یو لنډه پوښتنه وکړئ.",
+  "askDiaryToolMatches": "{count, plural, =0{هیڅ اضافي سمونونه نشته} =1{1 اضافي سمون} other{{count} اضافي سمونونه}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "د \"{term}\" لپاره یادښتونه ولټول شول",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "ډاونلوډ شوی ماډل چیک کیږي…",
+  "feedbackEmailUnavailable": "د ایمېل اپلیکیشن نشي خلاصولی.",
+  "feedbackSubject": "د DiaryVault لپاره نظرونه",
+  "useOldHomePageUI": "کلاسیک کور پاڼه وکاروئ",
+  "useOldHomePageUIDescription": "د بډایه مخکتنو پرته ساده یادښتونو لیست ته بیرته وګرځئ"
 }

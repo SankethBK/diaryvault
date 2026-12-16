@@ -338,5 +338,64 @@
   "writingDays": "دن",
   "writingLongestStreak": "سب سے طویل سلسلہ",
   "writingTotalWords": "کل الفاظ",
-  "yourRecoveryCodeTitle": "آپ کا ریکوری کوڈ"
+  "yourRecoveryCodeTitle": "آپ کا ریکوری کوڈ",
+  "askDiary": "DiaryVault سے پوچھیں",
+  "askDiaryDownload": "ماڈل ڈاؤن لوڈ کریں (533 MB)",
+  "askDiaryDownloadDescription": "آپ کو انٹرنیٹ کنکشن اور 533 MB خالی جگہ کی ضرورت ہوگی۔ ڈاؤن لوڈ مکمل ہونے کے بعد، آپ سوالات پوچھنا شروع کر سکتے ہیں۔",
+  "askDiaryDownloadError": "ماڈل ڈاؤن لوڈ نہیں ہو سکا۔ اپنا کنکشن اور خالی جگہ چیک کریں، پھر دوبارہ کوشش کریں۔",
+  "askDiaryDownloadProgress": "ماڈل ڈاؤن لوڈ ہو رہا ہے… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "مقامی ماڈل ڈاؤن لوڈ کریں",
+  "askDiaryEmptyDescription": "کسی ایسے شخص، جگہ یا واقعے کے بارے میں پوچھنے کی کوشش کریں جس کے بارے میں آپ نے لکھا ہے۔",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault مکمل طور پر آپ کے آلے پر چلتا ہے۔ آپ کے سوالات، نوٹ اور جوابات کبھی بھی اس سے باہر نہیں جاتے۔",
+  "askDiaryEmptyTitle": "آپ کیا کھائیں گے؟",
+  "askDiaryEnable": "Ask DiaryVault فعال کریں",
+  "askDiaryError": "کچھ غلط ہو گیا، پھر سے کوشش کریں، براہ مہربانی.",
+  "askDiaryFeedbackSubject": "ask diaryvault کے بارے میں تاثرات",
+  "askDiaryFindingNotes": "مطابقت رکھنے والے نوٹس تلاش کیے جا رہے ہیں…",
+  "askDiaryGenerating": "جواب لکھا جا رہا ہے…",
+  "askDiaryIntroDescription": "کسی ایسے شخص، جگہ یا واقعے کے بارے میں پوچھیں جس کے بارے میں آپ نے لکھا ہو۔ DiaryVault مماثل اندراجات تلاش کرتی ہے اور ان کا استعمال کر کے ایک مختصر جواب لکھتی ہے۔",
+  "askDiaryIntroTitle": "اپنے نوٹس میں جوابات تلاش کریں",
+  "askDiaryLoadingModel": "اس ڈیوائس پر ماڈل لوڈ ہو رہا ہے…",
+  "askDiaryNoMatches": "کوئی مماثل اندراجات نہیں ہیں۔ اپنے نوٹس سے کوئی نام یا مطلوبہ لفظ آزمائیں۔",
+  "askDiaryOfflineDescription": "ایک بار ماڈل ڈاؤن لوڈ کرنے کے بعد، آپ انٹرنیٹ کنکشن کے بغیر سوالات پوچھ سکتے ہیں۔",
+  "askDiaryOfflineTitle": "آف لائن کام کرتا ہے",
+  "askDiaryPrivacy": "آپ کے سوالات اور نوٹ اسی ڈیوائس پر رہتے ہیں۔ اسسٹنٹ مماثل غیر خفیہ کردہ نوٹس استعمال کرتا ہے۔",
+  "askDiaryPrivateTitle": "آپ کے نوٹس اس ڈیوائس پر ہی رہتے ہیں",
+  "askDiaryQuestion": "اپنے نوٹس کے بارے میں کوئی سوال پوچھیں",
+  "askDiaryRemoveModel": "ماڈل ہٹائیں",
+  "askDiaryRemoveModelMessage": "سوالات پوچھنے کے لیے آپ کو ماڈل دوبارہ ڈاؤن لوڈ کرنا ہوگا۔",
+  "askDiarySend": "Public files of %s%.0s",
+  "askDiarySettingsDescription": "اپنی ہوم اسکرین پر مقامی ڈائری اسسٹنٹ دکھائیں۔",
+  "askDiarySources": "استعمال شدہ نوٹز",
+  "askDiaryStop": "روکیں",
+  "askDiaryStopped": "جواب دینا بند ہو گیا۔",
+  "askDiaryTimedOut": "ماڈل کو جواب دینے میں بہت زیادہ وقت لگا۔ کوئی مختصر سوال پوچھنے کی کوشش کریں۔",
+  "askDiaryToolMatches": "{count, plural, =0{کوئی اضافی مماثلت نہیں} =1{1 اضافی مماثلت} other{{count} اضافی مماثلتیں}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "نوٹس میں \"{term}\" تلاش کیا گیا",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "ڈاؤن لوڈ کردہ ماڈل کی جانچ کی جا رہی ہے…",
+  "feedbackEmailUnavailable": "ای میل ایپ نہیں کھولی جا سکی۔",
+  "feedbackSubject": "DiaryVault کے لیے تاثرات",
+  "useOldHomePageUI": "کلاسک ہوم پیج استعمال کریں",
+  "useOldHomePageUIDescription": "ریچ پیش منظروں کے بغیر سادہ نوٹ کی فہرست پر واپس جائیں"
 }

@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'te';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "మోడల్‌ను డౌన్‌లోడ్ చేస్తోంది… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'అదనపు మ్యాచ్‌లు లేవు', one: '1 అదనపు మ్యాచ్', other: '${count} అదనపు మ్యాచ్‌లు')}";
+
+  static String m2(term) => "\"${term}\" కోసం నోట్స్‌లో వెతికారు";
+
+  static String m3(imported, skipped, failed) =>
       "${imported} గమనికలు దిగుమతి చేయబడ్డాయి, ${skipped} ఇప్పటికే ఉన్నాయి, ${failed} విఫలమైంది";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "${imported} గమనికలు దిగుమతి చేయబడ్డాయి, ${skipped} ఇప్పటికే ఉన్న గమనికలు దాటవేయబడ్డాయి";
 
-  static String m2(count) => "${count} గమనికలు దిగుమతి చేయబడ్డాయి";
+  static String m5(count) => "${count} గమనికలు దిగుమతి చేయబడ్డాయి";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "పాస్ ‌ ఫ్రేజ్ ‌ లో కనీసం ${minLength} అక్షరాలు ఉండాలి";
 
-  static String m4(time) => "మీకు ${time}కి తెలియజేయబడుతుంది";
+  static String m7(time) => "మీకు ${time}కి తెలియజేయబడుతుంది";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +57,98 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("యాప్ వెర్షన్"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "మీరు ఖచ్చితంగా లాగ్ అవుట్ చేయాలనుకుంటున్నారా?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("డైరీవాల్ట్‌ను అడగండి"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "మోడల్‌ను డౌన్‌లోడ్ చేయండి (533 MB)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "మీకు ఇంటర్నెట్ కనెక్షన్ మరియు 533 MB ఫ్రీ స్పేస్ అవసరం. డౌన్‌లోడ్ పూర్తయిన తర్వాత, మీరు ప్రశ్నలు అడగడం ప్రారంభించవచ్చు.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "మోడల్‌ను డౌన్‌లోడ్ చేయలేకపోయాం. మీ కనెక్షన్ మరియు ఖాళీ స్థలాన్ని తనిఖీ చేసి, ఆపై మళ్లీ ప్రయత్నించండి.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "స్థానిక మోడల్‌ను డౌన్‌లోడ్ చేయండి",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "మీరు రాసిన వ్యక్తి, ప్రదేశం లేదా సంఘటన గురించి అడగడానికి ప్రయత్నించండి.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault పూర్తిగా మీ పరికరంలోనే నడుస్తుంది. మీ ప్రశ్నలు, నోట్స్ మరియు సమాధానాలు ఎన్నడూ దానిని విడిచిపెట్టవు.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "మీరు ఏమి కనుగొనాలని అనుకుంటున్నారు?",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVaultను ప్రారంభించండి",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "ఏదో తప్పు జరిగింది దయచేసి మళ్లీ ప్రయత్నించండి",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "డైరీవాల్ట్‌ను అడగడం గురించి ఫీడ్‌బ్యాక్",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "సరిపోలే నోట్స్؜లను కనుగొంటోంది…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "సమాధానం రాస్తున్నారు…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "మీరు రాసిన వ్యక్తి, ప్రదేశం లేదా ఈవెంట్ గురించి అడగండి. DiaryVault సరిపోయే ఎంట్రీలను కనుగొని, వాటిని ఉపయోగించి చిన్న సమాధానాన్ని రాస్తుంది.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "మీ నోట్స్‌లో సమాధానాలను కనుగొనండి",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "ఈ పరికరంలో మోడల్‌ను లోడ్ చేస్తోంది…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "సరిపోలే ఎంట్రీలు లేవు. మీ నోట్స్‌లోని పేరు లేదా కీలకపదాన్ని ప్రయత్నించండి.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "ఒక్కసారి మోడల్‌ను డౌన్‌లోడ్ చేసుకున్న తర్వాత, మీరు ఇంటర్నెట్ కనెక్షన్ లేకుండానే ప్రశ్నలు అడగవచ్చు.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "ఆఫ్‌లైన్‌లో పనిచేస్తుంది",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "మీ ప్రశ్నలు మరియు నోట్స్ ఈ పరికరంలోనే ఉంటాయి. అసిస్టెంట్ సరిపోలే ఎన్‌క్రిప్ట్ చేయని నోట్స్‌ను ఉపయోగిస్తుంది.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "మీ నోట్స్ ఈ పరికరంలోనే ఉంటాయి",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "మీ నోట్స్ గురించి ఒక ప్రశ్న అడగండి",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage(
+      "మోడల్‌ను తీసివేయండి",
+    ),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "ప్రశ్నలు అడగడానికి మీరు మళ్లీ మోడల్‌ను డౌన్‌లోడ్ చేసుకోవాలి.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("అడగండి"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "మీ హోమ్ స్క్రీన్‌పై స్థానిక డైరీ అసిస్టెంట్‌ను చూపించండి.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "ఉపయోగించిన నోట్స్",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage(
+      "A button on a Remote Control",
+    ),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "ప్రత్యుత్తరం ఆగిపోయింది.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "మోడల్ ప్రతిస్పందించడానికి చాలా సమయం పట్టింది. చిన్న ప్రశ్నను ప్రయత్నించండి.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "డౌన్‌లోడ్ చేసిన మోడల్‌ను చెక్ చేస్తోంది…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("స్వీయ సమకాలీకరణ"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -363,6 +462,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "గమనికను సేవ్ చేయడంలో విఫలమైంది",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "ఇమెయిల్ యాప్‌ను తెరవలేకపోయాం.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "డైరీవాల్ట్ కోసం ఫీడ్‌బ్యాక్",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "పరికర సెట్టింగ్‌లలో వేలిముద్ర ప్రమాణీకరణను ప్రారంభించాలి",
@@ -467,9 +572,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "గమనిక గుప్తీకరించబడకుండా సేవ్ చేయబడుతుంది",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "గమనికల సమకాలీకరణ విజయవంతమైంది",
     ),
@@ -491,7 +596,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("పాస్ ‌ ఫ్రేజ్"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("పాస్ ‌ ఫ్రేజ్"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "పాస్ ‌ ఫ్రేజ్ ‌ లు సరిపోలడం లేదు",
     ),
@@ -715,6 +820,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "ఈ గమనికను అన్ ‌ లాక్ చేయండి",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "క్లాసిక్ హోమ్ పేజీని ఉపయోగించండి",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "రిచ్ ప్రివ్యూలు లేకుండా సాధారణ నోట్స్ జాబితాకు తిరిగి వెళ్లండి",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "బదులుగా పాస్ ‌ ఫ్రేజ్ ‌ ను ఉపయోగించండి",
     ),
@@ -787,7 +898,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "మీరు సేవ్ చేయని మార్పులను కలిగి ఉన్నారు",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "మీ రికవరీ కోడ్",
     ),

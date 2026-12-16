@@ -338,5 +338,64 @@
   "writingLongestStreak": "הרצף הארוך ביותר",
   "writingTotalWords": "הסך במילים",
   "yourRecoveryCodeTitle": "קוד השחזור שלך",
-  "visitWebsite": "בקרו באתרנו:"
+  "visitWebsite": "בקרו באתרנו:",
+  "askDiary": "שאלו את DiaryVault",
+  "askDiaryDownload": "הורדת הדגם (533 מגה-בייט)",
+  "askDiaryDownloadDescription": "תזדקקו לחיבור לאינטרנט ול-533 מגה-בייט של שטח פנוי. לאחר סיום ההורדה, תוכלו להתחיל לשאול שאלות.",
+  "askDiaryDownloadError": "לא ניתן להוריד את המודל. יש לבדוק את החיבור ואת השטח הפנוי, ולאחר מכן לנסות שוב.",
+  "askDiaryDownloadProgress": "מוריד את המודל… {percent}%",
+  "@askDiaryDownloadProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryDownloadTitle": "הורדת המודל המקומי",
+  "askDiaryEmptyDescription": "נסו לשאול על אדם, מקום או אירוע שכתבתם עליהם.",
+  "askDiaryEmptyPrivacy": "Ask DiaryVault פועלת במלואה במכשיר שלכם. השאלות, ההערות והתשובות שלכם לעולם לא עוזבות אותו.",
+  "askDiaryEmptyTitle": "מה תרצה לעשות?",
+  "askDiaryEnable": "הפעל את Ask DiaryVault",
+  "askDiaryError": "משהו השתבש! אנא נסה שוב!",
+  "askDiaryFeedbackSubject": "משוב בנוגע ל-ask diaryvault",
+  "askDiaryFindingNotes": "מחפשים פתקים תואמים…",
+  "askDiaryGenerating": "כותבים תשובה…",
+  "askDiaryIntroDescription": "שאלו על אדם, מקום או אירוע שכתבתם עליהם. DiaryVault מוצא רשומות תואמות ומשתמש בהן כדי לכתוב תשובה קצרה.",
+  "askDiaryIntroTitle": "מצאו תשובות ברשימות שלכם",
+  "askDiaryLoadingModel": "טוען את המודל במכשיר זה…",
+  "askDiaryNoMatches": "אין רשומות תואמות. נסו שם או מילת מפתח מהרשימות שלכם.",
+  "askDiaryOfflineDescription": "לאחר הורדה חד-פעמית של המודל, תוכלו לשאול שאלות ללא חיבור לאינטרנט.",
+  "askDiaryOfflineTitle": "3. שחקו במצב לא מקוון.",
+  "askDiaryPrivacy": "השאלות וההערות שלכם נשארות במכשיר זה. העוזר משתמש בהערות תואמות שאינן מוצפנות.",
+  "askDiaryPrivateTitle": "ההערות שלך נשארות במכשיר זה",
+  "askDiaryQuestion": "שאלו שאלה לגבי הרשימות שלכם",
+  "askDiaryRemoveModel": "הסרת הדגם",
+  "askDiaryRemoveModelMessage": "תצטרכו להוריד את המודל שוב כדי לשאול שאלות.",
+  "askDiarySend": "לשאול",
+  "askDiarySettingsDescription": "הצגת עוזר היומן המקומי במסך הבית שלכם.",
+  "askDiarySources": "הערות שנעשה בהן שימוש",
+  "askDiaryStop": "עצור",
+  "askDiaryStopped": "התשובה הופסקה.",
+  "askDiaryTimedOut": "המודל התעכב זמן רב מדי במתן מענה. יש לנסות שאלה קצרה יותר.",
+  "askDiaryToolMatches": "{count, plural, =0{אין התאמות נוספות} =1{התאמה נוספת אחת} other{{count} התאמות נוספות}}",
+  "@askDiaryToolMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "askDiaryToolSearch": "בוצע חיפוש אחר \"{term}\" בהערות",
+  "@askDiaryToolSearch": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "askDiaryVerifying": "בודק את הדגם שהורד...",
+  "feedbackEmailUnavailable": "לא ניתן לפתוח אפליקציית אימייל.",
+  "feedbackSubject": "משוב עבור DiaryVault",
+  "useOldHomePageUI": "שימוש בדף הבית הקלאסי",
+  "useOldHomePageUIDescription": "חזרה לרשימת הפתקים הפשוטה יותר ללא תצוגות מקדימות עשירות"
 }

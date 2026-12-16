@@ -20,18 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'sw';
 
-  static String m0(imported, skipped, failed) =>
+  static String m0(percent) => "Inapakua modeli… ${percent}%";
+
+  static String m1(count) =>
+      "${Intl.plural(count, zero: 'Hakuna matokeo mengine yanayolingana', one: 'Matokeo 1 jingine linalingana', other: '${count} matokeo mengine yanayolingana')}";
+
+  static String m2(term) => "Dokezo zilizotafutwa za \"${term}\"";
+
+  static String m3(imported, skipped, failed) =>
       "Maelezo ${imported} yaliyoingizwa, ${skipped} yaliyopo, ${failed} hayajafaulu";
 
-  static String m1(imported, skipped) =>
+  static String m4(imported, skipped) =>
       "Vidokezo ${imported} vilivyoingizwa, vimerukwa ${skipped} vidokezo vilivyopo";
 
-  static String m2(count) => "Maelezo ${count} yaliyoingizwa";
+  static String m5(count) => "Maelezo ${count} yaliyoingizwa";
 
-  static String m3(minLength) =>
+  static String m6(minLength) =>
       "Neno la siri lazima liwe na angalau herufi ${minLength}";
 
-  static String m4(time) => "Utaarifiwa saa ${time}";
+  static String m7(time) => "Utaarifiwa saa ${time}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -50,6 +57,94 @@ class MessageLookup extends MessageLookupByLibrary {
     "appVersion": MessageLookupByLibrary.simpleMessage("Toleo la Programu"),
     "areYouSureAboutLoggingOut": MessageLookupByLibrary.simpleMessage(
       "Una uhakika wa kutoka?",
+    ),
+    "askDiary": MessageLookupByLibrary.simpleMessage("Muulize DiaryVault"),
+    "askDiaryDownload": MessageLookupByLibrary.simpleMessage(
+      "Pakua modeli (MB 533)",
+    ),
+    "askDiaryDownloadDescription": MessageLookupByLibrary.simpleMessage(
+      "Utahitaji muunganisho wa intaneti na nafasi ya bure ya MB 533. Mara baada ya upakuaji kukamilika, unaweza kuanza kuuliza maswali.",
+    ),
+    "askDiaryDownloadError": MessageLookupByLibrary.simpleMessage(
+      "Imeshindwa kupakua modeli. Angalia muunganisho wako na nafasi iliyo wazi, kisha ujaribu tena.",
+    ),
+    "askDiaryDownloadProgress": m0,
+    "askDiaryDownloadTitle": MessageLookupByLibrary.simpleMessage(
+      "Pakua modeli ya eneo husika",
+    ),
+    "askDiaryEmptyDescription": MessageLookupByLibrary.simpleMessage(
+      "Jaribu kuuliza kuhusu mtu, mahali au tukio ambalo umeandika kulihusu.",
+    ),
+    "askDiaryEmptyPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Ask DiaryVault inafanya kazi kabisa kwenye kifaa chako. Maswali yako, maelezo na majibu yako hayaondoki kamwe.",
+    ),
+    "askDiaryEmptyTitle": MessageLookupByLibrary.simpleMessage(
+      "Je, ungependa kufahamu nini? ",
+    ),
+    "askDiaryEnable": MessageLookupByLibrary.simpleMessage(
+      "Wezesha Uliza DiaryVault",
+    ),
+    "askDiaryError": MessageLookupByLibrary.simpleMessage(
+      "Hitilafu imetokea. Tafadhali jaribu tena.",
+    ),
+    "askDiaryFeedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Maoni kuhusu kuuliza diaryvault",
+    ),
+    "askDiaryFindingNotes": MessageLookupByLibrary.simpleMessage(
+      "Inatafuta madokezo yanayolingana…",
+    ),
+    "askDiaryGenerating": MessageLookupByLibrary.simpleMessage(
+      "Inaandika jibu…",
+    ),
+    "askDiaryIntroDescription": MessageLookupByLibrary.simpleMessage(
+      "Uliza kuhusu mtu, mahali au tukio ambalo umeandika kulihusu. DiaryVault hupata maingizo yanayolingana na kuyatumia kuandika jibu fupi.",
+    ),
+    "askDiaryIntroTitle": MessageLookupByLibrary.simpleMessage(
+      "Pata majibu katika madokezo yako",
+    ),
+    "askDiaryLoadingModel": MessageLookupByLibrary.simpleMessage(
+      "Inapakia modeli kwenye kifaa hiki…",
+    ),
+    "askDiaryNoMatches": MessageLookupByLibrary.simpleMessage(
+      "Hakuna maingizo yanayolingana. Jaribu jina au neno kuu kutoka kwenye madokezo yako.",
+    ),
+    "askDiaryOfflineDescription": MessageLookupByLibrary.simpleMessage(
+      "Baada ya kupakua modeli mara moja, unaweza kuuliza maswali bila muunganisho wa intaneti.",
+    ),
+    "askDiaryOfflineTitle": MessageLookupByLibrary.simpleMessage(
+      "Inafanya kazi nje ya mtandao",
+    ),
+    "askDiaryPrivacy": MessageLookupByLibrary.simpleMessage(
+      "Maswali na maelezo yako hubaki kwenye kifaa hiki. Msaidizi hutumia madokezo yanayolingana ambayo hayajasimbwa.",
+    ),
+    "askDiaryPrivateTitle": MessageLookupByLibrary.simpleMessage(
+      "Vidokezo vyako vinabaki kwenye kifaa hiki",
+    ),
+    "askDiaryQuestion": MessageLookupByLibrary.simpleMessage(
+      "Uliza swali kuhusu madokezo yako",
+    ),
+    "askDiaryRemoveModel": MessageLookupByLibrary.simpleMessage("Ondoa modeli"),
+    "askDiaryRemoveModelMessage": MessageLookupByLibrary.simpleMessage(
+      "Utahitaji kupakua modeli tena ili kuuliza maswali.",
+    ),
+    "askDiarySend": MessageLookupByLibrary.simpleMessage("Uliza"),
+    "askDiarySettingsDescription": MessageLookupByLibrary.simpleMessage(
+      "Onyesha msaidizi wa daftari la matukio la eneo husika kwenye skrini yako ya mwanzo.",
+    ),
+    "askDiarySources": MessageLookupByLibrary.simpleMessage(
+      "Noti zilizotumika",
+    ),
+    "askDiaryStop": MessageLookupByLibrary.simpleMessage("Simamisha"),
+    "askDiaryStopped": MessageLookupByLibrary.simpleMessage(
+      "Jibu limekomeshwa.",
+    ),
+    "askDiaryTimedOut": MessageLookupByLibrary.simpleMessage(
+      "Modeli ilichukua muda mrefu sana kujibu. Jaribu kuuliza swali fupi.",
+    ),
+    "askDiaryToolMatches": m1,
+    "askDiaryToolSearch": m2,
+    "askDiaryVerifying": MessageLookupByLibrary.simpleMessage(
+      "Inakagua modeli iliyopakuliwa…",
     ),
     "autoSync": MessageLookupByLibrary.simpleMessage("Sawazisha moja kwa moja"),
     "automaticallySave": MessageLookupByLibrary.simpleMessage(
@@ -357,6 +452,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "failedToSaveNote": MessageLookupByLibrary.simpleMessage(
       "Kushindwa kuhifadhi kumbukumbu",
     ),
+    "feedbackEmailUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Imeshindwa kufungua programu ya barua pepe.",
+    ),
+    "feedbackSubject": MessageLookupByLibrary.simpleMessage(
+      "Maoni kwa ajili ya DiaryVault",
+    ),
     "fingerPrintAthShouldBeEnabledInDeviceSettings":
         MessageLookupByLibrary.simpleMessage(
           "Uthibitisho wa alama za vidole unapaswa kuwezeshwa katika mipangilio ya kifaa",
@@ -455,9 +556,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "noteWillBeSavedUnencrypted": MessageLookupByLibrary.simpleMessage(
       "Ujumbe utahifadhiwa bila kusimbwa",
     ),
-    "notesImportPartialFailure": m0,
-    "notesImportSkippedSummary": m1,
-    "notesImportSuccess": m2,
+    "notesImportPartialFailure": m3,
+    "notesImportSkippedSummary": m4,
+    "notesImportSuccess": m5,
     "notesSyncSuccessfull": MessageLookupByLibrary.simpleMessage(
       "Usawazishaji wa kumbukumbu kwa mafanikio",
     ),
@@ -481,7 +582,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "passphrase": MessageLookupByLibrary.simpleMessage("Nenosiri"),
     "passphraseLabel": MessageLookupByLibrary.simpleMessage("Nenosiri"),
-    "passphraseMinLength": m3,
+    "passphraseMinLength": m6,
     "passphrasesDoNotMatch": MessageLookupByLibrary.simpleMessage(
       "Maneno ya siri hayalingani",
     ),
@@ -689,6 +790,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "unlockThisNote": MessageLookupByLibrary.simpleMessage(
       "Fungua kidokezo hiki",
     ),
+    "useOldHomePageUI": MessageLookupByLibrary.simpleMessage(
+      "Tumia ukurasa wa mwanzo wa kawaida",
+    ),
+    "useOldHomePageUIDescription": MessageLookupByLibrary.simpleMessage(
+      "Rejea kwenye orodha rahisi ya madokezo bila hakiki za kina",
+    ),
     "usePassphraseInstead": MessageLookupByLibrary.simpleMessage(
       "Tumia nenosiri badala yake",
     ),
@@ -761,7 +868,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "youHaveUnsavedChanges": MessageLookupByLibrary.simpleMessage(
       "Una mabadiliko ambayo hayajahifadhiwa",
     ),
-    "youWillBeNotifiedAt": m4,
+    "youWillBeNotifiedAt": m7,
     "yourRecoveryCodeTitle": MessageLookupByLibrary.simpleMessage(
       "Msimbo wako wa kurejesha",
     ),

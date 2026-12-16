@@ -414,6 +414,26 @@ class S {
     );
   }
 
+  /// `Feedback for DiaryVault`
+  String get feedbackSubject {
+    return Intl.message(
+      'Feedback for DiaryVault',
+      name: 'feedbackSubject',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not open an email app.`
+  String get feedbackEmailUnavailable {
+    return Intl.message(
+      'Could not open an email app.',
+      name: 'feedbackEmailUnavailable',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Share with Friends`
   String get shareWithFriends {
     return Intl.message(
@@ -2953,6 +2973,354 @@ class S {
     return Intl.message(
       'Visit our website',
       name: 'visitWebsite',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Use classic home page`
+  String get useOldHomePageUI {
+    return Intl.message(
+      'Use classic home page',
+      name: 'useOldHomePageUI',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Revert to the simpler note list without rich previews`
+  String get useOldHomePageUIDescription {
+    return Intl.message(
+      'Revert to the simpler note list without rich previews',
+      name: 'useOldHomePageUIDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ask DiaryVault`
+  String get askDiary {
+    return Intl.message('Ask DiaryVault', name: 'askDiary', desc: '', args: []);
+  }
+
+  /// `Show the local diary assistant on your home screen.`
+  String get askDiarySettingsDescription {
+    return Intl.message(
+      'Show the local diary assistant on your home screen.',
+      name: 'askDiarySettingsDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Find answers in your notes`
+  String get askDiaryIntroTitle {
+    return Intl.message(
+      'Find answers in your notes',
+      name: 'askDiaryIntroTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ask about a person, place, or event you’ve written about. DiaryVault finds matching entries and uses them to write a short answer.`
+  String get askDiaryIntroDescription {
+    return Intl.message(
+      'Ask about a person, place, or event you’ve written about. DiaryVault finds matching entries and uses them to write a short answer.',
+      name: 'askDiaryIntroDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Your notes stay on this device`
+  String get askDiaryPrivateTitle {
+    return Intl.message(
+      'Your notes stay on this device',
+      name: 'askDiaryPrivateTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Your questions and notes stay on this device. The assistant uses matching unencrypted notes.`
+  String get askDiaryPrivacy {
+    return Intl.message(
+      'Your questions and notes stay on this device. The assistant uses matching unencrypted notes.',
+      name: 'askDiaryPrivacy',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Works offline`
+  String get askDiaryOfflineTitle {
+    return Intl.message(
+      'Works offline',
+      name: 'askDiaryOfflineTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `After a one-time model download, you can ask questions without an internet connection.`
+  String get askDiaryOfflineDescription {
+    return Intl.message(
+      'After a one-time model download, you can ask questions without an internet connection.',
+      name: 'askDiaryOfflineDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enable Ask DiaryVault`
+  String get askDiaryEnable {
+    return Intl.message(
+      'Enable Ask DiaryVault',
+      name: 'askDiaryEnable',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Download the local model`
+  String get askDiaryDownloadTitle {
+    return Intl.message(
+      'Download the local model',
+      name: 'askDiaryDownloadTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `You’ll need an internet connection and 533 MB of free space. Once the download finishes, you can start asking questions.`
+  String get askDiaryDownloadDescription {
+    return Intl.message(
+      'You’ll need an internet connection and 533 MB of free space. Once the download finishes, you can start asking questions.',
+      name: 'askDiaryDownloadDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Download model (533 MB)`
+  String get askDiaryDownload {
+    return Intl.message(
+      'Download model (533 MB)',
+      name: 'askDiaryDownload',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Downloading model… {percent}%`
+  String askDiaryDownloadProgress(int percent) {
+    return Intl.message(
+      'Downloading model… $percent%',
+      name: 'askDiaryDownloadProgress',
+      desc: '',
+      args: [percent],
+    );
+  }
+
+  /// `Checking the downloaded model…`
+  String get askDiaryVerifying {
+    return Intl.message(
+      'Checking the downloaded model…',
+      name: 'askDiaryVerifying',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `What would you like to find?`
+  String get askDiaryEmptyTitle {
+    return Intl.message(
+      'What would you like to find?',
+      name: 'askDiaryEmptyTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Try asking about a person, place, or event you’ve written about.`
+  String get askDiaryEmptyDescription {
+    return Intl.message(
+      'Try asking about a person, place, or event you’ve written about.',
+      name: 'askDiaryEmptyDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ask DiaryVault runs entirely on your device. Your questions, notes, and answers never leave it.`
+  String get askDiaryEmptyPrivacy {
+    return Intl.message(
+      'Ask DiaryVault runs entirely on your device. Your questions, notes, and answers never leave it.',
+      name: 'askDiaryEmptyPrivacy',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `You’ll need to download the model again to ask questions.`
+  String get askDiaryRemoveModelMessage {
+    return Intl.message(
+      'You’ll need to download the model again to ask questions.',
+      name: 'askDiaryRemoveModelMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ask a question about your notes`
+  String get askDiaryQuestion {
+    return Intl.message(
+      'Ask a question about your notes',
+      name: 'askDiaryQuestion',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Feedback regarding ask diaryvault`
+  String get askDiaryFeedbackSubject {
+    return Intl.message(
+      'Feedback regarding ask diaryvault',
+      name: 'askDiaryFeedbackSubject',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ask`
+  String get askDiarySend {
+    return Intl.message('Ask', name: 'askDiarySend', desc: '', args: []);
+  }
+
+  /// `Stop`
+  String get askDiaryStop {
+    return Intl.message('Stop', name: 'askDiaryStop', desc: '', args: []);
+  }
+
+  /// `Reply stopped.`
+  String get askDiaryStopped {
+    return Intl.message(
+      'Reply stopped.',
+      name: 'askDiaryStopped',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Finding matching notes…`
+  String get askDiaryFindingNotes {
+    return Intl.message(
+      'Finding matching notes…',
+      name: 'askDiaryFindingNotes',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Loading the model on this device…`
+  String get askDiaryLoadingModel {
+    return Intl.message(
+      'Loading the model on this device…',
+      name: 'askDiaryLoadingModel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Writing a reply…`
+  String get askDiaryGenerating {
+    return Intl.message(
+      'Writing a reply…',
+      name: 'askDiaryGenerating',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The model took too long to respond. Try a shorter question.`
+  String get askDiaryTimedOut {
+    return Intl.message(
+      'The model took too long to respond. Try a shorter question.',
+      name: 'askDiaryTimedOut',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Remove model`
+  String get askDiaryRemoveModel {
+    return Intl.message(
+      'Remove model',
+      name: 'askDiaryRemoveModel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Searched notes for “{term}”`
+  String askDiaryToolSearch(String term) {
+    return Intl.message(
+      'Searched notes for “$term”',
+      name: 'askDiaryToolSearch',
+      desc: '',
+      args: [term],
+    );
+  }
+
+  /// `{count, plural, =0{No additional matches} =1{1 additional match} other{{count} additional matches}}`
+  String askDiaryToolMatches(int count) {
+    return Intl.plural(
+      count,
+      zero: 'No additional matches',
+      one: '1 additional match',
+      other: '$count additional matches',
+      name: 'askDiaryToolMatches',
+      desc: '',
+      args: [count],
+    );
+  }
+
+  /// `Notes used`
+  String get askDiarySources {
+    return Intl.message(
+      'Notes used',
+      name: 'askDiarySources',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No matching entries. Try a name or keyword from your notes.`
+  String get askDiaryNoMatches {
+    return Intl.message(
+      'No matching entries. Try a name or keyword from your notes.',
+      name: 'askDiaryNoMatches',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Something went wrong. Please try again.`
+  String get askDiaryError {
+    return Intl.message(
+      'Something went wrong. Please try again.',
+      name: 'askDiaryError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not download the model. Check your connection and free space, then try again.`
+  String get askDiaryDownloadError {
+    return Intl.message(
+      'Could not download the model. Check your connection and free space, then try again.',
+      name: 'askDiaryDownloadError',
       desc: '',
       args: [],
     );

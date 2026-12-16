@@ -30,6 +30,9 @@ abstract class INotesRepository {
   Future<Either<NotesFailure, void>> deleteNotes(List<String> noteList,
       {bool hardDeletion = false});
 
+  /// Returns true when a note was inserted, or false when it was skipped.
+  Future<Either<NotesFailure, bool>> importNote(Map<String, dynamic> noteMap);
+
   Future<Either<NotesFailure, List<String>>> getAllNoteIds();
 
   Future<Either<NotesFailure, List<Map<String, dynamic>>>> generateNotesIndex();
