@@ -88,7 +88,7 @@ dependencies:
   llamadart: 0.26.2
   logger: ^2.0.2
   markdown: ^7.1.1
-  package_info_plus: ^4.1.0
+  package_info_plus: ^8.2.0
   palette_generator: ^0.3.3+4
   path_provider: ^2.0.9
   permission_handler: ^11.0.1

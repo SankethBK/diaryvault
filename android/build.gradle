@@ -10,6 +10,16 @@ subprojects {
     project.buildDir = "${rootProject.buildDir}/${project.name}"
 }
 subprojects {
+    project.pluginManager.withPlugin('com.android.library') {
+        project.extensions.getByName('androidComponents').finalizeDsl { libraryAndroid ->
+            // Legacy plugins can pin a lower SDK than their resolved AndroidX libraries require.
+            def appCompileSdk = rootProject.project(':app').extensions.getByName('android').compileSdk
+            if (libraryAndroid.compileSdk != null && libraryAndroid.compileSdk < appCompileSdk) {
+                libraryAndroid.compileSdk = appCompileSdk
+            }
+        }
+    }
+
     // Flutter 3.32 / AGP 8 require every Android module to declare a `namespace`.
     // Several transitive plugins pinned in pub-cache (flutter_inappwebview via
     // youtube_player_flutter, flutter_sound, qr_code_scanner, ...) predate this
