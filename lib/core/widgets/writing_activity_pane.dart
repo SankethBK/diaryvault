@@ -135,6 +135,11 @@ class WritingActivityPane extends StatelessWidget {
   }
 }
 
+/// The calendar day of [date] as midnight in UTC, where every day has exactly
+/// 24 hours. Local days can have 23 or 25 hours when the clocks change.
+DateTime _dayKey(DateTime date) =>
+    DateTime.utc(date.year, date.month, date.day);
+
 class _WritingActivityStats {
   const _WritingActivityStats({
     required this.dailyNoteCounts,
@@ -153,8 +158,7 @@ class _WritingActivityStats {
     var totalWords = 0;
 
     for (final note in notes) {
-      final savedDate = note.lastModified;
-      final date = DateTime(savedDate.year, savedDate.month, savedDate.day);
+      final date = _dayKey(note.lastModified);
       dailyNoteCounts.update(date, (count) => count + 1, ifAbsent: () => 1);
 
       final plainText = note.plainText
@@ -180,8 +184,7 @@ class _WritingActivityStats {
       previousDate = date;
     }
 
-    final today = DateTime.now();
-    final todayKey = DateTime(today.year, today.month, today.day);
+    final todayKey = _dayKey(DateTime.now());
     final yesterday = todayKey.subtract(const Duration(days: 1));
     var currentDate = dailyNoteCounts.containsKey(todayKey) ? todayKey : yesterday;
     var currentStreak = 0;
@@ -257,8 +260,7 @@ class _ActivityHeatmap extends StatelessWidget {
     final theme = Theme.of(context);
     final homeTheme = theme.extension<HomePageThemeExtensions>()!;
     final strings = S.of(context);
-    final today = DateTime.now();
-    final todayKey = DateTime(today.year, today.month, today.day);
+    final todayKey = _dayKey(DateTime.now());
     final rangeStart = todayKey.subtract(const Duration(days: 182));
     final gridStart = rangeStart.subtract(
       Duration(days: gridWeekdayIndex(rangeStart)),
