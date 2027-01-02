@@ -1,6 +1,7 @@
 name: Merge to Foss master
 on:
   pull_request:
+    branches: [master]
     types:
       - closed  
 permissions:
@@ -13,9 +14,25 @@ jobs:
     runs-on: ubuntu-latest  
     name: release_pull_request  
     steps:  
+      - name: Check for Play Store App Check changes
+        id: foss
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const files = await github.paginate(github.rest.pulls.listFiles, {
+              ...context.repo,
+              pull_number: context.payload.pull_request.number,
+            });
+            const playStoreOnly = files.some(({ filename, previous_filename, patch }) =>
+              [filename, previous_filename].some(path => path?.startsWith('android/app/src/prodRelease/')) ||
+              (filename === 'android/app/build.gradle' && (!patch || /^[+-].*firebase-appcheck/m.test(patch)))
+            );
+            core.setOutput('eligible', !playStoreOnly);
       - name: checkout  
+        if: steps.foss.outputs.eligible == 'true'
         uses: actions/checkout@v1  
       - name: Create PR to branch  
+        if: steps.foss.outputs.eligible == 'true'
         uses: pinkbatman7777/github-action-cherry-pick@master  
         with:  
           pr_branch: 'foss_master'  

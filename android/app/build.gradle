@@ -93,8 +93,15 @@ flutter {
     source '../..'
 }
 
+configurations {
+    prodReleaseImplementation
+}
+
 dependencies {
     implementation platform('com.google.firebase:firebase-bom:29.2.1')
+    // Match the Firebase BoM used by FlutterFire for the Play Store build.
+    prodReleaseImplementation platform('com.google.firebase:firebase-bom:33.16.0')
+    prodReleaseImplementation 'com.google.firebase:firebase-appcheck-playintegrity'
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.4'
     implementation 'androidx.window:window:1.0.0'
     implementation 'androidx.window:window-java:1.0.0'
