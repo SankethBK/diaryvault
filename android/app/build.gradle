@@ -59,6 +59,7 @@ android {
         }
         prod {
             dimension "environment"
+            proguardFile 'src/prodRelease/app-check-rules.pro'
         }
     }
 
